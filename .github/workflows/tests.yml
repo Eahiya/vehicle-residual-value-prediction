@@ -1,0 +1,42 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run tests
+        run: python -m pytest -v
+      - name: Rebuild data from source and re-run cleaning tests
+        run: |
+          python scripts/download_data.py
+          python scripts/clean_data.py > /dev/null
+          python -m pytest tests/test_cleaning.py -q
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t vrv .
+      - name: Smoke test API in container
+        run: |
+          docker run -d -p 8000:8000 --name api vrv uvicorn api.main:app --host 0.0.0.0 --port 8000
+          for i in $(seq 1 30); do curl -fs http://localhost:8000/health && break; sleep 2; done
+          curl -fs -X POST http://localhost:8000/predict -H 'Content-Type: application/json' \
+            -d '{"brand":"BMW","model":"5 Series","vehicle_age":5,"km_driven":45000,"seller_type":"Dealer","fuel_type":"Diesel","transmission_type":"Automatic","mileage":18,"engine":1995,"max_power":190,"seats":5}'

@@ -1,0 +1,11 @@
+# Resume lines (every figure from reports/metrics.json, reports/analysis.json, reports/cleaning_log.json)
+
+- Built an end-to-end residual value system for used luxury cars in India on 1,140 cleaned CarDekho
+  listings (from 15,411 raw rows; 167 duplicates removed before splitting), with a DuckDB SQL layer,
+  scikit-learn pipelines, FastAPI and a 4-page Streamlit app.
+- Compared a median baseline, Ridge, Random Forest and Optuna-tuned XGBoost with a pre-set rule; XGBoost's
+  7.8% validation gain was not statistically clear, so shipped the simpler Ridge model:
+  test MAE ₹4.47 lakh, median absolute error 15.1%, R² 0.87 on 172 held-out listings.
+- Added 80% conformal price ranges and reported their real test coverage (72.7%), plus SHAP
+  explanations for every prediction.
+- Estimated brand value retention controlling for model, km and specification: Land Rover holds value best: about 6.7% lower asking price per extra year of age vs 15.8% for Porsche.
