@@ -110,3 +110,17 @@ def value_curve(brand: str, model: str, km_per_year: float, ages=None,
     out.insert(0, "vehicle_age", ages)
     out.insert(1, "km_driven", X["km_driven"].values)
     return out
+
+
+@lru_cache(maxsize=1)
+def load_metrics() -> dict:
+    import json
+
+    return json.loads(C.METRICS_PATH.read_text())
+
+
+def coverage_caveat() -> str:
+    m = load_metrics()["conformal"]
+    return (f"The range is an {m['nominal_coverage']:.0%} conformal interval; on the held-out test set it "
+            f"contained {m['test_coverage']:.1%} of asking prices (95% CI {m['test_coverage_ci95'][0]:.0%}–"
+            f"{m['test_coverage_ci95'][1]:.0%}).")
