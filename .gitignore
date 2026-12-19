@@ -11,3 +11,4 @@ data/raw/*.csv
 .DS_Store
 .ipynb_checkpoints/
 *.log
+data/processed/all_cars_clean.csv
