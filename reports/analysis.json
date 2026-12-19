@@ -1,0 +1,167 @@
+{
+  "n_luxury": 1140,
+  "regression_rows": 1107,
+  "regression_brands": {
+    "BMW": 436,
+    "Mercedes-Benz": 332,
+    "Audi": 190,
+    "Jaguar": 58,
+    "Land Rover": 50,
+    "Porsche": 21,
+    "Volvo": 20
+  },
+  "brand_annual_change": [
+    {
+      "brand": "Land Rover",
+      "listings": 50,
+      "annual_change_pct": -6.6910147938215925,
+      "ci_low": -10.018608308953212,
+      "ci_high": -3.7266699446538456
+    },
+    {
+      "brand": "Jaguar",
+      "listings": 58,
+      "annual_change_pct": -10.648244996803724,
+      "ci_low": -13.633062556377649,
+      "ci_high": -7.777762860597323
+    },
+    {
+      "brand": "Audi",
+      "listings": 190,
+      "annual_change_pct": -12.542300868963896,
+      "ci_low": -13.814194839895224,
+      "ci_high": -11.32351555504446
+    },
+    {
+      "brand": "BMW",
+      "listings": 436,
+      "annual_change_pct": -13.578788798764641,
+      "ci_low": -15.376068627445903,
+      "ci_high": -11.60018145256556
+    },
+    {
+      "brand": "Volvo",
+      "listings": 20,
+      "annual_change_pct": -13.948453915848313,
+      "ci_low": -15.85489351322755,
+      "ci_high": -10.85110619881249
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "listings": 332,
+      "annual_change_pct": -15.355738637644256,
+      "ci_low": -16.322527562175626,
+      "ci_high": -14.34460557921001
+    },
+    {
+      "brand": "Porsche",
+      "listings": 21,
+      "annual_change_pct": -15.795717544081455,
+      "ci_low": -21.752064105424264,
+      "ci_high": -12.182132970323357
+    }
+  ],
+  "raw_index": {
+    "base_age": 2,
+    "compare_age": 10,
+    "luxury_index": 21.929035482258872,
+    "mass_index": 38.17271589486859,
+    "ages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "luxury_counts": {
+      "2": 54,
+      "3": 81,
+      "4": 111,
+      "5": 127,
+      "6": 109,
+      "7": 148,
+      "8": 145,
+      "9": 138,
+      "10": 108,
+      "11": 58,
+      "12": 20
+    }
+  },
+  "km_band_effects": [
+    {
+      "band": "<5k",
+      "n": 253,
+      "effect_pct": 8.821681597294173,
+      "ci_low": 4.501555748065234,
+      "ci_high": 13.169025079625627
+    },
+    {
+      "band": "5\u201310k",
+      "n": 614,
+      "effect_pct": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "band": "10\u201315k",
+      "n": 184,
+      "effect_pct": -2.763727307725561,
+      "ci_low": -6.077116468584831,
+      "ci_high": 0.9687265057391116
+    },
+    {
+      "band": "15k+",
+      "n": 56,
+      "effect_pct": -6.1038704084525826,
+      "ci_low": -12.101899478031205,
+      "ci_high": 0.11384405212201783
+    }
+  ],
+  "log_km_coef_pct_per_doubling": -6.369805858904732,
+  "model_mix": {
+    "top5_share_pct": 53.07017543859649,
+    "n_models": 39,
+    "models_below_min": 24,
+    "rows_in_small_models": 137,
+    "models_at_or_above_min": 15
+  },
+  "attribute_effects": [
+    {
+      "effect": "Dealer vs individual seller",
+      "pct": -4.267116678193816,
+      "ci_low": -8.84063045048253,
+      "ci_high": 0.6085267691092157,
+      "n_with": 982,
+      "n_without": 125
+    },
+    {
+      "effect": "Automatic vs manual",
+      "pct": 13.201289463971367,
+      "ci_low": 0.6680641805694255,
+      "ci_high": 26.79893579151683,
+      "n_with": 1091,
+      "n_without": 16
+    },
+    {
+      "effect": "Diesel vs petrol",
+      "pct": 2.097623373116453,
+      "ci_low": -2.801678169088632,
+      "ci_high": 7.301466280686205,
+      "n_with": 944,
+      "n_without": 163
+    }
+  ],
+  "chart_titles": {
+    "01": "Land Rover holds value best: about 6.7% lower asking price per extra year of age vs 15.8% for Porsche",
+    "02": "A 10-year-old luxury listing asks 22% of a 2-year-old's median price; mass-market cars keep 38%",
+    "03": "Lightly driven cars (<5k km/yr) ask 9% more than 5\u201310k km/yr cars; heavily driven ones (15k+) ask 6% less (interval includes zero)",
+    "04": "Five models make up 53% of luxury listings; 24 of 39 models have fewer than 20 listings",
+    "05": "Once model, age and km are fixed, dealer listings ask about 4% less than individuals \u2014 but the interval includes zero"
+  }
+}
