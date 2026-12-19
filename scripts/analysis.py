@@ -105,7 +105,7 @@ def main() -> None:
     fig = go.Figure()
     dd = dep.iloc[::-1]
     fig.add_trace(go.Scatter(
-        x=dd.annual_change_pct, y=[f"{b} (n={n})" for b, n in zip(dd.brand, dd.listings)],
+        x=dd.annual_change_pct, y=[f"{b} (n={n})" for b, n in zip(dd.brand, dd.listings, strict=False)],
         mode="markers", marker=dict(color=T.ACCENT, size=11, line=dict(color=T.SURFACE, width=2)),
         error_x=dict(type="data", symmetric=False, array=dd.ci_high - dd.annual_change_pct,
                      arrayminus=dd.annual_change_pct - dd.ci_low, color=T.CONTEXT, thickness=2, width=0),
@@ -150,7 +150,7 @@ def main() -> None:
     b3 = ols(X3, y3)
     B3 = boot_coefs(X3, y3, d.dropna(subset=["km_band"])["model_key"].to_numpy())
     band_rows = []
-    for lo_, hi_, lab in BANDS:
+    for _, _, lab in BANDS:
         n = int((d["km_band"] == lab).sum())
         if lab == REF_BAND:
             band_rows.append({"band": lab, "n": n, "effect_pct": 0.0, "ci_low": 0.0, "ci_high": 0.0})
@@ -233,7 +233,7 @@ def main() -> None:
     save(fig, "05_attribute_effects")
 
     results["chart_titles"] = {k: v.split("<br>")[0] for k, v in
-                               zip(["01", "02", "03", "04", "05"], [title1, title2, title3, title4, title5])}
+                               zip(["01", "02", "03", "04", "05"], [title1, title2, title3, title4, title5], strict=False)}
     (C.REPORTS / "analysis.json").write_text(json.dumps(results, indent=2))
     print(json.dumps(results["chart_titles"], indent=2))
     print(dep.to_string(), "\n", bands.to_string(), "\n", eff.to_string())

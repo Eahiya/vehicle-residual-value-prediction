@@ -19,6 +19,9 @@ chosen = c1.multiselect("Compare up to 3 models", list(labels), default=defaults
 kpy = c2.slider("Kilometres per year", 2000, 30000, 7500, step=500,
                 help="Luxury listings in the data have a median of about 7,300 km per year of age.")
 
+show_actual = st.toggle("Show actual listings behind each curve", value=False,
+                        help="Each dot is one historical listing at its own kilometres, so dots will not sit "
+                             "exactly on a curve drawn for one km-per-year setting.")
 if not chosen:
     st.info("Pick at least one model to draw its curve.")
     st.stop()
@@ -28,16 +31,25 @@ styles = [dict(color=T.ACCENT, width=3, dash="solid"), dict(color="#C8CCD2", wid
           dict(color=T.CONTEXT, width=2, dash="dash")]
 fig = go.Figure()
 rows = []
-for name, sty in zip(chosen, styles):
+for name, sty in zip(chosen, styles, strict=False):
     r = labels[name]
     curve = value_curve(r["brand"], r["model"], kpy, art=ui.artifact())
     fig.add_trace(go.Scatter(
         x=curve.vehicle_age, y=curve.predicted_price / 1e5, mode="lines+markers", name=name,
         line=sty, marker=dict(size=7),
         customdata=[[ui.inr(p), ui.inr(lo), ui.inr(hi), f"{k:,.0f}"] for p, lo, hi, k in
-                    zip(curve.predicted_price, curve.range_low, curve.range_high, curve.km_driven)],
+                    zip(curve.predicted_price, curve.range_low, curve.range_high, curve.km_driven, strict=False)],
         hovertemplate=(f"{name}<br>Age %{{x}} yrs, %{{customdata[3]}} km<br>%{{customdata[0]}}"
                        "<br>80% range %{customdata[1]} to %{customdata[2]}<extra></extra>")))
+    if show_actual:
+        obs = ui.oof()
+        obs = obs[(obs.brand == r["brand"]) & (obs.model == r["model"])]
+        fig.add_trace(go.Scatter(
+            x=obs.vehicle_age, y=obs.selling_price / 1e5, mode="markers", name=f"{name} listings",
+            marker=dict(size=7, color=sty["color"], opacity=0.35, line=dict(width=0)), showlegend=False,
+            customdata=[[ui.inr(p), f"{k:,.0f}"] for p, k in zip(obs.selling_price, obs.km_driven, strict=False)],
+            hovertemplate=f"{name} listing<br>Age %{{x}} yrs, %{{customdata[1]}} km<br>Asking %{{customdata[0]}}"
+                          "<extra></extra>"))
     last = curve.iloc[-1]
     first = curve.iloc[0]
     yrs = int(last.vehicle_age - first.vehicle_age)
@@ -50,7 +62,7 @@ for name, sty in zip(chosen, styles):
 fig.update_xaxes(title="Age (years)", dtick=1)
 fig.update_yaxes(title="Estimated asking price (₹ lakh)", rangemode="tozero")
 T.style(fig, height=480)
-fig.update_layout(showlegend=len(chosen) > 1)
+fig.update_layout(showlegend=len(chosen) > 1 or show_actual)
 st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 ui.note("Each curve uses the model's typical specification, a dealer seller, and the chosen kilometres per "
         "year. Ages are limited to the span where most of that model's listings sit (5th to 95th percentile). "

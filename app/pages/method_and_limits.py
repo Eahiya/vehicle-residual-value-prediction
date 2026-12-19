@@ -60,7 +60,7 @@ Scored on {m['data']['split_sizes']['validation']} luxury validation cars. Tuned
 difference ({ui.inr(d['ci95'][0])} to {ui.inr(d['ci95'][1])}) includes zero, so it is **not clearly better**.
 The app therefore uses the simpler **{NICE[sel['chosen_model']]}**, trained on **{NICE[sel['chosen_training_set']]}**.
 Training on all cars made that model worse on luxury cars.
-""" if not sel["xgboost_clearly_better"] else f"XGBoost was clearly better and is used.")
+""" if not sel["xgboost_clearly_better"] else "XGBoost was clearly better and is used.")
 
 st.header("Test results")
 st.markdown(f"""

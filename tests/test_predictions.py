@@ -63,7 +63,7 @@ def test_metrics_file_contents():
         v = m["test"]["overall"][k]
         assert v["ci95"][0] <= v["value"] <= v["ci95"][1]
     assert 0 < m["conformal"]["test_coverage"] <= 1
-    for b, v in m["test"]["by_brand"].items():
+    for _b, v in m["test"]["by_brand"].items():
         assert v["suppressed"] == (v["n"] < C.MIN_LISTINGS)
 
 

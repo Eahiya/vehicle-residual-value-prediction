@@ -33,7 +33,7 @@ def assign_splits(df: pd.DataFrame, seed: int = C.RANDOM_STATE) -> pd.Series:
         rng.shuffle(g)
         cuts = np.round(cum * len(g)).astype(int)
         start = 0
-        for name, end in zip(names, cuts):
+        for name, end in zip(names, cuts, strict=False):
             for x in g[start:end]:
                 group_to_split[x] = name
             start = end

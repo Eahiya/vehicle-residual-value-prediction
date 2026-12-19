@@ -41,3 +41,11 @@ def test_predict_missing_field(client):
     body = dict(CAR)
     body.pop("engine")
     assert client.post("/predict", json=body).status_code == 422
+
+
+def test_models_endpoint(client):
+    r = client.get("/models")
+    assert r.status_code == 200
+    rows = r.json()
+    assert rows and all(x["listings"] >= C.MIN_LISTINGS for x in rows)
+    assert {"brand", "model", "min_age", "max_age"} <= set(rows[0])

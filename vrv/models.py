@@ -32,7 +32,7 @@ class MedianBaseline(RegressorMixin, BaseEstimator):
 
     def predict(self, X: pd.DataFrame):
         out = []
-        for b, m in zip(X["brand"], X["model"]):
+        for b, m in zip(X["brand"], X["model"], strict=False):
             v = self.model_med_.get((b, m), self.brand_med_.get(b, self.global_med_))
             out.append(v)
         return np.asarray(out, dtype=float)

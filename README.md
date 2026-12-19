@@ -134,6 +134,15 @@ Four pages: **Value My Car** (price, 80% range, SHAP explanation), **Value Over 
 adjustable km per year), **Deal Finder**, and **Method and Limits**. It loads the saved model directly (no API
 needed), formats prices in lakh and crore, and only offers the 15 models with at least 20 listings.
 
+| Value My Car | Value Over Time (with actual listings) |
+|---|---|
+| ![Value My Car](docs/screenshots/value_my_car.png) | ![Value Over Time](docs/screenshots/value_over_time.png) |
+| **Deal Finder** | **On a phone** |
+| ![Deal Finder](docs/screenshots/deal_finder.png) | <img src="docs/screenshots/mobile_value_my_car.png" width="260" alt="Value My Car on a phone"> |
+
+Value My Car also lists similar real listings from the data (same model, within a year of age). Value Over Time
+can overlay every actual listing behind each curve, and Deal Finder results can be downloaded as CSV.
+
 ```bash
 pip install -r requirements.txt
 streamlit run streamlit_app.py
@@ -145,7 +154,8 @@ streamlit run streamlit_app.py
 uvicorn api.main:app --port 8000
 ```
 
-`GET /health`, and `POST /predict` with validated input, for example:
+`GET /health`, `GET /models` (supported models and their typical specification), and `POST /predict` with
+validated input, for example:
 
 ```bash
 curl -X POST localhost:8000/predict -H 'Content-Type: application/json' -d '{"brand":"BMW","model":"5 Series","vehicle_age":5,"km_driven":45000,"seller_type":"Dealer","fuel_type":"Diesel","transmission_type":"Automatic","mileage":18,"engine":1995,"max_power":190,"seats":5}'
@@ -157,6 +167,7 @@ curl -X POST localhost:8000/predict -H 'Content-Type: application/json' -d '{"br
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 bash scripts/run_all.sh        # download → clean → split → SQL → charts → train → tests
+ruff check .                   # lint (also run in CI)
 python scripts/build_docs.py   # regenerate this README from saved outputs
 ```
 

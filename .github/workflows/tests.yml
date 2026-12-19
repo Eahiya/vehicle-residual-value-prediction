@@ -19,6 +19,8 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Lint
+        run: pip install ruff==0.17.8 && ruff check .
       - name: Run tests
         run: python -m pytest -v
       - name: Rebuild data from source and re-run cleaning tests

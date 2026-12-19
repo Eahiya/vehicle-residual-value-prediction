@@ -1,0 +1,12 @@
+line-length = 145
+target-version = "py313"
+extend-exclude = [".venv"]
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731"]
+
+[lint.per-file-ignores]
+"scripts/*" = ["E402"]
+"app/pages/*" = ["E402"]
+"scripts/build_docs.py" = ["E501"]

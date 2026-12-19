@@ -72,6 +72,14 @@ def health() -> dict:
             "trained_utc": art["trained_utc"], "supported_models": len(art["catalogue"])}
 
 
+@app.get("/models")
+def models() -> list[dict]:
+    """Supported models (at least 20 listings) with the typical specification used as defaults."""
+    keep = ["brand", "model", "listings", "min_age", "max_age", "median_km_per_year", "engine", "max_power",
+            "mileage", "seats", "fuel_types", "transmission_types"]
+    return [{k: r[k] for k in keep} for r in load_artifact()["catalogue"]]
+
+
 @app.post("/predict", response_model=PredictionOut)
 def predict(car: CarIn) -> PredictionOut:
     art = load_artifact()

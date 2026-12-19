@@ -71,10 +71,29 @@ with right:
         hovertemplate="%{y}: %{x:+.1f}%<extra></extra>", text=[f"{v:+.0f}%" for v in pct[order]],
         textposition="outside", textfont=dict(color=T.TEXT), cliponaxis=False))
     fig.add_vline(x=0, line=dict(color=T.MUTED, width=1))
-    fig.update_xaxes(ticksuffix="%", title="Effect on estimate vs an average luxury car in the training data")
+    lo, hi = float(min(pct[order].min(), 0)), float(max(pct[order].max(), 0))
+    pad = 0.22 * (hi - lo or 1)
+    fig.update_xaxes(ticksuffix="%", title="Effect on this estimate", range=[lo - pad, hi + pad])
     T.style(fig, height=330)
     fig.update_layout(margin=dict(l=10, r=40, t=10, b=40))
     st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
     ui.note(f"Starting point: {ui.inr(float(np.exp(sv.base_value)))}, the model's average across luxury training "
-            "cars. Each bar is a SHAP value: how far that input moved this estimate, in percent. SHAP describes "
+            "cars. Each bar is a SHAP value: how far that input moved this estimate, in percent, compared with "
+            "that average. SHAP describes "
             "how the model uses the inputs; it does not prove that changing one would change the price.")
+
+st.subheader("Similar listings in the data")
+from vrv.predict import similar_listings  # noqa: E402
+
+sim = similar_listings(r["brand"], r["model"], age, max_rows=10)
+if sim.empty:
+    st.info(f"No {choice} listings within a year of age {age}. Try an age between {r['min_age']} and "
+            f"{r['max_age']}.")
+else:
+    st.dataframe(sim.assign(**{"Asking price": sim.selling_price.map(ui.inr)})[
+        ["vehicle_age", "km_driven", "fuel_type", "transmission_type", "seller_type", "Asking price"]].rename(
+        columns={"vehicle_age": "Age", "km_driven": "Km", "fuel_type": "Fuel", "transmission_type": "Gearbox",
+                 "seller_type": "Seller"}), hide_index=True, use_container_width=True,
+        column_config={"Km": st.column_config.NumberColumn(format="%d")})
+    ui.note(f"Up to 10 historical {choice} listings aged {max(age - 1, 0)} to {age + 1} years, closest age first. "
+            "These are past asking prices, not live offers, and differ in trim and condition.")

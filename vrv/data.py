@@ -25,7 +25,7 @@ def standardise_names(df: pd.DataFrame) -> pd.DataFrame:
         df[col] = df[col].astype(str).str.strip()
     df["brand"] = df["brand"].replace(C.BRAND_ALIASES)
     df["model"] = [
-        C.MODEL_RENAMES.get((b, m), m) for b, m in zip(df["brand"], df["model"])
+        C.MODEL_RENAMES.get((b, m), m) for b, m in zip(df["brand"], df["model"], strict=False)
     ]
     return df
 

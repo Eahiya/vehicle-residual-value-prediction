@@ -56,7 +56,7 @@ def main() -> None:
     Xn, yn = nonlux[C.FEATURES], np.log(nonlux[C.TARGET].to_numpy())
     g_train = feature_groups(parts["train"]).to_numpy()
     report: dict = {
-        "generated_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "generated_utc": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
         "target": "log(selling_price); errors reported in rupees after exp()",
         "data": {"luxury_rows": int(len(df)), "non_luxury_rows_available": int(len(nonlux)),
                  "split_sizes": {s: int(len(p)) for s, p in parts.items()}},
@@ -197,7 +197,7 @@ def main() -> None:
     lux["flag"] = np.select([lux[C.TARGET] > lux["oof_range_high"], lux[C.TARGET] < lux["oof_range_low"]],
                             ["looks overpriced", "looks underpriced"], "within range")
     counts = lux.groupby(["brand", "model"]).size()
-    lux["model_listings"] = [int(counts[(b, m)]) for b, m in zip(lux.brand, lux.model)]
+    lux["model_listings"] = [int(counts[(b, m)]) for b, m in zip(lux.brand, lux.model, strict=False)]
     lux.to_csv(C.OOF_CSV, index=False)
     report["out_of_fold"] = {
         "method": "grouped 5-fold CV over all luxury listings with the chosen model configuration",

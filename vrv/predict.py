@@ -47,7 +47,17 @@ def _feature_of(col: str) -> str:
     return name
 
 
+_EXPLAINERS: dict[int, object] = {}
+
+
 def _explainer(art: dict):
+    key = id(art["pipeline"])
+    if key not in _EXPLAINERS:
+        _EXPLAINERS[key] = _build_explainer(art)
+    return _EXPLAINERS[key]
+
+
+def _build_explainer(art: dict):
     import shap
 
     pipe = art["pipeline"]
@@ -124,3 +134,10 @@ def coverage_caveat() -> str:
     return (f"The range is an {m['nominal_coverage']:.0%} conformal interval; on the held-out test set it "
             f"contained {m['test_coverage']:.1%} of asking prices (95% CI {m['test_coverage_ci95'][0]:.0%}–"
             f"{m['test_coverage_ci95'][1]:.0%}).")
+
+
+def similar_listings(brand: str, model: str, age: int, max_rows: int = 8) -> pd.DataFrame:
+    """Real historical listings of the same model within one year of the given age."""
+    oof = pd.read_csv(C.OOF_CSV)
+    s = oof[(oof.brand == brand) & (oof.model == model) & ((oof.vehicle_age - age).abs() <= 1)]
+    return s.assign(_d=(s.vehicle_age - age).abs()).sort_values(["_d", "km_driven"]).head(max_rows).drop(columns="_d")

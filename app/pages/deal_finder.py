@@ -39,7 +39,7 @@ if v.empty:
 out = v.assign(**{
     "Asking price": v.selling_price.map(ui.inr),
     "Estimate": v.oof_predicted_price.map(ui.inr),
-    "80% range": [f"{ui.inr(lo)} to {ui.inr(hi)}" for lo, hi in zip(v.oof_range_low, v.oof_range_high)],
+    "80% range": [f"{ui.inr(lo)} to {ui.inr(hi)}" for lo, hi in zip(v.oof_range_low, v.oof_range_high, strict=False)],
     "vs estimate": v.price_vs_estimate_pct.map(lambda x: f"{x:+.0f}%"),
     "flag": v.flag.map({"looks underpriced": "Under", "looks overpriced": "Over", "within range": "Within"}),
 })[["car", "Asking price", "Estimate", "vs estimate", "flag", "vehicle_age", "km_driven", "fuel_type",
@@ -47,6 +47,8 @@ out = v.assign(**{
                                             "fuel_type": "Fuel", "seller_type": "Seller", "flag": "Range"})
 st.dataframe(out, hide_index=True, use_container_width=True, height=520,
              column_config={"Km": st.column_config.NumberColumn(format="%d")})
+st.download_button("Download these listings (CSV)", v.drop(columns=["car"]).to_csv(index=False),
+                   file_name="deal_finder_listings.csv", mime="text/csv")
 ui.note(f"A listing is flagged when its asking price falls outside the 80% range around its estimate. "
         f"Across all {m['n']:,} luxury listings, {m['oof_range_coverage']:.0%} fall inside their range, so some "
         "flags are expected by chance alone. A flag is a prompt to look closer (condition, trim, history), "
