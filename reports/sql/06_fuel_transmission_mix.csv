@@ -1,0 +1,5 @@
+fuel_type,transmission_type,listings,share_pct,median_price_lakh
+Diesel,Automatic,949,83.2,21.5
+Petrol,Automatic,175,15.4,22.0
+Petrol,Manual,12,1.1,10.88
+Diesel,Manual,4,0.4,16.5

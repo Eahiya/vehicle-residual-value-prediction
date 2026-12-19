@@ -1,0 +1,14 @@
+brand,age_band,listings,median_price_lakh
+Audi,4-6 yrs,46,26.63
+Audi,7-9 yrs,107,15.0
+Audi,10+ yrs,28,11.0
+BMW,0-3 yrs,76,49.25
+BMW,4-6 yrs,145,28.5
+BMW,7-9 yrs,131,16.75
+BMW,10+ yrs,84,10.0
+Jaguar,4-6 yrs,26,27.9
+Jaguar,7-9 yrs,24,20.43
+Mercedes-Benz,0-3 yrs,31,49.5
+Mercedes-Benz,4-6 yrs,84,34.38
+Mercedes-Benz,7-9 yrs,124,14.75
+Mercedes-Benz,10+ yrs,93,10.0

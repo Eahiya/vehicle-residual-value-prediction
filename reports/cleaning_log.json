@@ -1,0 +1,246 @@
+{
+  "raw_rows": 15411,
+  "steps": [
+    {
+      "step": "drop_rows_with_missing_values",
+      "removed": 0
+    },
+    {
+      "step": "drop_exact_duplicates",
+      "removed": 167
+    },
+    {
+      "step": "rule:price_positive",
+      "rule": "selling_price must be > 0",
+      "rows_breaking_rule": 0
+    },
+    {
+      "step": "rule:age_range",
+      "rule": "vehicle_age must be between 0 and 40 years",
+      "rows_breaking_rule": 0
+    },
+    {
+      "step": "rule:km_nonneg",
+      "rule": "km_driven must be >= 0",
+      "rows_breaking_rule": 0
+    },
+    {
+      "step": "rule:km_per_year",
+      "rule": "km_driven / max(vehicle_age, 1) must be <= 100,000 km per year (about 275 km every day; higher is almost certainly a typo)",
+      "rows_breaking_rule": 13
+    },
+    {
+      "step": "rule:km_total",
+      "rule": "km_driven must be <= 1,000,000",
+      "rows_breaking_rule": 2
+    },
+    {
+      "step": "rule:seats_range",
+      "rule": "seats must be between 2 and 10 (0 seats is impossible)",
+      "rows_breaking_rule": 2
+    },
+    {
+      "step": "rule:engine_range",
+      "rule": "engine must be between 600 and 8,000 cc",
+      "rows_breaking_rule": 0
+    },
+    {
+      "step": "rule:power_range",
+      "rule": "max_power must be between 30 and 1,000 bhp",
+      "rows_breaking_rule": 0
+    },
+    {
+      "step": "rule:mileage_range",
+      "rule": "mileage (fuel efficiency) must be between 2 and 40 km/l (or km/kg)",
+      "rows_breaking_rule": 0
+    }
+  ],
+  "rule_removed_total": 15,
+  "removed_rows": [
+    {
+      "car_name": "Honda City",
+      "brand": "Honda",
+      "vehicle_age": 18,
+      "km_driven": 40000,
+      "seats": 0,
+      "selling_price": 115000,
+      "rules_broken": [
+        "seats_range"
+      ]
+    },
+    {
+      "car_name": "Renault Duster",
+      "brand": "Renault",
+      "vehicle_age": 4,
+      "km_driven": 850000,
+      "seats": 5,
+      "selling_price": 850000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Ford Ecosport",
+      "brand": "Ford",
+      "vehicle_age": 6,
+      "km_driven": 720000,
+      "seats": 5,
+      "selling_price": 675000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Toyota Fortuner",
+      "brand": "Toyota",
+      "vehicle_age": 2,
+      "km_driven": 590000,
+      "seats": 7,
+      "selling_price": 2850000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Toyota Innova",
+      "brand": "Toyota",
+      "vehicle_age": 6,
+      "km_driven": 950000,
+      "seats": 7,
+      "selling_price": 950000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Skoda Rapid",
+      "brand": "Skoda",
+      "vehicle_age": 5,
+      "km_driven": 675000,
+      "seats": 5,
+      "selling_price": 675000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Maruti Ciaz",
+      "brand": "Maruti",
+      "vehicle_age": 4,
+      "km_driven": 480000,
+      "seats": 5,
+      "selling_price": 725000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Honda Jazz",
+      "brand": "Honda",
+      "vehicle_age": 4,
+      "km_driven": 525000,
+      "seats": 5,
+      "selling_price": 525000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Hyundai Creta",
+      "brand": "Hyundai",
+      "vehicle_age": 6,
+      "km_driven": 825000,
+      "seats": 5,
+      "selling_price": 825000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Volkswagen Polo",
+      "brand": "Volkswagen",
+      "vehicle_age": 5,
+      "km_driven": 820000,
+      "seats": 5,
+      "selling_price": 695000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Mercedes-Benz E-Class",
+      "brand": "Mercedes-Benz",
+      "vehicle_age": 9,
+      "km_driven": 1325000,
+      "seats": 5,
+      "selling_price": 1350000,
+      "rules_broken": [
+        "km_per_year",
+        "km_total"
+      ]
+    },
+    {
+      "car_name": "Renault Duster",
+      "brand": "Renault",
+      "vehicle_age": 1,
+      "km_driven": 150000,
+      "seats": 5,
+      "selling_price": 600000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Nissan Kicks",
+      "brand": "Nissan",
+      "vehicle_age": 2,
+      "km_driven": 10000,
+      "seats": 0,
+      "selling_price": 1154000,
+      "rules_broken": [
+        "seats_range"
+      ]
+    },
+    {
+      "car_name": "Maruti Ciaz",
+      "brand": "Maruti",
+      "vehicle_age": 4,
+      "km_driven": 450003,
+      "seats": 5,
+      "selling_price": 690000,
+      "rules_broken": [
+        "km_per_year"
+      ]
+    },
+    {
+      "car_name": "Mahindra XUV500",
+      "brand": "Mahindra",
+      "vehicle_age": 5,
+      "km_driven": 3800000,
+      "seats": 7,
+      "selling_price": 1225000,
+      "rules_broken": [
+        "km_per_year",
+        "km_total"
+      ]
+    }
+  ],
+  "clean_rows_all_brands": 15229,
+  "luxury_rows": 1140,
+  "luxury_rows_by_brand": {
+    "BMW": 436,
+    "Mercedes-Benz": 332,
+    "Audi": 190,
+    "Jaguar": 58,
+    "Land Rover": 50,
+    "Porsche": 21,
+    "Volvo": 20,
+    "Mini": 17,
+    "Lexus": 9,
+    "Bentley": 3,
+    "Maserati": 2,
+    "Ferrari": 1,
+    "Rolls-Royce": 1
+  },
+  "luxury_rows_after_dedup_before_rules": 1141
+}

@@ -1,0 +1,6 @@
+{
+  "train": 625,
+  "test": 172,
+  "calibration": 172,
+  "validation": 171
+}

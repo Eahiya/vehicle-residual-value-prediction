@@ -1,0 +1,14 @@
+brand,listings,median_price_lakh,median_age_years,median_km
+BMW,436,22.88,6.0,48265.0
+Mercedes-Benz,332,18.13,8.0,52485.0
+Audi,190,17.0,8.0,55750.0
+Jaguar,58,25.0,6.0,40000.0
+Land Rover,50,34.88,5.5,63000.0
+Porsche,21,50.0,7.0,46500.0
+Volvo,20,37.5,5.5,62473.0
+Mini,17,18.0,7.0,30000.0
+Lexus,9,47.0,4.0,28000.0
+Bentley,3,81.0,9.0,30000.0
+Maserati,2,61.0,5.0,12250.0
+Rolls-Royce,1,242.0,4.0,5000.0
+Ferrari,1,395.0,2.0,3800.0

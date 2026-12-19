@@ -1,0 +1,1141 @@
+car_name,brand,model,vehicle_age,km_driven,seller_type,fuel_type,transmission_type,mileage,engine,max_power,seats,selling_price,split
+Mini Cooper,Mini,Cooper,4,6000,Dealer,Petrol,Automatic,14.41,1998,189.08,5,3250000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,65000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1425000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,74352,Dealer,Petrol,Automatic,11.74,1796,186.0,5,775000,train
+BMW 5,BMW,5 Series,5,63000,Dealer,Diesel,Automatic,18.59,2993,261.49,5,2600000,train
+BMW 3,BMW,3 Series,5,68000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,2090000,train
+Audi A4,Audi,A4,8,78000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1290000,train
+Audi A4,Audi,A4,5,55000,Dealer,Petrol,Automatic,17.84,1395,147.51,5,1851000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,56000,Dealer,Petrol,Automatic,12.63,1999,177.0,5,2890000,train
+Audi A6,Audi,A6,8,60000,Individual,Diesel,Automatic,17.68,1968,174.33,5,1700000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,58000,Dealer,Petrol,Manual,12.3,1796,185.0,5,1250000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),3,13000,Dealer,Petrol,Automatic,12.19,1997,237.36,4,7000000,train
+Mini Cooper,Mini,Cooper,9,67000,Dealer,Petrol,Automatic,17.33,1998,189.08,4,1325000,train
+Audi Q7,Audi,Q7,9,98000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2000000,train
+BMW Z4,BMW,Z4,1,2000,Dealer,Petrol,Automatic,11.29,2998,335.0,2,8250000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),3,25000,Individual,Petrol,Automatic,9.17,2995,335.25,7,6200000,calibration
+BMW 6,BMW,6 Series,3,30000,Individual,Petrol,Automatic,14.28,1998,254.7,4,5500000,validation
+Jaguar XF,Jaguar,XF,8,50000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2150000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,45000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,775000,train
+BMW X5,BMW,X5,2,19000,Individual,Diesel,Automatic,13.38,2993,265.0,5,7900000,train
+Audi A6,Audi,A6,3,24000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,3490000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,98000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,700000,test
+Porsche Cayenne,Porsche,Cayenne,5,47000,Dealer,Diesel,Automatic,15.15,2967,240.0,5,5975000,train
+BMW 3,BMW,3 Series,10,52420,Dealer,Diesel,Automatic,22.69,1995,190.0,5,750000,train
+BMW 5,BMW,5 Series,5,52890,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2800000,train
+BMW X1,BMW,X1,7,24000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1675000,calibration
+Audi A4,Audi,A4,8,65000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1200000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,160000,Individual,Diesel,Automatic,14.84,2143,170.0,5,700000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),2,12000,Dealer,Diesel,Automatic,12.63,2179,147.5,5,4000000,validation
+Volvo S90,Volvo,S90,5,20400,Dealer,Diesel,Automatic,18.0,1969,190.0,5,3650000,validation
+BMW X1,BMW,X1,2,22450,Dealer,Diesel,Automatic,20.68,1995,190.0,5,3011000,validation
+Audi A6,Audi,A6,7,21000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1800000,test
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,175000,Individual,Diesel,Automatic,11.8,2993,241.6,7,2500000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,86500,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1400000,calibration
+Audi Q7,Audi,Q7,8,28000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2650000,train
+BMW 3,BMW,3 Series,10,98955,Dealer,Diesel,Automatic,13.2,1995,170.0,5,575000,train
+Audi A4,Audi,A4,3,34500,Individual,Diesel,Automatic,18.25,1968,187.74,5,3000000,train
+BMW 3,BMW,3 Series,7,23746,Dealer,Diesel,Automatic,22.69,1995,190.0,5,1600000,train
+Jaguar XF,Jaguar,XF,8,30150,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2011000,test
+Lexus ES,Lexus,ES,4,34000,Dealer,Petrol,Automatic,22.37,2487,214.56,5,4100000,validation
+BMW 3,BMW,3 Series,9,54000,Dealer,Diesel,Automatic,19.62,1995,187.74,5,825000,validation
+Audi A4,Audi,A4,7,56000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1550000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,7,89000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3450000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,20000,Individual,Diesel,Automatic,15.0,2143,204.0,5,3000000,train
+BMW X1,BMW,X1,4,30000,Individual,Diesel,Automatic,20.68,1995,188.0,5,2700000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,41315,Dealer,Petrol,Automatic,11.74,1796,186.0,5,1050000,calibration
+Audi Q7,Audi,Q7,7,120000,Individual,Diesel,Automatic,12.07,2967,241.4,7,2400000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,35400,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1385000,train
+BMW 7,BMW,7 Series,4,18000,Dealer,Diesel,Automatic,17.66,2993,355.37,4,6900000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,48000,Dealer,Diesel,Automatic,16.1,1950,191.7,5,3750000,calibration
+BMW 7,BMW,7 Series,10,78251,Dealer,Diesel,Automatic,14.49,2993,258.0,5,1600000,train
+BMW 5,BMW,5 Series,3,7000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4750000,train
+Audi A4,Audi,A4,10,61000,Individual,Diesel,Automatic,15.2,1968,140.8,5,1000000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,60000,Dealer,Petrol,Manual,12.3,1796,185.0,5,890000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,49000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,3975000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),7,82000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2590000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,70000,Dealer,Diesel,Automatic,12.0,2987,224.0,7,4100000,train
+Audi Q7,Audi,Q7,10,65000,Dealer,Diesel,Automatic,11.33,4134,335.2,7,1890000,train
+Audi A4,Audi,A4,9,23994,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1275000,train
+Volvo XC,Volvo,XC (number not recorded),6,54694,Dealer,Diesel,Manual,11.1,2400,200.0,7,2400000,calibration
+Audi A6,Audi,A6,1,3000,Dealer,Petrol,Automatic,17.01,1984,241.3,5,4600000,test
+BMW 7,BMW,7 Series,13,70000,Dealer,Petrol,Automatic,8.45,2979,321.0,5,750000,calibration
+Maserati Ghibli,Maserati,Ghibli,5,15000,Dealer,Diesel,Automatic,20.41,2987,271.0,5,6200000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,70000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2100000,validation
+Volvo XC,Volvo,XC (number not recorded),11,80000,Dealer,Diesel,Automatic,11.1,2400,200.0,7,1200000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,29000,Individual,Diesel,Automatic,13.0,2987,265.0,5,3500000,calibration
+BMW 6,BMW,6 Series,6,25000,Dealer,Diesel,Automatic,9.52,2993,313.0,4,4490000,validation
+BMW X1,BMW,X1,9,50000,Individual,Diesel,Automatic,17.05,1995,184.0,5,1200000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,7,51000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3495000,train
+BMW 5,BMW,5 Series,10,85000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,999000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,60000,Individual,Petrol,Automatic,11.74,1796,186.0,5,900000,validation
+BMW 3,BMW,3 Series,4,15000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2350000,train
+Audi A4,Audi,A4,8,29000,Dealer,Diesel,Automatic,18.25,1968,187.74,5,1250000,calibration
+Bentley Continental,Bentley,Continental,9,9000,Dealer,Petrol,Automatic,9.5,5998,626.0,4,14500000,train
+BMW 3,BMW,3 Series,6,70000,Individual,Diesel,Automatic,18.88,1995,184.0,5,1750000,validation
+Porsche Cayenne,Porsche,Cayenne,4,36000,Dealer,Petrol,Automatic,12.5,3604,420.0,5,7800000,train
+Porsche Cayenne,Porsche,Cayenne,8,57000,Dealer,Diesel,Automatic,15.15,2967,240.0,5,2890000,train
+BMW 5,BMW,5 Series,3,22000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4400000,calibration
+BMW X1,BMW,X1,2,10000,Individual,Diesel,Automatic,20.68,1995,188.0,5,3650000,test
+BMW 5,BMW,5 Series,7,41000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,1890000,validation
+Audi Q7,Audi,Q7,8,85000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2090000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,67000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,890000,test
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,6,56000,Dealer,Diesel,Automatic,13.5,2987,254.79,5,4500000,test
+Jaguar XF,Jaguar,XF,6,52111,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2150000,validation
+Audi Q7,Audi,Q7,11,155000,Individual,Diesel,Automatic,11.33,4134,335.2,7,2200000,calibration
+Porsche Cayenne,Porsche,Cayenne,5,38646,Dealer,Diesel,Automatic,13.33,3598,300.0,5,7200000,train
+BMW X1,BMW,X1,5,50000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,2250000,calibration
+BMW X1,BMW,X1,10,42545,Dealer,Diesel,Automatic,19.62,1998,190.0,5,1075000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,5,19000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,2500000,validation
+Audi A4,Audi,A4,4,49000,Dealer,Petrol,Automatic,17.84,1395,147.51,5,2650000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,39000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1375000,calibration
+BMW X3,BMW,X3,9,200000,Individual,Diesel,Automatic,16.09,1995,184.0,5,1500000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,40000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,1450000,train
+Audi A4,Audi,A4,9,39000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1195000,test
+BMW 5,BMW,5 Series,9,50000,Dealer,Diesel,Automatic,16.2,2993,258.0,5,1700000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),8,80000,Dealer,Diesel,Automatic,12.39,2179,147.51,5,1275000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,177000,Individual,Diesel,Automatic,14.21,2143,203.0,5,1600000,validation
+Audi Q7,Audi,Q7,7,40000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2375000,train
+Audi A6,Audi,A6,7,64000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1700000,train
+BMW 3,BMW,3 Series,7,70400,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2045000,train
+Mini Cooper,Mini,Cooper,7,55000,Dealer,Diesel,Automatic,23.8,1998,112.0,5,1600000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,10,70000,Dealer,Diesel,Automatic,19.4,2143,204.0,4,1100000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,58000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,1090000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,2,10000,Individual,Diesel,Automatic,16.1,1950,191.7,5,5700000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,66000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,925000,train
+Jaguar XF,Jaguar,XF,7,28001,Dealer,Diesel,Automatic,16.36,2179,187.7,5,1895000,train
+BMW 3,BMW,3 Series,6,44000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,2300000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,12,71000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,851000,test
+Audi A4,Audi,A4,9,110000,Individual,Diesel,Automatic,15.2,1968,140.8,5,940000,test
+Audi A6,Audi,A6,7,52121,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1700000,calibration
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,8,43715,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3500000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,145000,Dealer,Diesel,Automatic,12.81,1999,148.31,7,2850000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,11,78000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,899000,validation
+BMW 6,BMW,6 Series,2,17226,Dealer,Petrol,Automatic,14.28,1998,254.7,4,5000000,validation
+Audi A4,Audi,A4,11,67000,Dealer,Petrol,Automatic,10.8,1984,132.0,5,845000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,26952,Dealer,Diesel,Automatic,13.0,2143,201.1,5,2600000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,68000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1690000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,2,11000,Dealer,Diesel,Automatic,16.1,1950,191.7,5,5275000,test
+Audi A6,Audi,A6,8,56787,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1650000,train
+BMW X3,BMW,X3,2,8620,Dealer,Diesel,Automatic,18.56,1995,187.7,5,6100000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,26000,Dealer,Petrol,Automatic,12.0,1991,184.0,5,4150000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,32000,Dealer,Diesel,Automatic,17.9,2143,168.0,5,3850000,calibration
+BMW 7,BMW,7 Series,5,37000,Dealer,Diesel,Automatic,17.66,2993,261.49,4,6400000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,57000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1125000,train
+Jaguar XF,Jaguar,XF,6,28000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2400000,train
+Audi A6,Audi,A6,10,110000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1000000,validation
+BMW 3,BMW,3 Series,6,37000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,1950000,train
+Audi A6,Audi,A6,4,27000,Dealer,Diesel,Automatic,18.53,1968,187.74,5,2600000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,70001,Dealer,Diesel,Automatic,13.0,2143,204.0,5,2025000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,71000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1185000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,14,85250,Dealer,Petrol,Automatic,10.5,1796,157.7,5,499000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,11,67900,Dealer,Diesel,Automatic,14.94,2143,204.0,5,950000,validation
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,5,41000,Dealer,Petrol,Automatic,7.81,5461,362.9,5,11000000,train
+BMW 6,BMW,6 Series,8,34000,Dealer,Diesel,Automatic,9.52,2993,313.0,4,3499000,train
+Jaguar XF,Jaguar,XF,6,34600,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2545000,train
+Audi Q7,Audi,Q7,6,72000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2900000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,10,90000,Dealer,Diesel,Automatic,13.5,2987,282.0,5,1839000,train
+Jaguar XF,Jaguar,XF,8,33500,Dealer,Diesel,Automatic,16.36,2179,187.7,5,1895000,test
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,4,38000,Dealer,Diesel,Automatic,17.9,2143,170.0,5,3675000,test
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,11,50312,Dealer,Diesel,Automatic,13.5,2987,282.0,5,1455000,calibration
+BMW 5,BMW,5 Series,7,41265,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2799000,train
+BMW 5,BMW,5 Series,2,6000,Dealer,Diesel,Automatic,18.59,2993,261.49,5,5700000,test
+BMW X1,BMW,X1,5,14000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,2850000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,2,7000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,3800000,train
+BMW 5,BMW,5 Series,5,30000,Dealer,Petrol,Automatic,14.04,1997,184.0,5,3000000,train
+BMW 3,BMW,3 Series,7,55000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1685000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,89172,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1400000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),6,40000,Individual,Diesel,Automatic,12.97,2179,187.7,5,5000000,train
+BMW 5,BMW,5 Series,11,21000,Dealer,Petrol,Automatic,10.8,2497,150.0,5,1399000,train
+Audi A6,Audi,A6,8,74000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1600000,validation
+BMW 3,BMW,3 Series,10,51000,Dealer,Diesel,Automatic,16.07,1995,181.0,4,850000,train
+Audi Q7,Audi,Q7,8,128000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,1874000,test
+Audi A4,Audi,A4,7,67700,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1550000,test
+BMW 3,BMW,3 Series,6,65000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,1825000,test
+Audi A4,Audi,A4,9,85250,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1300000,train
+BMW 3,BMW,3 Series,6,40000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2800000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,10,103000,Dealer,Diesel,Automatic,19.4,2143,204.0,4,700000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,100000,Individual,Petrol,Manual,12.3,1796,185.0,5,950000,train
+Porsche Macan,Porsche,Macan,4,30350,Dealer,Petrol,Automatic,13.6,1984,252.0,5,5995000,test
+Audi A6,Audi,A6,9,64000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1650000,train
+BMW 5,BMW,5 Series,8,35000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,1750000,train
+BMW X4,BMW,X4,2,7099,Dealer,Diesel,Automatic,14.71,2993,265.0,5,6500000,train
+BMW X1,BMW,X1,8,180000,Dealer,Diesel,Automatic,19.62,1998,192.0,5,945000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),10,78000,Dealer,Diesel,Automatic,11.49,4367,335.3,5,3400000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,40000,Dealer,Diesel,Automatic,19.71,2143,201.15,5,2850000,validation
+BMW 5,BMW,5 Series,6,55121,Dealer,Diesel,Automatic,18.48,1995,177.0,5,2111000,train
+BMW 3,BMW,3 Series,5,43000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,2250000,train
+BMW 5,BMW,5 Series,8,25500,Dealer,Diesel,Automatic,16.73,2993,218.0,5,2395000,train
+BMW 3,BMW,3 Series,8,22000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,1800000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,63513,Dealer,Petrol,Manual,12.3,1796,185.0,5,1125000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,75000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,1985000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,8,70000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3275000,test
+Audi A4,Audi,A4,5,70000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1685000,test
+Audi Q7,Audi,Q7,12,67000,Individual,Diesel,Automatic,12.07,2967,241.4,7,1000000,test
+BMW 5,BMW,5 Series,4,22000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3350000,calibration
+Audi Q7,Audi,Q7,5,40182,Dealer,Diesel,Automatic,14.75,2967,245.0,7,4800000,test
+Audi A4,Audi,A4,8,35000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1375000,train
+Audi A6,Audi,A6,7,50000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1799000,train
+BMW 5,BMW,5 Series,4,21500,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3300000,train
+BMW 5,BMW,5 Series,3,36000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4200000,test
+Mini Cooper,Mini,Cooper,8,35000,Dealer,Diesel,Automatic,23.8,1998,112.0,5,1490000,test
+BMW 5,BMW,5 Series,10,60000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,1199000,train
+Jaguar XF,Jaguar,XF,5,20837,Dealer,Diesel,Automatic,19.33,1999,177.0,5,3450000,train
+Jaguar XF,Jaguar,XF,7,26000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2550000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,12,78000,Individual,Diesel,Automatic,14.21,2143,203.0,5,660000,train
+BMW X3,BMW,X3,8,110000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,1390000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,13,57000,Dealer,Petrol,Manual,11.7,1796,178.0,5,425000,validation
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,10,57000,Dealer,Petrol,Automatic,10.13,3498,364.9,5,1850000,train
+BMW 3,BMW,3 Series,11,96000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,974000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,3,12000,Dealer,Diesel,Automatic,17.9,2143,167.6,5,4590000,train
+Mini Cooper,Mini,Cooper,7,29000,Dealer,Diesel,Automatic,23.8,1998,112.0,5,1750000,train
+BMW X1,BMW,X1,8,56000,Individual,Diesel,Automatic,17.05,1995,184.0,5,1280000,train
+BMW 5,BMW,5 Series,8,55000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,1500000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,24323,Dealer,Diesel,Automatic,14.84,2143,167.62,5,3375000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,70000,Individual,Petrol,Automatic,10.93,2497,204.0,5,1000000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,73000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1075000,validation
+BMW 5,BMW,5 Series,5,27000,Dealer,Diesel,Automatic,14.69,2993,258.0,5,3200000,train
+BMW 3,BMW,3 Series,7,25000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1699000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,77000,Dealer,Diesel,Automatic,19.27,2143,167.62,5,1050000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),11,120000,Dealer,Diesel,Automatic,12.35,2179,187.74,5,2150000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,35000,Dealer,Petrol,Automatic,12.0,1991,181.03,5,3945000,train
+Audi A6,Audi,A6,8,56000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1700000,train
+Jaguar XF,Jaguar,XF,8,44000,Dealer,Diesel,Automatic,19.33,1999,177.0,5,1675000,train
+BMW 3,BMW,3 Series,5,46000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2650000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,32000,Dealer,Diesel,Automatic,13.0,2143,204.0,5,2350000,calibration
+BMW 3,BMW,3 Series,6,74898,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1600000,test
+Audi A4,Audi,A4,4,36000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,2090000,calibration
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,14,50000,Dealer,Petrol,Automatic,10.13,3498,364.9,5,800000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,59000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,925000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,40000,Individual,Diesel,Automatic,13.0,2143,204.0,5,2070000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,27690,Dealer,Diesel,Automatic,12.81,1999,148.31,7,3200000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,3,15200,Dealer,Diesel,Automatic,16.1,1950,191.7,5,4500000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,46000,Dealer,Petrol,Automatic,10.93,3498,272.0,5,1250000,train
+Volvo XC90,Volvo,XC90,6,80000,Individual,Diesel,Automatic,17.2,1969,235.0,7,4350000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,6,35000,Individual,Petrol,Automatic,14.74,1991,181.04,5,2100000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,40000,Individual,Diesel,Automatic,14.21,2143,203.0,5,1050000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,88000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1150000,validation
+BMW 3,BMW,3 Series,4,57000,Dealer,Petrol,Automatic,15.34,1998,248.0,5,2550000,validation
+Audi A6,Audi,A6,10,105000,Individual,Diesel,Automatic,12.4,2698,179.5,5,857000,test
+BMW 5,BMW,5 Series,6,67000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2575000,calibration
+Audi A4,Audi,A4,9,120000,Individual,Petrol,Automatic,10.8,1984,132.0,5,1100000,calibration
+BMW 3,BMW,3 Series,9,61000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1345000,train
+BMW X1,BMW,X1,3,23000,Dealer,Diesel,Automatic,20.68,1995,190.0,5,3000000,calibration
+BMW X1,BMW,X1,7,116653,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1150000,train
+BMW 7,BMW,7 Series,3,50000,Individual,Diesel,Automatic,16.77,2993,261.49,5,8500000,train
+BMW 7,BMW,7 Series,8,39800,Dealer,Diesel,Automatic,14.49,2993,258.0,5,2550000,test
+BMW X1,BMW,X1,3,22000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,3000000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,88002,Dealer,Diesel,Automatic,15.8,2143,170.0,5,1325000,train
+BMW X3,BMW,X3,5,66000,Dealer,Diesel,Automatic,18.56,1995,187.7,5,2750000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,32000,Dealer,Diesel,Automatic,10.0,2143,170.0,5,2100000,test
+Land Rover Rover,Land Rover,Rover (variant not recorded),10,78000,Dealer,Diesel,Automatic,14.7,2993,241.4,6,2650000,train
+Jaguar F-PACE,Jaguar,F-PACE,5,22000,Dealer,Diesel,Automatic,16.38,1999,177.0,5,4300000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,110500,Dealer,Petrol,Automatic,11.74,1796,186.0,5,900000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,87500,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2550000,train
+BMW 5,BMW,5 Series,4,51000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3300000,validation
+BMW 5,BMW,5 Series,5,51000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2975000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,76500,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1490000,calibration
+Jaguar XF,Jaguar,XF,7,67000,Individual,Diesel,Automatic,16.36,2179,187.7,5,1900000,train
+BMW 5,BMW,5 Series,6,68000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2550000,test
+BMW 7,BMW,7 Series,5,22000,Dealer,Diesel,Automatic,16.77,2993,261.49,5,6100000,train
+Audi A4,Audi,A4,9,75000,Dealer,Diesel,Automatic,14.94,2967,241.4,5,1250000,calibration
+BMW 3,BMW,3 Series,10,63000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,995000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,74024,Dealer,Petrol,Automatic,12.3,1796,185.0,5,1095000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,75000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,675000,train
+BMW X5,BMW,X5,13,61000,Dealer,Diesel,Automatic,11.0,2993,235.0,5,1975000,test
+Audi A4,Audi,A4,6,55200,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1725000,test
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,4,6500,Dealer,Diesel,Automatic,13.5,2987,254.79,5,8150000,train
+Audi A6,Audi,A6,7,52000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1900000,train
+BMW 3,BMW,3 Series,7,50000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1700000,train
+BMW 3,BMW,3 Series,12,114000,Dealer,Petrol,Automatic,12.05,1995,154.0,5,650000,train
+BMW 6,BMW,6 Series,1,5945,Dealer,Diesel,Automatic,17.09,1995,188.0,4,5750000,validation
+BMW 5,BMW,5 Series,6,67000,Dealer,Diesel,Automatic,14.69,2993,258.0,5,2650000,validation
+BMW 3,BMW,3 Series,8,42000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1355000,train
+BMW 7,BMW,7 Series,4,26000,Dealer,Diesel,Automatic,17.66,2993,261.49,4,6600000,train
+Audi A8,Audi,A8,9,75000,Dealer,Diesel,Automatic,11.8,2967,246.7,5,2200000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,6,53000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,4400000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),8,75000,Dealer,Diesel,Automatic,13.33,2993,244.1,5,7800000,calibration
+BMW 5,BMW,5 Series,4,31000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3945000,calibration
+BMW 3,BMW,3 Series,11,97547,Dealer,Diesel,Automatic,16.07,1995,181.0,5,825000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,14000,Individual,Diesel,Automatic,16.1,1950,191.7,5,3900000,validation
+BMW 5,BMW,5 Series,11,65000,Individual,Petrol,Automatic,10.8,2497,215.0,5,1000000,train
+BMW 7,BMW,7 Series,7,33000,Dealer,Diesel,Automatic,16.46,2993,258.0,5,3495000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,33999,Dealer,Petrol,Manual,12.3,1796,185.0,5,1350000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,45000,Dealer,Diesel,Automatic,13.0,2143,204.0,5,2475000,test
+BMW 5,BMW,5 Series,3,43000,Dealer,Diesel,Automatic,18.59,2993,261.49,5,4650000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,90000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,1000000,train
+BMW 5,BMW,5 Series,4,46000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,2850000,train
+BMW X1,BMW,X1,8,102007,Dealer,Diesel,Automatic,20.68,1995,188.0,5,1350000,train
+Audi A4,Audi,A4,9,68370,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1345000,test
+BMW 7,BMW,7 Series,5,56000,Dealer,Diesel,Automatic,16.46,2993,258.0,5,5385000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,14,92000,Dealer,Diesel,Automatic,11.0,2987,198.5,5,525000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,10,70000,Dealer,Petrol,Automatic,7.81,5461,362.9,5,2275000,train
+BMW 5,BMW,5 Series,10,67512,Dealer,Diesel,Automatic,18.48,1995,177.0,5,1250000,test
+BMW X3,BMW,X3,5,35000,Dealer,Diesel,Automatic,18.56,1995,187.7,5,3400000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,54000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,1475000,train
+BMW 3,BMW,3 Series,6,38000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,2250000,test
+BMW 3,BMW,3 Series,9,76728,Dealer,Diesel,Automatic,22.69,1995,190.0,5,1050000,train
+Jaguar XF,Jaguar,XF,6,25000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,2790000,calibration
+BMW 6,BMW,6 Series,8,30000,Dealer,Diesel,Automatic,9.52,2993,313.0,4,4100000,train
+Audi A4,Audi,A4,9,52000,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1500000,train
+BMW 7,BMW,7 Series,6,60000,Dealer,Diesel,Automatic,14.49,2993,258.0,5,3900000,train
+Jaguar F-PACE,Jaguar,F-PACE,2,10000,Individual,Diesel,Automatic,16.38,1999,177.0,5,6300000,calibration
+BMW 3,BMW,3 Series,4,30000,Individual,Petrol,Automatic,15.34,1998,249.0,5,4000000,validation
+BMW 3,BMW,3 Series,8,54000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1245000,train
+BMW 7,BMW,7 Series,4,21119,Dealer,Diesel,Automatic,16.46,2993,258.0,5,7500000,validation
+Jaguar XF,Jaguar,XF,10,45000,Individual,Diesel,Automatic,14.74,2993,270.9,5,2800000,calibration
+BMW X5,BMW,X5,5,46000,Dealer,Diesel,Automatic,15.97,2993,258.0,5,3850000,train
+Ferrari GTC4Lusso,Ferrari,GTC4Lusso,2,3800,Dealer,Petrol,Automatic,4.0,3855,601.0,4,39500000,train
+Porsche Cayenne,Porsche,Cayenne,7,110000,Dealer,Diesel,Automatic,15.15,2967,240.0,5,4500000,train
+Audi A4,Audi,A4,9,76000,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1375000,test
+BMW X5,BMW,X5,9,95000,Dealer,Diesel,Automatic,11.0,2993,235.0,5,2150000,validation
+Jaguar XF,Jaguar,XF,6,29000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,3200000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,12,107591,Dealer,Diesel,Automatic,11.0,2987,198.5,5,1200000,calibration
+Mercedes-Benz GLS,Mercedes-Benz,GLS,3,47000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,6600000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,9,50000,Individual,Diesel,Automatic,13.5,2987,282.0,5,3000000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,70000,Individual,Diesel,Automatic,14.84,2143,170.0,5,1350000,train
+Audi Q7,Audi,Q7,9,129000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,1950000,train
+BMW X1,BMW,X1,2,40000,Dealer,Diesel,Automatic,19.62,1998,192.0,5,3450000,validation
+BMW X3,BMW,X3,7,66000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2675000,validation
+Audi A6,Audi,A6,10,85000,Individual,Diesel,Automatic,17.68,1968,174.33,5,1550000,train
+BMW 3,BMW,3 Series,8,90000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1375000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,10,82000,Dealer,Diesel,Automatic,13.5,2987,254.79,5,2450000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,112000,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1450000,validation
+BMW 3,BMW,3 Series,5,76000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,2700000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,7,34000,Dealer,Petrol,Automatic,9.26,3498,301.8,4,3600000,validation
+BMW 3,BMW,3 Series,5,13500,Dealer,Diesel,Automatic,22.69,1995,190.0,5,2275000,train
+BMW 5,BMW,5 Series,6,120000,Individual,Diesel,Automatic,14.69,2993,258.0,5,2200000,test
+Jaguar XF,Jaguar,XF,10,70000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,1550000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,13,99000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,995000,calibration
+Mercedes-Benz GLS,Mercedes-Benz,GLS,3,48000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,6600000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,140000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1500000,train
+BMW 3,BMW,3 Series,5,96500,Dealer,Diesel,Automatic,19.59,1995,184.0,5,2500000,train
+BMW X5,BMW,X5,11,95000,Dealer,Diesel,Automatic,11.7,2993,245.0,5,1899000,train
+Jaguar XF,Jaguar,XF,4,34600,Dealer,Diesel,Automatic,19.33,1999,177.0,5,3500000,train
+Audi Q7,Audi,Q7,9,130000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,1950000,train
+BMW 3,BMW,3 Series,6,40000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,3000000,train
+Audi A4,Audi,A4,3,17000,Dealer,Petrol,Automatic,17.84,1395,147.51,5,3400000,calibration
+BMW 3,BMW,3 Series,11,51000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,925000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),7,40000,Dealer,Diesel,Automatic,12.65,2993,255.0,5,6300000,train
+BMW 6,BMW,6 Series,3,12000,Dealer,Diesel,Automatic,17.09,2993,261.4,4,6400000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,3,20000,Dealer,Diesel,Automatic,17.9,2143,167.6,5,5100000,validation
+BMW 5,BMW,5 Series,10,136000,Dealer,Diesel,Automatic,16.2,2993,235.0,5,1699000,train
+BMW X3,BMW,X3,9,80000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,1850000,train
+BMW X5,BMW,X5,6,70000,Dealer,Diesel,Automatic,15.3,2993,258.0,5,3500000,train
+Jaguar XF,Jaguar,XF,6,60000,Individual,Diesel,Automatic,16.36,2179,187.7,5,2400000,train
+Porsche Cayenne,Porsche,Cayenne,9,87000,Dealer,Diesel,Automatic,15.15,2967,240.0,5,4200000,calibration
+BMW 3,BMW,3 Series,11,141000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,999000,train
+BMW 3,BMW,3 Series,9,158000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,1250000,validation
+Audi A6,Audi,A6,6,100000,Dealer,Diesel,Automatic,18.53,1968,187.74,5,2275000,train
+BMW X1,BMW,X1,5,36806,Dealer,Diesel,Automatic,20.68,1995,188.0,5,2700000,train
+Jaguar XF,Jaguar,XF,8,79000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,2500000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,72000,Dealer,Diesel,Automatic,15.8,2143,170.0,5,1275000,train
+BMW 3,BMW,3 Series,4,50000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,3300000,validation
+Audi A4,Audi,A4,5,30000,Dealer,Diesel,Automatic,18.25,1968,187.74,5,2400000,validation
+BMW X5,BMW,X5,7,39000,Dealer,Diesel,Automatic,15.3,2993,258.0,5,3995000,test
+Audi A4,Audi,A4,7,52100,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1650000,train
+Audi A6,Audi,A6,6,67000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,2650000,calibration
+Audi A6,Audi,A6,7,49000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,2200000,test
+BMW 3,BMW,3 Series,7,85875,Dealer,Diesel,Automatic,13.2,1995,170.0,5,1600000,train
+BMW 7,BMW,7 Series,6,24000,Dealer,Diesel,Automatic,14.49,2993,258.0,5,5400000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,11,84000,Dealer,Diesel,Automatic,13.5,2987,282.0,5,1899000,train
+BMW 3,BMW,3 Series,10,63500,Dealer,Diesel,Automatic,16.07,1995,181.0,4,1150000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,72279,Dealer,Diesel,Automatic,14.21,2143,203.0,5,2150000,train
+Audi A4,Audi,A4,6,84000,Dealer,Diesel,Automatic,18.25,1968,187.74,5,1950000,validation
+BMW 5,BMW,5 Series,9,85000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,1525000,validation
+Jaguar XE,Jaguar,XE,4,91795,Dealer,Diesel,Automatic,13.5,1999,177.0,5,2950000,train
+Volvo XC,Volvo,XC (number not recorded),8,122000,Dealer,Diesel,Automatic,11.1,2400,200.0,7,2450000,train
+Audi A4,Audi,A4,8,80000,Individual,Petrol,Automatic,15.64,1798,167.62,5,1485000,calibration
+Audi A6,Audi,A6,5,16000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,3300000,calibration
+Audi A4,Audi,A4,10,38000,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1500000,train
+BMW 3,BMW,3 Series,12,64495,Dealer,Diesel,Automatic,16.07,1995,181.0,5,850000,calibration
+Mini Cooper,Mini,Cooper,7,21800,Dealer,Petrol,Automatic,15.6,1598,120.7,5,2000000,train
+BMW 3,BMW,3 Series,10,90000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,895000,train
+Audi A4,Audi,A4,8,55500,Dealer,Diesel,Automatic,15.2,1968,140.8,5,1500000,validation
+Porsche Cayenne,Porsche,Cayenne,6,38000,Dealer,Diesel,Automatic,13.5,2967,240.0,5,6300000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,12,107742,Dealer,Diesel,Automatic,11.0,2987,198.5,5,1175000,train
+Audi A8,Audi,A8,6,25000,Dealer,Diesel,Automatic,11.8,2967,246.7,5,5500000,test
+Audi A6,Audi,A6,5,35000,Dealer,Diesel,Automatic,18.53,1968,187.74,5,3000000,validation
+BMW 5,BMW,5 Series,9,90000,Dealer,Diesel,Automatic,16.73,2993,218.0,5,1650000,train
+Jaguar XF,Jaguar,XF,10,61000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,1690000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,8,120000,Dealer,Diesel,Automatic,12.0,2987,224.0,7,3575000,train
+BMW 3,BMW,3 Series,8,15000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1900000,train
+Audi A4,Audi,A4,9,64705,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1350000,train
+Audi A4,Audi,A4,11,70000,Dealer,Petrol,Automatic,10.8,1984,132.0,5,1200000,train
+BMW 5,BMW,5 Series,4,5200,Dealer,Diesel,Automatic,22.48,1995,187.74,5,5350000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,24500,Dealer,Diesel,Automatic,14.84,2143,170.0,5,2950000,train
+BMW X1,BMW,X1,5,40000,Individual,Diesel,Automatic,20.68,1995,188.0,5,2900000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,65000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,2250000,train
+BMW 3,BMW,3 Series,13,94603,Dealer,Petrol,Automatic,10.9,2497,215.0,5,650000,validation
+BMW 3,BMW,3 Series,4,36000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,3100000,calibration
+BMW 3,BMW,3 Series,8,105000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1465000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,25000,Individual,Diesel,Automatic,10.0,2148,170.0,5,2100000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,30000,Dealer,Petrol,Automatic,11.5,1991,245.0,5,3800000,train
+BMW 3,BMW,3 Series,3,44000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,3400000,test
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,64000,Dealer,Diesel,Automatic,12.63,2179,147.5,5,3290000,train
+BMW 3,BMW,3 Series,6,55000,Dealer,Diesel,Automatic,19.59,1995,187.74,5,2550000,test
+Audi A6,Audi,A6,5,54945,Dealer,Diesel,Automatic,17.68,1968,174.33,5,3200000,train
+Audi A4,Audi,A4,4,53700,Individual,Diesel,Automatic,18.25,1968,187.74,5,1760000,calibration
+Volvo XC,Volvo,XC (number not recorded),5,90300,Dealer,Diesel,Manual,11.1,2400,200.0,7,4050000,calibration
+Volvo XC60,Volvo,XC60,8,95000,Dealer,Diesel,Automatic,14.7,1984,181.0,5,1600000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,79090,Dealer,Diesel,Automatic,11.3,2987,254.8,7,4500000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,94000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1350000,test
+Audi A4,Audi,A4,2,10950,Individual,Diesel,Automatic,18.25,1968,187.74,5,4200000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),7,85000,Individual,Diesel,Automatic,12.35,2179,187.74,5,1800000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,45000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,2650000,train
+Porsche Panamera,Porsche,Panamera,11,25000,Dealer,Petrol,Automatic,7.5,4806,394.3,4,3800000,validation
+BMW X1,BMW,X1,9,70000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1350000,train
+Porsche Cayenne,Porsche,Cayenne,6,25000,Dealer,Diesel,Automatic,13.5,2967,240.0,5,6100000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,68000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,2450000,train
+BMW 3,BMW,3 Series,5,71000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2650000,validation
+Jaguar XF,Jaguar,XF,4,36000,Individual,Diesel,Automatic,19.33,1999,177.0,5,4000000,test
+BMW 3,BMW,3 Series,7,52500,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1875000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,35000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,2395000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,51000,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1675000,train
+Audi A4,Audi,A4,10,95000,Dealer,Petrol,Automatic,15.64,1798,167.62,5,1000000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,46001,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1650000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,70000,Individual,Diesel,Automatic,11.5,2987,210.0,5,1800000,validation
+Audi A4,Audi,A4,7,65000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1850000,train
+BMW 5,BMW,5 Series,6,113000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,2500000,validation
+Jaguar XF,Jaguar,XF,7,40000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,3400000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,9,30000,Dealer,Diesel,Automatic,13.5,2987,254.79,5,3300000,validation
+BMW 3,BMW,3 Series,10,90000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,1175000,train
+BMW 3,BMW,3 Series,6,87000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2480000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,134000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1200000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,72000,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1400000,train
+BMW 5,BMW,5 Series,8,33000,Dealer,Diesel,Automatic,17.09,1995,218.0,5,2500000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,14,52487,Dealer,Diesel,Automatic,11.0,2987,198.5,5,1050000,validation
+BMW 3,BMW,3 Series,12,81297,Dealer,Diesel,Automatic,16.07,1995,181.0,5,1000000,train
+Mini Cooper,Mini,Cooper,8,40000,Dealer,Diesel,Automatic,23.8,1998,112.0,5,1800000,validation
+BMW 7,BMW,7 Series,15,99900,Dealer,Petrol,Automatic,8.45,2979,321.0,5,925000,calibration
+BMW 7,BMW,7 Series,4,50000,Dealer,Diesel,Automatic,16.77,2993,261.49,5,6750000,train
+BMW 3,BMW,3 Series,5,13900,Dealer,Diesel,Automatic,22.69,1995,190.0,5,2300000,calibration
+BMW 3,BMW,3 Series,2,10000,Individual,Diesel,Automatic,22.69,1995,190.0,5,4500000,test
+BMW 5,BMW,5 Series,10,89000,Individual,Diesel,Automatic,16.2,2993,258.0,5,2000000,train
+Jaguar XF,Jaguar,XF,5,39000,Dealer,Petrol,Automatic,10.8,1999,237.4,5,2950000,train
+Mini Cooper,Mini,Cooper,7,51000,Dealer,Petrol,Automatic,19.23,1598,98.0,5,1800000,test
+BMW X5,BMW,X5,11,96714,Dealer,Diesel,Automatic,11.0,2993,235.0,5,1375000,train
+Jaguar XF,Jaguar,XF,6,20000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,3500000,calibration
+Mini Cooper,Mini,Cooper,9,24000,Dealer,Petrol,Automatic,17.33,1998,189.08,4,1750000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,1198,Dealer,Petrol,Automatic,12.0,1991,184.0,5,5743000,test
+BMW 3,BMW,3 Series,9,50000,Individual,Diesel,Automatic,16.07,1995,181.0,4,1100000,train
+BMW X1,BMW,X1,9,92000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1200000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,75000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1575000,test
+Volvo S90,Volvo,S90,3,18000,Dealer,Diesel,Automatic,18.0,1969,190.0,5,4750000,test
+Volvo XC60,Volvo,XC60,9,124000,Dealer,Diesel,Automatic,14.7,1985,163.0,5,1400000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,65000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,2100000,calibration
+BMW 3,BMW,3 Series,6,56000,Dealer,Diesel,Automatic,19.59,1995,187.74,5,2675000,train
+BMW X3,BMW,X3,12,89791,Dealer,Diesel,Automatic,16.55,2993,258.0,5,1350000,train
+BMW X1,BMW,X1,3,28000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,3300000,train
+BMW 5,BMW,5 Series,6,28000,Dealer,Diesel,Automatic,14.69,2993,258.0,5,3900000,calibration
+BMW 5,BMW,5 Series,5,40000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3350000,test
+BMW X1,BMW,X1,3,12000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,3300000,train
+Jaguar XF,Jaguar,XF,7,69000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2100000,train
+Volvo S90,Volvo,S90,4,40000,Dealer,Diesel,Automatic,18.0,1969,190.0,5,3850000,train
+Volvo XC60,Volvo,XC60,9,99000,Dealer,Diesel,Automatic,14.7,1985,163.0,5,1600000,train
+BMW 5,BMW,5 Series,4,20000,Individual,Diesel,Automatic,18.59,2993,261.49,5,5350000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,64000,Dealer,Diesel,Automatic,12.51,2179,187.7,7,3290000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),4,45000,Dealer,Diesel,Automatic,15.68,1999,177.0,5,4350000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,6,18000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,2850000,calibration
+Audi A4,Audi,A4,10,130000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1325000,train
+BMW X1,BMW,X1,7,65180,Dealer,Diesel,Automatic,15.06,1995,177.0,5,1345000,calibration
+BMW 5,BMW,5 Series,8,60000,Individual,Diesel,Automatic,18.12,1995,190.0,5,1850000,validation
+Audi A6,Audi,A6,10,88402,Dealer,Diesel,Automatic,14.57,2967,241.38,5,1650000,validation
+BMW X1,BMW,X1,4,60000,Individual,Diesel,Automatic,20.68,1995,190.0,5,2700000,train
+Audi A4,Audi,A4,8,58000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1495000,train
+Jaguar XF,Jaguar,XF,8,25000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2650000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,14,52483,Dealer,Diesel,Automatic,11.0,2987,198.5,5,1050000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,30000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,2950000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,78000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1100000,train
+BMW 5,BMW,5 Series,4,25000,Dealer,Diesel,Automatic,14.69,2993,258.0,5,5500000,train
+BMW 3,BMW,3 Series,7,89000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1650000,test
+BMW X1,BMW,X1,8,50000,Dealer,Diesel,Automatic,19.62,1998,192.0,5,1650000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,5,10000,Dealer,Diesel,Automatic,19.4,2143,204.0,4,4900000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,36500,Dealer,Diesel,Automatic,13.0,2143,204.0,5,2790000,validation
+BMW X3,BMW,X3,4,49000,Dealer,Diesel,Automatic,16.55,2993,258.0,5,3900000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,89000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2300000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,7,33000,Dealer,Petrol,Automatic,9.26,3498,306.0,4,3600000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,82000,Dealer,Diesel,Automatic,11.5,2987,210.0,5,1850000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,14,77000,Dealer,Diesel,Automatic,11.0,2987,198.5,5,750000,calibration
+Audi A6,Audi,A6,8,83000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,2250000,calibration
+BMW 7,BMW,7 Series,6,24501,Dealer,Diesel,Automatic,16.46,2993,258.0,5,4990000,train
+BMW 3,BMW,3 Series,5,60000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2950000,test
+BMW X1,BMW,X1,10,88831,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1050000,calibration
+BMW X5,BMW,X5,6,75000,Dealer,Diesel,Automatic,13.38,2993,265.0,5,4000000,train
+BMW 3,BMW,3 Series,10,35000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,1150000,train
+Jaguar XF,Jaguar,XF,6,52353,Individual,Diesel,Automatic,16.36,2179,187.7,5,2400000,train
+Audi A6,Audi,A6,9,77000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1750000,test
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,6,115000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3700000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,59000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1280000,validation
+Audi A4,Audi,A4,4,40000,Individual,Petrol,Automatic,17.84,1395,147.51,5,3100000,train
+BMW X3,BMW,X3,8,37000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2375000,train
+BMW X5,BMW,X5,5,85000,Individual,Diesel,Automatic,15.97,2993,258.0,5,3600000,train
+BMW 3,BMW,3 Series,5,12000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,2300000,test
+BMW 3,BMW,3 Series,8,38132,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1399000,train
+BMW X1,BMW,X1,4,40100,Dealer,Diesel,Automatic,20.68,1995,188.0,5,2499000,calibration
+BMW X1,BMW,X1,4,40000,Dealer,Diesel,Automatic,19.62,1998,192.0,5,2499000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,16,123374,Dealer,Petrol,Automatic,11.2,2497,203.0,5,421000,train
+Audi A6,Audi,A6,8,51000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1750000,train
+BMW 3,BMW,3 Series,9,50000,Individual,Diesel,Automatic,18.88,1995,184.0,5,1200000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),4,60000,Individual,Diesel,Automatic,12.83,2179,147.5,7,3800000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,10000,Individual,Diesel,Automatic,13.0,2143,201.1,5,3600000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,7,8000,Dealer,Petrol,Automatic,9.26,3498,306.0,4,4200000,test
+BMW 3,BMW,3 Series,2,2000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,4300000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,140000,Dealer,Diesel,Automatic,13.0,2987,265.0,5,2550000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,52000,Dealer,Diesel,Automatic,13.0,2143,204.0,5,2950000,train
+BMW 3,BMW,3 Series,7,90000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2025000,test
+Audi Q7,Audi,Q7,6,70000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2900000,train
+BMW X1,BMW,X1,5,24000,Dealer,Diesel,Automatic,19.62,1998,192.0,5,2575000,train
+BMW 3,BMW,3 Series,12,15000,Individual,Petrol,Automatic,12.05,1995,154.0,5,750000,validation
+Porsche Cayenne,Porsche,Cayenne,8,120000,Individual,Diesel,Automatic,15.15,2967,240.0,5,5000000,train
+BMW 3,BMW,3 Series,11,63000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,750000,train
+BMW X1,BMW,X1,10,70000,Individual,Diesel,Automatic,17.05,1995,184.0,5,1000000,train
+Volvo XC90,Volvo,XC90,3,33000,Dealer,Diesel,Automatic,17.2,1969,235.0,7,5499000,train
+Mercedes-Benz GLS,Mercedes-Benz,GLS,5,71000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,5375000,test
+Audi A8,Audi,A8,8,131473,Dealer,Diesel,Automatic,11.8,2967,246.7,5,2900000,train
+BMW X1,BMW,X1,3,18000,Dealer,Diesel,Automatic,19.62,1998,192.0,5,3350000,test
+BMW 5,BMW,5 Series,4,45000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3915000,train
+BMW X5,BMW,X5,6,95500,Dealer,Diesel,Automatic,15.3,2993,258.0,5,3350000,train
+BMW X5,BMW,X5,12,90000,Dealer,Diesel,Automatic,15.97,2993,258.0,7,1600000,train
+Jaguar XF,Jaguar,XF,9,73000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,1299000,train
+BMW 3,BMW,3 Series,6,41000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,1999000,validation
+BMW 6,BMW,6 Series,8,24000,Dealer,Diesel,Automatic,9.52,2993,313.0,4,4000000,validation
+Audi A4,Audi,A4,7,15000,Individual,Diesel,Automatic,14.94,2967,241.4,5,2100000,train
+Audi A4,Audi,A4,11,60000,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1250000,train
+BMW 3,BMW,3 Series,4,52000,Dealer,Diesel,Automatic,19.59,1995,187.74,5,3300000,train
+BMW X1,BMW,X1,5,32000,Individual,Diesel,Automatic,17.05,1995,184.0,5,2500000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,10948,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1350000,test
+BMW X3,BMW,X3,8,39000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2375000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),10,65000,Dealer,Diesel,Automatic,10.2,3628,308.0,7,2899000,train
+Audi A4,Audi,A4,7,88720,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1900000,train
+BMW X1,BMW,X1,9,65000,Dealer,Diesel,Automatic,15.06,1995,177.0,5,850000,train
+BMW 7,BMW,7 Series,6,30000,Individual,Diesel,Automatic,16.46,2993,258.0,5,5500000,calibration
+Audi A4,Audi,A4,10,69000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,925000,train
+Audi A4,Audi,A4,11,74000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1100000,train
+BMW X5,BMW,X5,5,47270,Dealer,Diesel,Automatic,15.97,2993,258.0,5,4150000,validation
+BMW 3,BMW,3 Series,6,31000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2150000,validation
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,7,93000,Dealer,Diesel,Automatic,12.0,2987,224.0,7,3450000,calibration
+BMW 3,BMW,3 Series,4,35000,Individual,Diesel,Automatic,21.76,1995,188.0,5,3100000,train
+BMW 6,BMW,6 Series,3,12500,Individual,Petrol,Automatic,14.28,1998,258.0,4,5200000,train
+Audi A6,Audi,A6,8,59654,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1449000,validation
+BMW 5,BMW,5 Series,13,50000,Dealer,Petrol,Automatic,10.8,2497,215.0,5,790000,calibration
+BMW 3,BMW,3 Series,11,83001,Dealer,Diesel,Automatic,16.07,1995,181.0,5,1175000,train
+BMW 7,BMW,7 Series,3,19000,Dealer,Diesel,Automatic,17.66,2993,355.37,4,8500000,train
+BMW Z4,BMW,Z4,6,27000,Dealer,Petrol,Automatic,10.37,2979,301.72,2,3999000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,49000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,999000,calibration
+Lexus NX,Lexus,NX,3,44000,Dealer,Petrol,Automatic,18.32,2499,194.3,5,4500000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,11,58000,Individual,Petrol,Automatic,11.7,1796,178.0,5,840000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,6,24000,Dealer,Diesel,Automatic,15.8,2143,170.0,5,4200000,train
+Volvo XC60,Volvo,XC60,6,120000,Dealer,Diesel,Automatic,11.2,2400,215.0,5,1800000,train
+BMW 5,BMW,5 Series,11,93800,Dealer,Diesel,Automatic,16.73,2993,218.0,5,1450000,train
+BMW 3,BMW,3 Series,3,40000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,3580000,test
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,9,186900,Dealer,Diesel,Automatic,11.3,2987,254.8,7,1690000,train
+Audi A4,Audi,A4,7,32000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1780000,train
+Lexus ES,Lexus,ES,4,24000,Dealer,Petrol,Automatic,22.37,2487,214.56,5,4700000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,36000,Dealer,Diesel,Automatic,13.0,2143,204.0,5,2790000,train
+BMW 7,BMW,7 Series,3,16000,Dealer,Diesel,Automatic,16.77,2993,261.49,5,8200000,train
+Jaguar XF,Jaguar,XF,7,19000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2100000,train
+BMW 3,BMW,3 Series,6,39000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,1890000,train
+BMW 3,BMW,3 Series,9,34000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,995000,test
+BMW 3,BMW,3 Series,4,20000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,2900000,calibration
+Jaguar XF,Jaguar,XF,9,73001,Dealer,Diesel,Automatic,14.74,2993,270.9,5,1299000,train
+BMW X3,BMW,X3,8,73000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2175000,train
+BMW 3,BMW,3 Series,4,33000,Dealer,Diesel,Automatic,19.59,1995,187.74,5,3450000,test
+BMW X1,BMW,X1,11,106271,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1150000,train
+BMW 5,BMW,5 Series,4,44000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4200000,test
+Mercedes-Benz GLS,Mercedes-Benz,GLS,4,37000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,7000000,train
+BMW 3,BMW,3 Series,9,41500,Individual,Petrol,Automatic,12.05,1995,154.0,5,800000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,29000,Dealer,Petrol,Automatic,14.74,1991,181.03,5,1250000,calibration
+Mercedes-Benz GLS,Mercedes-Benz,GLS,3,28000,Dealer,Petrol,Automatic,8.9,2996,333.0,7,6950000,train
+BMW 3,BMW,3 Series,8,83000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1155000,train
+BMW X1,BMW,X1,3,80000,Dealer,Diesel,Automatic,20.68,1995,190.0,5,2000000,train
+BMW 3,BMW,3 Series,4,26000,Dealer,Diesel,Automatic,19.62,1995,187.74,5,2500000,train
+Audi A4,Audi,A4,8,43000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1350000,train
+Porsche Cayenne,Porsche,Cayenne,12,126000,Individual,Petrol,Automatic,8.5,4806,500.0,5,2000000,validation
+BMW 3,BMW,3 Series,3,28000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,3600000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,1,10000,Dealer,Diesel,Automatic,12.6,1950,194.0,5,4000000,train
+BMW 3,BMW,3 Series,6,45000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,1890000,train
+BMW 3,BMW,3 Series,8,83000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1170000,train
+Audi Q7,Audi,Q7,1,4000,Dealer,Diesel,Automatic,14.75,2967,245.0,7,6800000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,2,4000,Dealer,Petrol,Automatic,11.5,1991,245.0,5,4800000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,55000,Dealer,Diesel,Automatic,11.5,2987,210.0,5,1275000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,6800,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1490000,train
+BMW 5,BMW,5 Series,4,36000,Dealer,Petrol,Automatic,14.04,1997,184.0,5,3100000,calibration
+Lexus ES,Lexus,ES,4,33000,Dealer,Petrol,Automatic,22.37,2487,214.56,5,4100000,train
+BMW X5,BMW,X5,7,68000,Dealer,Diesel,Automatic,11.7,2993,245.0,5,3200000,train
+BMW 7,BMW,7 Series,9,70000,Dealer,Petrol,Automatic,8.45,2979,321.0,5,1900000,calibration
+BMW 3,BMW,3 Series,6,33000,Dealer,Diesel,Automatic,19.62,1995,187.74,5,2050000,train
+BMW X5,BMW,X5,2,7000,Dealer,Diesel,Automatic,13.38,2993,265.0,5,7985000,train
+Mercedes-AMG C,Mercedes-Benz,C-Class,4,24000,Dealer,Petrol,Automatic,11.9,2996,362.07,5,5100000,train
+BMW 3,BMW,3 Series,9,60000,Individual,Diesel,Automatic,16.07,1995,181.0,4,950000,train
+Porsche Cayenne,Porsche,Cayenne,4,24000,Dealer,Petrol,Automatic,12.5,3604,440.0,5,11100000,calibration
+Audi A4,Audi,A4,7,50000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1450000,train
+BMW X4,BMW,X4,2,9500,Dealer,Diesel,Automatic,16.78,1995,190.0,5,4950000,calibration
+BMW 3,BMW,3 Series,10,32000,Dealer,Diesel,Automatic,16.07,1995,181.0,4,900000,calibration
+Audi A4,Audi,A4,8,48000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1175000,train
+BMW X1,BMW,X1,3,25000,Dealer,Diesel,Automatic,20.68,1995,190.0,5,2500000,calibration
+Audi A6,Audi,A6,5,20010,Dealer,Diesel,Automatic,18.53,1968,187.74,5,2800000,validation
+BMW 6,BMW,6 Series,12,65000,Dealer,Petrol,Automatic,7.94,4395,450.0,4,1500000,train
+Audi A4,Audi,A4,4,45500,Individual,Diesel,Automatic,18.25,1968,187.74,5,2800000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,12,51000,Individual,Petrol,Automatic,10.13,3498,364.9,5,1350000,train
+BMW 5,BMW,5 Series,3,34000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3700000,train
+BMW 5,BMW,5 Series,2,18000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4500000,train
+Audi A6,Audi,A6,9,36000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1375000,validation
+BMW 5,BMW,5 Series,4,55000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3600000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,75000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1475000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,63000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,1275000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,60004,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1349000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,83000,Dealer,Petrol,Automatic,12.0,1991,184.0,5,1070000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,3,15000,Dealer,Petrol,Automatic,11.5,2996,362.0,5,6000000,train
+BMW 5,BMW,5 Series,3,55000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3990000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,35000,Individual,Diesel,Automatic,11.3,2987,254.8,7,4300000,train
+BMW 6,BMW,6 Series,2,2300,Individual,Diesel,Automatic,17.09,1995,188.0,4,5899000,train
+BMW 3,BMW,3 Series,6,49000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1890000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,38000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1200000,train
+Audi Q7,Audi,Q7,4,71000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,4700000,validation
+Mercedes-Benz GLS,Mercedes-Benz,GLS,3,28000,Dealer,Petrol,Automatic,8.9,2996,333.0,7,7000000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,66000,Dealer,Diesel,Manual,15.8,2148,170.0,5,899000,train
+BMW 5,BMW,5 Series,13,59869,Dealer,Petrol,Automatic,10.6,2996,258.0,5,550000,train
+BMW 3,BMW,3 Series,9,75000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1290000,calibration
+BMW X1,BMW,X1,9,60000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,800000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,3,8000,Dealer,Petrol,Automatic,14.74,1991,181.04,5,3650000,calibration
+Mercedes-Benz GLS,Mercedes-Benz,GLS,3,15000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,7199000,calibration
+Audi A4,Audi,A4,6,30000,Individual,Diesel,Automatic,17.11,1968,174.33,5,1800000,test
+Audi A6,Audi,A6,7,50500,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1725000,train
+BMW 7,BMW,7 Series,3,19100,Dealer,Diesel,Automatic,16.77,2993,261.49,5,7975000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,67000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,780000,train
+BMW 5,BMW,5 Series,4,46000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3250000,train
+Audi A4,Audi,A4,7,85000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1450000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,2,24300,Dealer,Petrol,Automatic,11.9,1950,201.15,5,3775000,train
+Lexus RX,Lexus,RX,4,52000,Dealer,Petrol,Automatic,18.8,3456,258.81,5,6200000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,3,4000,Dealer,Petrol,Automatic,7.81,4663,459.0,4,13000000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,69550,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1295000,test
+BMW 3,BMW,3 Series,9,50000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,845000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,3,22000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,4450000,validation
+BMW X3,BMW,X3,9,88000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,1275000,train
+BMW 3,BMW,3 Series,7,18500,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1400000,train
+BMW 3,BMW,3 Series,10,72000,Dealer,Diesel,Automatic,16.07,1995,181.0,4,610000,train
+Audi A4,Audi,A4,8,33000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1349000,train
+BMW 3,BMW,3 Series,5,41000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2525000,validation
+BMW X1,BMW,X1,2,10000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,3200000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,42005,Dealer,Diesel,Automatic,13.0,2143,204.0,5,1575000,test
+BMW 5,BMW,5 Series,9,69000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,1350000,test
+Jaguar XF,Jaguar,XF,8,66000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,1750000,train
+BMW 3,BMW,3 Series,12,74000,Dealer,Petrol,Automatic,12.05,1995,154.0,5,565000,calibration
+BMW 3,BMW,3 Series,5,69000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,2100000,test
+Mercedes-Benz CLS,Mercedes-Benz,CLS,5,4800,Dealer,Diesel,Automatic,19.4,2143,204.0,4,4100000,validation
+BMW X1,BMW,X1,4,22000,Individual,Diesel,Automatic,20.68,1995,188.0,5,2500000,test
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,40000,Dealer,Diesel,Automatic,17.9,2143,170.0,5,3350000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,82000,Dealer,Diesel,Automatic,11.78,2143,167.62,5,1425000,train
+Porsche Macan,Porsche,Macan,4,34000,Dealer,Petrol,Automatic,13.6,1984,249.0,5,5975000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,48000,Dealer,Petrol,Manual,11.2,2497,203.0,5,1050000,test
+BMW X5,BMW,X5,5,40000,Dealer,Diesel,Automatic,15.97,2993,258.0,5,4200000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,7,20001,Dealer,Diesel,Automatic,13.5,2987,282.0,5,5500000,train
+Audi A4,Audi,A4,8,79000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1210000,train
+Mercedes-Benz GLS,Mercedes-Benz,GLS,4,29000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,6199000,train
+Volvo XC,Volvo,XC (number not recorded),7,24000,Dealer,Diesel,Automatic,11.1,2400,200.0,7,2400000,test
+Audi A6,Audi,A6,9,43000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1325000,test
+Volvo XC90,Volvo,XC90,2,25500,Dealer,Diesel,Automatic,17.2,1969,235.0,7,6975000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,11,52000,Dealer,Petrol,Automatic,10.13,3498,364.9,5,1750000,train
+Mini Cooper,Mini,Cooper,9,38000,Dealer,Petrol,Automatic,13.6,1598,181.0,4,1290000,test
+BMW X5,BMW,X5,6,47500,Dealer,Diesel,Automatic,15.97,2993,258.0,5,3700000,train
+BMW 5,BMW,5 Series,7,42000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,1925000,validation
+Bentley Continental,Bentley,Continental,9,37500,Dealer,Petrol,Automatic,6.0,5998,600.0,5,5200000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),3,37500,Dealer,Diesel,Automatic,12.51,2179,187.7,7,4100000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,66000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1365000,test
+Jaguar XF,Jaguar,XF,8,40000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,1700000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,67000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,895000,test
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,13,72000,Dealer,Petrol,Automatic,10.13,3498,364.9,5,999000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,7,107000,Dealer,Diesel,Automatic,12.0,2987,224.0,7,2925000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,60000,Dealer,Petrol,Automatic,14.74,1991,184.0,5,1250000,train
+Audi A4,Audi,A4,5,51000,Dealer,Diesel,Automatic,18.25,1968,187.74,5,1850000,train
+BMW X1,BMW,X1,6,25000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1750000,test
+Audi A4,Audi,A4,8,43000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1251000,train
+BMW 5,BMW,5 Series,5,97000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2300000,train
+BMW 5,BMW,5 Series,2,8100,Dealer,Diesel,Automatic,18.12,1995,190.0,5,5005000,test
+Audi A6,Audi,A6,10,34000,Dealer,Diesel,Automatic,12.4,2698,179.5,5,1100000,calibration
+BMW X4,BMW,X4,2,7500,Dealer,Diesel,Automatic,16.78,1995,190.0,5,5810000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,7,20000,Individual,Diesel,Automatic,13.5,2987,282.0,5,4600000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,42000,Dealer,Diesel,Automatic,13.0,2143,204.0,5,1875000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,16000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,3150000,train
+BMW X4,BMW,X4,2,9850,Dealer,Diesel,Automatic,16.78,1995,190.0,5,4960000,train
+Jaguar XF,Jaguar,XF,8,58000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2085000,train
+BMW 5,BMW,5 Series,7,41000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,1890000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,54000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,750000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,61498,Dealer,Diesel,Automatic,13.0,2143,204.0,5,2100000,train
+Audi Q7,Audi,Q7,8,48000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2011000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,55000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,1250000,train
+Jaguar XE,Jaguar,XE,2,25000,Individual,Diesel,Automatic,13.6,1999,177.0,5,3800000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,6,26000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1450000,train
+BMW 3,BMW,3 Series,11,45000,Dealer,Petrol,Automatic,12.05,1995,154.0,5,675000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,70599,Dealer,Diesel,Automatic,14.21,2143,203.0,5,875000,calibration
+BMW 3,BMW,3 Series,10,108000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,550000,validation
+Audi A6,Audi,A6,7,57000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1885000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,3,25000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,3350000,train
+Mini Cooper,Mini,Cooper,4,6000,Dealer,Petrol,Automatic,17.54,1598,184.0,5,3250000,validation
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,8,70000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3150000,test
+BMW 5,BMW,5 Series,4,30000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3100000,test
+Audi A4,Audi,A4,7,60000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1275000,train
+Porsche Cayenne,Porsche,Cayenne,9,82000,Dealer,Diesel,Automatic,15.15,2967,240.0,5,2575000,calibration
+Audi Q7,Audi,Q7,5,52476,Dealer,Diesel,Automatic,12.07,2967,241.4,7,3125000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,80000,Dealer,Diesel,Automatic,12.65,2993,255.0,5,5950000,test
+BMW 5,BMW,5 Series,0,2000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4850000,train
+BMW 3,BMW,3 Series,8,69000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1460000,calibration
+Jaguar XF,Jaguar,XF,6,23000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2100000,calibration
+BMW 3,BMW,3 Series,8,73000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1078000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,72000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,1155000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,69000,Dealer,Diesel,Automatic,13.0,2987,265.0,5,2490000,train
+Audi A8,Audi,A8,6,55000,Dealer,Diesel,Automatic,16.77,2967,246.74,4,4450000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,58000,Dealer,Diesel,Automatic,19.71,2143,201.15,5,2800000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,2,6000,Dealer,Diesel,Automatic,19.0,1950,241.3,5,7500000,validation
+BMW 7,BMW,7 Series,10,78000,Dealer,Diesel,Automatic,16.46,2993,258.0,5,1645000,train
+Audi A4,Audi,A4,8,75000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1350000,train
+Audi A6,Audi,A6,9,44000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1325000,train
+BMW Z4,BMW,Z4,5,17000,Dealer,Petrol,Automatic,10.37,2979,301.72,2,4800000,validation
+BMW 3,BMW,3 Series,9,60000,Dealer,Diesel,Automatic,16.07,1995,181.0,4,1250000,train
+BMW X5,BMW,X5,2,10000,Dealer,Diesel,Automatic,13.38,2993,265.0,5,8100000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,41000,Dealer,Diesel,Automatic,16.1,1950,191.7,5,4100000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),3,38000,Dealer,Diesel,Automatic,18.0,2993,255.0,7,3980000,validation
+BMW 3,BMW,3 Series,8,59000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,835000,validation
+BMW X1,BMW,X1,10,90000,Individual,Diesel,Automatic,17.05,1995,184.0,5,700000,train
+BMW X4,BMW,X4,2,14000,Dealer,Petrol,Automatic,11.31,1998,252.0,5,5700000,train
+Jaguar XE,Jaguar,XE,2,27000,Dealer,Diesel,Automatic,13.6,1999,177.0,5,3200000,validation
+BMW 5,BMW,5 Series,3,63000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3700000,validation
+BMW 3,BMW,3 Series,11,75000,Dealer,Petrol,Automatic,12.05,1995,154.0,5,650000,train
+BMW 5,BMW,5 Series,8,70000,Dealer,Diesel,Automatic,14.69,2993,258.0,5,1730000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,60000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,2050000,train
+Volvo XC,Volvo,XC (number not recorded),1,9500,Dealer,Diesel,Automatic,17.2,1969,235.0,7,8000000,validation
+Jaguar XE,Jaguar,XE,4,15000,Dealer,Petrol,Automatic,13.6,1999,197.13,5,2700000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,65000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1300000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,55000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,950000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,54700,Dealer,Diesel,Automatic,10.0,2148,170.0,5,1050000,train
+BMW 3,BMW,3 Series,10,56000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,690000,train
+Porsche Panamera,Porsche,Panamera,7,33000,Dealer,Diesel,Automatic,17.85,2967,300.0,4,4875000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,62000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,1825000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,65000,Dealer,Diesel,Automatic,13.0,2987,261.5,5,2490000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,70000,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1265000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,64332,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1050000,validation
+BMW 5,BMW,5 Series,10,68000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,1050000,train
+BMW 5,BMW,5 Series,6,65000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2300000,validation
+Mercedes-Benz GLS,Mercedes-Benz,GLS,4,29000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,6500000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,6,38000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,2399000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,7,41700,Dealer,Petrol,Automatic,7.81,5461,362.9,5,5200000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,48000,Dealer,Petrol,Automatic,12.0,1991,184.0,5,3990000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,98000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2090000,train
+Volvo XC90,Volvo,XC90,5,85000,Dealer,Diesel,Automatic,17.2,1969,235.0,7,4100000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,37000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1225000,calibration
+BMW 3,BMW,3 Series,4,18000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,2800000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,70000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,1025000,train
+BMW 5,BMW,5 Series,8,50000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,1600000,train
+Porsche Cayenne,Porsche,Cayenne,6,46500,Dealer,Diesel,Automatic,13.5,2967,240.0,5,6000000,test
+Audi A6,Audi,A6,3,8253,Dealer,Diesel,Automatic,17.68,1968,174.33,5,3560000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,39000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1349000,test
+BMW 6,BMW,6 Series,2,7500,Dealer,Petrol,Automatic,14.28,1998,254.7,4,5700000,train
+Audi A4,Audi,A4,5,40000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1850000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,51000,Dealer,Petrol,Automatic,14.74,1991,181.04,5,1190000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,90000,Dealer,Petrol,Manual,11.2,2497,203.0,5,1000000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,48000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,1075000,train
+Jaguar F-PACE,Jaguar,F-PACE,2,30000,Dealer,Petrol,Automatic,14.38,1997,246.74,5,5000000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,61000,Dealer,Diesel,Automatic,12.0,2987,224.0,7,4660000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),4,35000,Dealer,Diesel,Automatic,12.51,2179,187.7,7,4650000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,24000,Dealer,Petrol,Automatic,15.0,1991,194.4,5,4100000,train
+Audi A6,Audi,A6,10,55000,Dealer,Petrol,Automatic,10.4,2773,201.0,5,1340000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,49000,Dealer,Petrol,Automatic,14.74,1991,181.03,5,1290000,train
+BMW 3,BMW,3 Series,6,33000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2080000,calibration
+BMW 5,BMW,5 Series,4,18000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3700000,validation
+Audi A4,Audi,A4,9,38000,Individual,Diesel,Automatic,15.2,1968,140.8,5,1175000,validation
+Audi A4,Audi,A4,7,60000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1275000,validation
+Volvo S90,Volvo,S90,2,25000,Dealer,Diesel,Automatic,18.0,1969,190.0,5,4500000,train
+Audi A4,Audi,A4,5,29000,Dealer,Petrol,Automatic,15.64,1798,167.62,5,1890000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,67000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,950000,calibration
+Audi Q7,Audi,Q7,2,14000,Dealer,Diesel,Automatic,14.75,2967,245.0,7,6645000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,7,90000,Dealer,Diesel,Automatic,12.0,2987,224.0,7,3200000,train
+BMW 3,BMW,3 Series,8,75000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1100000,calibration
+Audi Q7,Audi,Q7,8,55000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2100000,train
+BMW 3,BMW,3 Series,5,29000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2450000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),3,38000,Dealer,Diesel,Automatic,18.0,2993,255.0,7,3990000,validation
+Jaguar XF,Jaguar,XF,6,50000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2400000,train
+Rolls-Royce Ghost,Rolls-Royce,Ghost,4,5000,Individual,Petrol,Automatic,10.2,6592,563.0,4,24200000,validation
+Audi A6,Audi,A6,5,58000,Dealer,Diesel,Automatic,18.53,1968,187.74,5,2675000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,2,9000,Dealer,Diesel,Automatic,19.27,2143,170.0,5,3950000,train
+BMW 7,BMW,7 Series,8,89000,Dealer,Diesel,Automatic,14.49,2993,258.0,5,1999000,test
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,2,18000,Dealer,Petrol,Automatic,7.81,2996,362.07,5,11000000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,80000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1475000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,87360,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1165000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,75000,Dealer,Diesel,Automatic,11.78,2143,167.62,5,1450000,test
+Land Rover Rover,Land Rover,Rover (variant not recorded),4,9500,Dealer,Diesel,Automatic,12.65,2993,296.0,5,9200000,train
+BMW 5,BMW,5 Series,13,70000,Individual,Diesel,Automatic,16.73,2495,218.0,5,550000,calibration
+Audi A4,Audi,A4,6,62000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1549000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,40000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,1790000,train
+Audi A4,Audi,A4,8,48000,Dealer,Petrol,Automatic,17.84,1395,147.51,5,1450000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,35000,Dealer,Diesel,Automatic,17.9,2143,167.6,5,3600000,validation
+BMW 7,BMW,7 Series,13,56000,Dealer,Petrol,Automatic,8.45,2979,321.0,5,890000,train
+Audi A4,Audi,A4,10,100000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1150000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),2,18100,Dealer,Diesel,Automatic,12.83,2179,147.5,7,4500000,test
+Land Rover Rover,Land Rover,Rover (variant not recorded),4,35800,Dealer,Diesel,Automatic,12.83,1999,148.31,7,3575000,validation
+Audi A4,Audi,A4,7,59000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1275000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,51000,Dealer,Diesel,Automatic,19.27,2143,167.62,5,1290000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,48000,Dealer,Diesel,Automatic,11.78,2143,167.62,5,1431000,train
+Audi A6,Audi,A6,5,25000,Dealer,Petrol,Automatic,15.26,1798,187.74,5,2950000,train
+Jaguar XF,Jaguar,XF,7,46000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,2250000,validation
+Audi A4,Audi,A4,9,81000,Individual,Diesel,Automatic,15.2,1968,140.8,5,1000000,validation
+Porsche Cayenne,Porsche,Cayenne,8,85000,Dealer,Diesel,Automatic,15.15,2967,240.0,5,2900000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,65000,Individual,Diesel,Automatic,13.0,2143,204.0,5,2250000,validation
+Audi A6,Audi,A6,7,40000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1650000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),2,19000,Dealer,Diesel,Automatic,22.3,1999,177.0,5,6975000,train
+Mercedes-Benz GLS,Mercedes-Benz,GLS,3,10000,Dealer,Petrol,Automatic,8.9,2996,333.0,7,6950000,train
+Volvo XC60,Volvo,XC60,7,70252,Dealer,Diesel,Automatic,11.2,2400,215.0,5,1825000,test
+BMW 7,BMW,7 Series,8,89000,Dealer,Diesel,Automatic,14.49,2993,258.0,5,2000000,test
+BMW 5,BMW,5 Series,2,5700,Dealer,Petrol,Automatic,15.01,1998,248.08,5,5475000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),11,80000,Individual,Diesel,Automatic,10.2,4367,308.0,7,3000000,test
+Audi A4,Audi,A4,8,42000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1260000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,80000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1700000,test
+BMW Z4,BMW,Z4,9,33000,Dealer,Petrol,Automatic,10.37,2979,301.72,2,3425000,test
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,6,25000,Dealer,Diesel,Automatic,13.5,2987,254.79,5,5700000,train
+BMW 3,BMW,3 Series,3,15000,Dealer,Diesel,Automatic,22.69,1995,187.74,5,3200000,calibration
+Jaguar XF,Jaguar,XF,8,45000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,1450000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),6,104000,Dealer,Diesel,Automatic,12.65,2993,296.0,5,5650000,validation
+BMW 5,BMW,5 Series,7,44000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2025000,train
+BMW 3,BMW,3 Series,9,86000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,775000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,61000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2275000,test
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,50000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,4255000,train
+BMW 3,BMW,3 Series,10,69000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,775000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,7,90000,Dealer,Diesel,Automatic,13.5,2987,282.0,5,3000000,test
+Audi A4,Audi,A4,11,82000,Dealer,Petrol,Automatic,12.3,1781,163.2,5,750000,train
+BMW X5,BMW,X5,3,45000,Dealer,Diesel,Automatic,15.97,2993,258.0,5,4485000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,79000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,1390000,calibration
+Mini Cooper,Mini,Cooper,3,10782,Dealer,Diesel,Automatic,19.19,1995,187.74,5,3000000,validation
+BMW 3,BMW,3 Series,10,24000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,875000,calibration
+Lexus ES,Lexus,ES,2,14000,Dealer,Petrol,Automatic,22.37,2487,214.56,5,5375000,train
+Audi A6,Audi,A6,9,45500,Dealer,Diesel,Automatic,18.53,1968,187.74,5,1380000,train
+Maserati Quattroporte,Maserati,Quattroporte,5,9500,Dealer,Diesel,Automatic,19.23,2987,270.88,5,6000000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,55000,Dealer,Diesel,Automatic,19.71,2143,201.15,5,2800000,train
+BMW X3,BMW,X3,8,36000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2050000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,3,40000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,2990000,train
+BMW 5,BMW,5 Series,3,23000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4000000,train
+BMW 3,BMW,3 Series,11,48000,Dealer,Petrol,Automatic,12.05,1995,154.0,5,680000,train
+BMW 7,BMW,7 Series,7,65000,Dealer,Diesel,Automatic,16.46,2993,258.0,5,2590000,validation
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,11,50001,Dealer,Petrol,Automatic,10.13,3498,364.9,5,1751000,validation
+Audi A4,Audi,A4,5,55000,Dealer,Petrol,Automatic,17.84,1395,147.51,5,1850000,validation
+Jaguar XF,Jaguar,XF,9,30000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,1550000,calibration
+BMW 6,BMW,6 Series,3,20000,Dealer,Petrol,Automatic,14.28,1998,254.7,4,4575000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,65000,Dealer,Diesel,Automatic,13.0,2987,261.5,5,2500000,train
+Volvo XC,Volvo,XC (number not recorded),1,9000,Dealer,Diesel,Automatic,17.2,1969,235.0,7,8195000,calibration
+Land Rover Rover,Land Rover,Rover (variant not recorded),3,18000,Dealer,Diesel,Automatic,18.0,2993,255.0,7,4500000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,3,6577,Dealer,Petrol,Automatic,14.74,1991,181.03,5,3480000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,125000,Dealer,Petrol,Automatic,12.3,1796,185.0,5,1525000,train
+BMW 3,BMW,3 Series,8,80000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1600000,calibration
+BMW X1,BMW,X1,9,69000,Dealer,Diesel,Automatic,19.62,1998,190.0,5,1350000,calibration
+BMW 3,BMW,3 Series,11,95000,Dealer,Diesel,Automatic,13.2,1995,170.0,5,1040000,train
+BMW 5,BMW,5 Series,11,90000,Dealer,Diesel,Automatic,11.5,2993,235.0,5,1695000,train
+Audi A4,Audi,A4,9,40000,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1650000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,12,96000,Dealer,Diesel,Automatic,11.0,2987,198.5,5,1050000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,5,28594,Dealer,Petrol,Automatic,14.74,1991,184.0,5,2800000,calibration
+BMW 3,BMW,3 Series,7,89000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2150000,test
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,6,27000,Individual,Diesel,Automatic,13.5,2987,254.79,5,5500000,test
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,128000,Dealer,Diesel,Automatic,12.63,2179,147.5,5,2675000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,12,67000,Dealer,Petrol,Automatic,10.13,3498,364.9,5,1100000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,30000,Dealer,Petrol,Manual,12.3,1796,185.0,5,1350000,validation
+BMW 5,BMW,5 Series,3,30660,Dealer,Diesel,Automatic,22.48,1995,187.74,5,5595000,train
+BMW 5,BMW,5 Series,3,65000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3950000,train
+Audi A6,Audi,A6,8,60000,Individual,Diesel,Automatic,17.68,1968,174.33,5,1500000,train
+BMW X1,BMW,X1,8,69000,Dealer,Diesel,Automatic,19.62,1998,192.0,5,1575000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,5,21000,Dealer,Diesel,Automatic,15.0,2143,204.0,5,2675000,train
+Porsche Cayenne,Porsche,Cayenne,7,60000,Dealer,Diesel,Automatic,14.28,4134,385.0,5,3900000,train
+BMW 3,BMW,3 Series,10,70000,Dealer,Diesel,Automatic,16.07,1995,181.0,4,690000,train
+Audi A4,Audi,A4,10,68000,Dealer,Petrol,Automatic,10.8,1984,132.0,5,1350000,validation
+Mini Cooper,Mini,Cooper,6,70000,Dealer,Diesel,Automatic,16.6,1998,112.0,5,1550000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,72000,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1275000,train
+BMW 7,BMW,7 Series,9,36000,Dealer,Diesel,Automatic,17.66,2993,261.49,4,2300000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,6,37000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,2399000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,3,25000,Individual,Diesel,Automatic,16.1,1950,191.7,5,5000000,test
+Audi A6,Audi,A6,5,45000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,2600000,train
+BMW Z4,BMW,Z4,10,24000,Dealer,Petrol,Automatic,10.37,2979,306.0,2,3300000,train
+Audi Q7,Audi,Q7,7,95000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2250000,train
+Audi A4,Audi,A4,6,28000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1775000,test
+BMW 6,BMW,6 Series,2,9000,Dealer,Diesel,Automatic,17.09,2993,261.4,4,6500000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,158648,Dealer,Diesel,Automatic,11.49,4367,335.3,5,4000000,train
+Jaguar XF,Jaguar,XF,4,7600,Dealer,Diesel,Automatic,19.33,1999,177.0,5,3500000,calibration
+BMW 5,BMW,5 Series,6,52000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,1850000,train
+BMW X3,BMW,X3,1,34000,Dealer,Diesel,Automatic,18.56,1995,190.0,5,3500000,validation
+BMW 7,BMW,7 Series,11,64000,Dealer,Petrol,Automatic,8.77,4395,402.0,5,1499000,test
+BMW X1,BMW,X1,4,40800,Dealer,Diesel,Automatic,17.05,1995,184.0,5,2700000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,7,35000,Dealer,Petrol,Automatic,13.0,2987,210.0,5,2575000,test
+BMW 5,BMW,5 Series,5,35000,Individual,Diesel,Automatic,18.12,1995,190.0,5,3750000,test
+BMW 3,BMW,3 Series,5,55202,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2900000,train
+Lexus ES,Lexus,ES,3,28000,Dealer,Petrol,Automatic,22.37,2487,214.56,5,3990000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,48900,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1395000,validation
+BMW 5,BMW,5 Series,6,65000,Dealer,Diesel,Automatic,14.69,2993,258.0,5,2600000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),7,52000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2400000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,11,50000,Dealer,Petrol,Automatic,10.13,3498,364.9,5,1751000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,3,15000,Dealer,Diesel,Automatic,19.27,2143,167.62,5,3200000,calibration
+Audi A4,Audi,A4,7,98300,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1350000,calibration
+Jaguar XF,Jaguar,XF,6,90000,Individual,Diesel,Automatic,16.36,2179,187.7,5,2500000,test
+Audi A6,Audi,A6,7,76000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,2150000,train
+BMW X3,BMW,X3,7,66000,Dealer,Diesel,Automatic,18.56,1995,190.0,5,2150000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,80000,Dealer,Diesel,Automatic,19.71,2143,201.15,5,1090000,validation
+Audi A4,Audi,A4,10,64690,Dealer,Diesel,Automatic,16.55,1968,140.0,5,890000,test
+BMW X5,BMW,X5,5,32143,Dealer,Diesel,Automatic,15.97,2993,258.0,5,4599000,test
+BMW X3,BMW,X3,5,36799,Dealer,Diesel,Automatic,18.56,1995,187.7,5,3985000,validation
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,11,147500,Dealer,Diesel,Automatic,13.5,2987,282.0,5,1385000,validation
+BMW 5,BMW,5 Series,2,9000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,5000000,train
+BMW X1,BMW,X1,4,23000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,2850000,train
+Jaguar XF,Jaguar,XF,6,50000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,3000000,train
+Audi A4,Audi,A4,7,64000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1545000,test
+BMW X1,BMW,X1,5,30000,Individual,Diesel,Automatic,20.68,1995,188.0,5,2200000,test
+BMW 5,BMW,5 Series,11,142500,Dealer,Diesel,Automatic,16.73,2495,218.0,5,1150000,train
+Audi A6,Audi,A6,6,68000,Dealer,Diesel,Automatic,18.53,1968,187.74,5,2550000,test
+Audi A6,Audi,A6,9,70000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1600000,calibration
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,7,50000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3650000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,41000,Dealer,Diesel,Automatic,10.0,2143,170.0,5,1450000,calibration
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,8,60000,Individual,Diesel,Automatic,13.5,2987,282.0,5,2600000,train
+BMW X3,BMW,X3,9,60000,Individual,Diesel,Automatic,16.09,1995,184.0,5,1350000,train
+BMW 3,BMW,3 Series,5,46000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,2650000,train
+Audi A4,Audi,A4,9,100581,Dealer,Diesel,Automatic,15.2,1968,140.8,5,1299000,train
+BMW 5,BMW,5 Series,10,60000,Dealer,Diesel,Automatic,16.73,2993,218.0,5,1450000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,5,44000,Dealer,Petrol,Automatic,14.74,1991,181.03,5,2525000,calibration
+Audi Q7,Audi,Q7,8,33000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,2900000,calibration
+BMW X1,BMW,X1,3,30000,Individual,Diesel,Automatic,20.68,1995,188.0,5,3250000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,4,11500,Dealer,Petrol,Automatic,11.5,2996,362.0,5,7595000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,4,35000,Dealer,Petrol,Automatic,12.0,1991,184.0,5,3995000,train
+BMW 3,BMW,3 Series,4,16300,Individual,Petrol,Automatic,17.61,1998,184.0,5,2950000,test
+Audi A6,Audi,A6,7,56000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1650000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,62000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,3950000,train
+Audi A8,Audi,A8,9,45000,Individual,Diesel,Automatic,11.8,2967,246.7,5,2500000,calibration
+BMW 3,BMW,3 Series,10,95000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,1125000,train
+BMW 3,BMW,3 Series,8,60000,Dealer,Diesel,Automatic,16.07,1995,181.0,4,1300000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,15,57000,Dealer,Petrol,Automatic,9.5,2997,231.1,5,411000,train
+Audi A4,Audi,A4,7,49000,Individual,Diesel,Automatic,17.11,1968,174.33,5,1850000,train
+Audi A6,Audi,A6,6,46821,Dealer,Diesel,Automatic,17.68,1968,174.33,5,2200000,calibration
+Jaguar XF,Jaguar,XF,7,43000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2075000,train
+Audi A4,Audi,A4,9,60000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1045000,validation
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,40000,Dealer,Diesel,Automatic,17.9,2143,168.0,5,3500000,validation
+BMW 3,BMW,3 Series,7,69000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2150000,calibration
+BMW 5,BMW,5 Series,8,69000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,1575000,train
+BMW 5,BMW,5 Series,5,75000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,2600000,test
+BMW 6,BMW,6 Series,3,11000,Dealer,Diesel,Automatic,17.09,2993,261.4,4,5600000,calibration
+BMW 3,BMW,3 Series,9,91000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1100000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,80000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1999000,validation
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,10,49000,Dealer,Diesel,Automatic,13.5,2987,254.79,5,1700000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,13,57000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,895000,validation
+BMW X5,BMW,X5,5,15000,Individual,Diesel,Automatic,15.97,2993,258.0,5,5000000,calibration
+Mercedes-Benz GLS,Mercedes-Benz,GLS,4,32000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,7000000,train
+BMW 3,BMW,3 Series,8,50000,Dealer,Petrol,Automatic,14.59,1997,245.0,5,1800000,test
+BMW X3,BMW,X3,8,65000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2150000,train
+BMW X4,BMW,X4,2,10000,Individual,Diesel,Automatic,16.78,1995,190.0,5,5500000,train
+Audi A6,Audi,A6,7,44000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1751000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,56000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1235000,train
+BMW 5,BMW,5 Series,10,71000,Dealer,Diesel,Automatic,16.73,2495,218.0,5,1750000,calibration
+BMW X1,BMW,X1,5,55000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,2050000,validation
+BMW 5,BMW,5 Series,3,23000,Dealer,Diesel,Automatic,18.59,2993,261.49,5,5150000,calibration
+BMW Z4,BMW,Z4,11,5022,Dealer,Petrol,Automatic,10.37,2979,306.0,2,3100000,test
+BMW X5,BMW,X5,2,10351,Dealer,Diesel,Automatic,13.38,2993,265.0,5,8100000,test
+BMW 5,BMW,5 Series,7,75000,Dealer,Diesel,Automatic,11.5,2993,235.0,5,3100000,test
+BMW 5,BMW,5 Series,5,42000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2675000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,5,29052,Dealer,Petrol,Automatic,14.74,1991,184.0,5,2800000,calibration
+Jaguar XF,Jaguar,XF,6,34000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2350000,test
+Audi A6,Audi,A6,5,35000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,3125000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,15,45000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,425000,train
+Porsche Panamera,Porsche,Panamera,8,25000,Dealer,Diesel,Automatic,7.5,4806,394.3,4,6500000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,11,45000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,740000,validation
+BMW 6,BMW,6 Series,2,9651,Dealer,Diesel,Automatic,17.09,2993,261.4,4,6475000,train
+BMW 7,BMW,7 Series,11,71000,Dealer,Diesel,Automatic,16.46,2993,258.0,5,1950000,calibration
+BMW X3,BMW,X3,7,65000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2025000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),2,4000,Dealer,Diesel,Automatic,12.83,2179,147.5,7,4750000,train
+BMW 5,BMW,5 Series,6,25000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2499000,train
+BMW X1,BMW,X1,6,45000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1300000,test
+BMW 3,BMW,3 Series,7,41000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1650000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,12,56000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,649000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,11,75900,Dealer,Diesel,Automatic,14.84,2143,170.0,5,850000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,33000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,2450000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,50000,Dealer,Petrol,Manual,12.3,1796,185.0,5,1349000,test
+Bentley Continental,Bentley,Continental,10,30000,Dealer,Petrol,Automatic,8.6,5998,552.0,4,8100000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,55000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1299000,calibration
+Audi A6,Audi,A6,9,90000,Individual,Diesel,Automatic,17.68,1968,174.33,5,1250000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,9,23000,Dealer,Petrol,Automatic,10.93,3498,272.0,2,1996000,train
+BMW 5,BMW,5 Series,3,16000,Dealer,Diesel,Automatic,18.59,2993,261.49,5,5800000,train
+Mini Cooper,Mini,Cooper,3,8000,Individual,Petrol,Automatic,17.33,1998,189.08,4,3200000,test
+BMW 5,BMW,5 Series,9,79000,Dealer,Diesel,Automatic,16.73,2495,218.0,5,1800000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,126436,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1230000,validation
+Audi A4,Audi,A4,10,70000,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1099000,train
+BMW 5,BMW,5 Series,3,10002,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4000000,train
+BMW 6,BMW,6 Series,3,24000,Dealer,Diesel,Automatic,17.09,2993,261.4,4,6000000,test
+BMW 3,BMW,3 Series,6,35000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,1545000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,5,28000,Dealer,Diesel,Automatic,14.84,2143,170.0,5,2500000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),9,66000,Dealer,Diesel,Automatic,12.35,2179,187.74,5,1450000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,7,87000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,3500000,validation
+Audi A4,Audi,A4,8,45000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1725000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,50000,Dealer,Diesel,Automatic,19.71,2143,201.15,5,1180000,calibration
+BMW 3,BMW,3 Series,4,72000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,3300000,train
+BMW X5,BMW,X5,7,60000,Dealer,Diesel,Automatic,15.97,2993,258.0,5,3350000,train
+Audi A6,Audi,A6,10,110000,Individual,Diesel,Automatic,17.68,1968,174.33,5,1100000,validation
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,14,47200,Dealer,Petrol,Automatic,10.13,3498,364.9,5,625000,train
+Jaguar XF,Jaguar,XF,7,28000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,3190000,test
+BMW 5,BMW,5 Series,9,65000,Dealer,Diesel,Automatic,11.5,2993,235.0,5,1855000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,64212,Dealer,Diesel,Automatic,14.94,2143,204.0,5,1000000,train
+Audi A6,Audi,A6,6,56227,Dealer,Diesel,Automatic,17.68,1968,174.33,5,2675000,calibration
+BMW 3,BMW,3 Series,5,45000,Dealer,Diesel,Automatic,19.59,1995,184.0,5,2690000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,8,39500,Dealer,Petrol,Automatic,10.93,2497,204.0,5,1850000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,11,75000,Dealer,Petrol,Automatic,11.7,1796,178.0,5,800000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,77000,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1450000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,12,66001,Dealer,Petrol,Manual,11.7,1796,178.0,5,650000,train
+BMW 5,BMW,5 Series,12,70000,Dealer,Diesel,Automatic,11.5,2993,235.0,5,695000,calibration
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,4,38000,Dealer,Diesel,Automatic,17.9,2143,170.0,5,2975000,test
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,3,10000,Dealer,Diesel,Automatic,17.9,2143,170.0,5,4950000,calibration
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,60696,Dealer,Diesel,Automatic,11.3,2987,254.8,7,4500000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,104000,Individual,Diesel,Automatic,12.51,2179,187.7,7,2700000,train
+BMW 7,BMW,7 Series,13,68000,Dealer,Petrol,Automatic,8.45,2979,321.0,5,750000,train
+BMW X5,BMW,X5,3,15000,Dealer,Diesel,Automatic,15.3,2993,258.0,5,6350000,calibration
+Audi A4,Audi,A4,10,100000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,780000,calibration
+BMW 7,BMW,7 Series,14,60000,Dealer,Diesel,Automatic,14.49,2993,258.0,5,465000,train
+BMW 5,BMW,5 Series,5,24000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3800000,train
+BMW 5,BMW,5 Series,7,76000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2050000,train
+BMW 3,BMW,3 Series,8,87000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1175000,validation
+BMW 3,BMW,3 Series,4,33000,Individual,Petrol,Automatic,17.61,1998,184.0,5,2775000,validation
+Porsche Cayenne,Porsche,Cayenne,7,96000,Individual,Diesel,Automatic,16.12,2967,245.0,5,2800000,train
+Audi A4,Audi,A4,4,38000,Dealer,Diesel,Automatic,18.25,1968,187.74,5,2055000,train
+BMW 7,BMW,7 Series,7,38000,Dealer,Diesel,Automatic,17.66,2993,261.49,4,4700000,train
+BMW 5,BMW,5 Series,7,38000,Dealer,Diesel,Automatic,18.84,1995,184.0,5,2075000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,149500,Dealer,Diesel,Automatic,14.84,2143,170.0,5,1565000,test
+Mini Cooper,Mini,Cooper,8,30000,Dealer,Petrol,Automatic,13.6,1598,181.0,4,2300000,test
+Jaguar XF,Jaguar,XF,6,49000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2650000,validation
+BMW 3,BMW,3 Series,6,45833,Dealer,Diesel,Automatic,19.59,1995,187.74,5,2700000,test
+Mini Cooper,Mini,Cooper,3,22000,Dealer,Petrol,Automatic,17.33,1998,189.08,4,3875000,calibration
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,6,20000,Dealer,Diesel,Automatic,13.5,2987,254.79,5,5675000,validation
+BMW 5,BMW,5 Series,2,10500,Dealer,Diesel,Automatic,22.48,1995,187.74,5,5000000,calibration
+Audi A4,Audi,A4,8,52000,Dealer,Petrol,Automatic,15.64,1798,167.62,5,1400000,validation
+BMW 3,BMW,3 Series,9,76186,Dealer,Petrol,Automatic,12.05,1995,154.0,5,1500000,validation
+Jaguar XF,Jaguar,XF,2,14000,Dealer,Diesel,Automatic,19.33,1999,177.0,5,4550000,train
+BMW X1,BMW,X1,10,210000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,800000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,85000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,975000,calibration
+BMW 5,BMW,5 Series,3,12000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3900000,calibration
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,5,40000,Dealer,Diesel,Automatic,11.3,2987,254.8,7,4700000,train
+BMW 5,BMW,5 Series,11,48000,Dealer,Diesel,Automatic,16.73,2495,218.0,5,1290000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,14,100000,Dealer,Petrol,Automatic,7.81,5461,362.9,5,1285000,train
+Audi A4,Audi,A4,9,80000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1400000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,59000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,650000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,17000,Dealer,Diesel,Automatic,19.27,2143,167.62,5,3350000,test
+BMW X3,BMW,X3,7,66000,Dealer,Diesel,Automatic,16.09,1995,184.0,5,2195000,validation
+BMW 3,BMW,3 Series,7,69000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2145000,calibration
+BMW X1,BMW,X1,9,91000,Dealer,Diesel,Automatic,17.05,1995,184.0,5,1195000,test
+BMW 5,BMW,5 Series,2,12000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4900000,calibration
+BMW 3,BMW,3 Series,5,49000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2700000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,7,62000,Dealer,Petrol,Manual,12.3,1796,185.0,5,1650000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,50000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,2400000,train
+Audi Q7,Audi,Q7,4,54000,Dealer,Diesel,Automatic,12.07,2967,241.4,7,6350000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,60000,Dealer,Diesel,Automatic,15.8,2143,170.0,5,1125000,train
+Jaguar XF,Jaguar,XF,6,50000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2790000,train
+BMW 5,BMW,5 Series,8,40500,Dealer,Diesel,Automatic,18.12,1995,190.0,5,1745000,train
+BMW 5,BMW,5 Series,4,18000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2999000,train
+BMW 5,BMW,5 Series,9,72133,Dealer,Diesel,Automatic,16.73,2993,218.0,5,1675000,train
+Audi A4,Audi,A4,5,30000,Dealer,Petrol,Automatic,17.84,1395,147.51,5,1890000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,60500,Dealer,Diesel,Automatic,19.27,2143,170.0,5,1175000,train
+BMW 5,BMW,5 Series,9,32000,Individual,Diesel,Automatic,18.48,1995,177.0,5,1600000,validation
+BMW 3,BMW,3 Series,8,46000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1095000,train
+BMW 3,BMW,3 Series,9,66000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,995000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,9,58000,Dealer,Diesel,Automatic,13.5,2987,254.79,5,2450000,train
+Lexus RX,Lexus,RX,5,17272,Dealer,Petrol,Automatic,18.8,3456,259.0,5,8000000,calibration
+BMW 7,BMW,7 Series,10,70000,Individual,Diesel,Automatic,14.49,2993,258.0,5,1950000,calibration
+BMW 5,BMW,5 Series,4,24000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3100000,test
+BMW 5,BMW,5 Series,8,43000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2600000,validation
+BMW 3,BMW,3 Series,5,57001,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2025000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,40000,Dealer,Petrol,Automatic,11.74,1796,186.0,5,850000,test
+Audi A6,Audi,A6,9,33000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1850000,test
+Mini Cooper,Mini,Cooper,6,34000,Dealer,Diesel,Automatic,16.6,1998,112.0,5,1875000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,57000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1045000,train
+Jaguar XF,Jaguar,XF,6,80000,Dealer,Diesel,Automatic,16.36,2179,187.7,5,2850000,train
+Mercedes-Benz CLS,Mercedes-Benz,CLS,8,52000,Dealer,Diesel,Automatic,19.4,2143,204.0,4,1200000,train
+Audi A4,Audi,A4,8,38672,Dealer,Diesel,Automatic,15.2,1968,140.8,5,1285000,train
+BMW X1,BMW,X1,9,53000,Individual,Diesel,Automatic,17.05,1995,184.0,5,1150000,calibration
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,6,19500,Dealer,Diesel,Automatic,13.5,2987,254.79,5,5700000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),8,89000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,2600000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,10,22800,Dealer,Petrol,Automatic,11.74,1796,186.0,5,1350000,test
+Audi A4,Audi,A4,8,60000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1550000,validation
+Audi A6,Audi,A6,7,52000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1799000,train
+BMW 5,BMW,5 Series,4,12500,Dealer,Diesel,Automatic,22.48,1995,187.74,5,4175000,test
+BMW 3,BMW,3 Series,4,20000,Individual,Diesel,Automatic,22.69,1995,190.0,5,3000000,calibration
+BMW 3,BMW,3 Series,3,70000,Dealer,Petrol,Automatic,15.34,1998,248.0,5,3400000,train
+BMW 5,BMW,5 Series,7,70400,Dealer,Diesel,Automatic,18.84,1995,184.0,5,2150000,validation
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,8,51000,Dealer,Diesel,Automatic,12.0,2987,221.3,7,3100000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,5,25000,Individual,Diesel,Automatic,19.27,2143,170.0,5,2500000,validation
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,15,100000,Dealer,Diesel,Manual,15.8,2148,170.0,5,675000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,32057,Dealer,Diesel,Automatic,14.84,2143,170.0,5,3350000,train
+BMW 3,BMW,3 Series,10,51048,Dealer,Diesel,Automatic,13.2,1995,170.0,5,815000,train
+BMW 3,BMW,3 Series,10,41000,Dealer,Diesel,Automatic,16.07,1995,181.0,5,1700000,train
+Audi A6,Audi,A6,4,23000,Dealer,Diesel,Automatic,18.53,1968,187.74,5,3150000,train
+Audi A6,Audi,A6,10,68000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1600000,train
+Mercedes-Benz GL-Class,Mercedes-Benz,GL-Class,8,153000,Dealer,Diesel,Automatic,12.0,2987,224.0,7,2600000,train
+BMW 3,BMW,3 Series,13,96000,Individual,Petrol,Automatic,10.9,2497,215.0,5,1600000,test
+BMW 3,BMW,3 Series,11,60000,Individual,Diesel,Automatic,13.2,1995,170.0,5,900000,train
+Lexus NX,Lexus,NX,3,7622,Dealer,Petrol,Automatic,18.32,2499,194.3,5,6400000,train
+BMW 3,BMW,3 Series,7,40000,Individual,Diesel,Automatic,18.88,1995,184.0,5,2250000,validation
+Jaguar XF,Jaguar,XF,5,28000,Dealer,Diesel,Automatic,19.33,1999,177.0,5,2950000,validation
+BMW 5,BMW,5 Series,5,45000,Dealer,Diesel,Automatic,14.69,2993,258.0,5,3590000,validation
+Jaguar XF,Jaguar,XF,6,49400,Dealer,Diesel,Automatic,19.33,1999,177.0,5,2700000,calibration
+BMW X3,BMW,X3,7,65000,Dealer,Diesel,Automatic,18.56,1995,187.7,5,1725000,train
+BMW X5,BMW,X5,5,48000,Dealer,Diesel,Automatic,15.97,2993,258.0,5,4495000,calibration
+Audi A4,Audi,A4,9,80000,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1475000,train
+BMW 5,BMW,5 Series,8,72000,Individual,Diesel,Automatic,17.09,1995,218.0,5,2000000,train
+BMW 7,BMW,7 Series,14,85000,Dealer,Diesel,Automatic,16.46,2993,258.0,5,1050000,train
+BMW 3,BMW,3 Series,7,118000,Dealer,Diesel,Automatic,19.62,1995,187.74,5,2000000,validation
+BMW 3,BMW,3 Series,7,88000,Dealer,Diesel,Automatic,18.88,1995,184.0,5,2250000,test
+BMW 5,BMW,5 Series,4,32000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3150000,train
+Audi A4,Audi,A4,9,85250,Dealer,Diesel,Automatic,16.55,1968,140.0,5,1295000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),7,61000,Dealer,Diesel,Automatic,12.65,2993,296.0,5,5700000,train
+BMW 5,BMW,5 Series,1,15000,Dealer,Diesel,Automatic,18.59,2993,261.49,5,5400000,train
+Jaguar XF,Jaguar,XF,9,105000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,1900000,validation
+Audi A6,Audi,A6,5,35000,Dealer,Diesel,Automatic,18.53,1968,187.74,5,3125000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),8,51000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,4900000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,45425,Dealer,Diesel,Automatic,19.27,2143,167.62,5,3375000,train
+Audi A8,Audi,A8,11,30000,Dealer,Petrol,Automatic,8.5,4163,349.5,5,2200000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,5,44000,Dealer,Diesel,Automatic,19.27,2143,167.62,5,2675000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,15,78000,Dealer,Petrol,Automatic,10.5,1796,157.7,5,500000,validation
+Audi A6,Audi,A6,8,45000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1390000,test
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,3,25550,Dealer,Diesel,Automatic,10.0,2148,170.0,5,4450000,calibration
+Jaguar XF,Jaguar,XF,9,110000,Dealer,Diesel,Automatic,14.74,2993,270.9,5,2250000,train
+Audi A6,Audi,A6,11,86000,Dealer,Diesel,Automatic,12.4,2698,179.5,5,1100000,test
+BMW 5,BMW,5 Series,5,48530,Dealer,Diesel,Automatic,18.12,1995,190.0,5,3375000,train
+Land Rover Rover,Land Rover,Rover (variant not recorded),6,56000,Dealer,Diesel,Automatic,12.7,2179,187.7,5,3700000,test
+BMW 5,BMW,5 Series,10,63000,Dealer,Diesel,Automatic,18.48,1995,177.0,5,1590000,train
+BMW 3,BMW,3 Series,10,75100,Dealer,Diesel,Automatic,13.2,1995,170.0,5,1025000,train
+BMW X1,BMW,X1,2,15000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,3250000,calibration
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,17,126000,Dealer,Diesel,Automatic,11.0,2987,198.5,5,315000,calibration
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,6,35000,Dealer,Petrol,Automatic,14.74,1991,181.04,5,2250000,train
+Audi A4,Audi,A4,4,28049,Dealer,Diesel,Automatic,18.25,1968,187.74,5,3100000,validation
+Audi A4,Audi,A4,9,40000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1265000,train
+Mercedes-Benz S-Class,Mercedes-Benz,S-Class,9,63000,Dealer,Petrol,Automatic,13.0,2987,210.0,5,1999000,validation
+BMW 7,BMW,7 Series,7,48000,Dealer,Diesel,Automatic,16.46,2993,258.0,5,3350000,test
+BMW 7,BMW,7 Series,8,63000,Dealer,Diesel,Automatic,14.49,2993,258.0,5,2250000,train
+Audi A6,Audi,A6,8,68800,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1775000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,60000,Individual,Petrol,Automatic,11.74,1796,186.0,5,1060000,train
+Audi A6,Audi,A6,7,73000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1750000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,8,66000,Dealer,Diesel,Automatic,14.84,2143,167.62,5,1475000,train
+BMW 3,BMW,3 Series,10,32000,Dealer,Diesel,Automatic,22.69,1995,190.0,5,880000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,6,57000,Dealer,Diesel,Automatic,13.0,2143,201.1,5,2850000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,9,65000,Dealer,Petrol,Automatic,11.7,1796,178.0,5,1225000,test
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,7,35000,Dealer,Diesel,Automatic,11.78,2143,167.62,5,1795000,train
+Audi A4,Audi,A4,9,80000,Dealer,Diesel,Automatic,17.11,1968,174.33,5,1100000,calibration
+BMW 3,BMW,3 Series,5,33000,Dealer,Diesel,Automatic,21.76,1995,188.0,5,2550000,train
+BMW 5,BMW,5 Series,11,79000,Dealer,Diesel,Automatic,16.73,1995,218.0,5,1750000,train
+Mercedes-Benz C-Class,Mercedes-Benz,C-Class,4,70000,Dealer,Diesel,Automatic,14.94,2143,204.0,5,2700000,train
+Audi A4,Audi,A4,4,25829,Dealer,Diesel,Automatic,18.25,1968,187.74,5,3250000,train
+BMW X3,BMW,X3,4,40000,Individual,Diesel,Automatic,18.56,1995,190.0,5,3750000,train
+Audi A6,Audi,A6,3,5333,Dealer,Petrol,Automatic,13.53,1984,177.01,5,4595000,validation
+BMW 3,BMW,3 Series,8,54251,Dealer,Diesel,Automatic,18.88,1995,184.0,5,1250000,validation
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,11,140000,Individual,Diesel,Automatic,11.5,2987,210.0,5,2200000,test
+BMW X1,BMW,X1,9,78000,Individual,Diesel,Automatic,17.05,1995,184.0,5,951000,test
+Mercedes-Benz GLS,Mercedes-Benz,GLS,3,15000,Dealer,Diesel,Automatic,11.0,2987,258.0,7,8000000,calibration
+Audi A6,Audi,A6,7,33000,Dealer,Diesel,Automatic,17.68,1968,174.33,5,1775000,train
+Audi A4,Audi,A4,8,58000,Dealer,Diesel,Automatic,15.2,1968,140.8,5,1350000,train
+BMW 5,BMW,5 Series,2,4000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,5295000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,10,50000,Dealer,Diesel,Automatic,14.21,2143,203.0,5,1450000,train
+BMW 5,BMW,5 Series,7,43000,Dealer,Diesel,Automatic,18.12,1995,190.0,5,2325000,test
+BMW X1,BMW,X1,3,39000,Dealer,Diesel,Automatic,20.68,1995,188.0,5,2900000,train
+Audi A6,Audi,A6,5,27000,Dealer,Petrol,Automatic,15.26,1798,187.74,5,3000000,train
+BMW 3,BMW,3 Series,25,50000,Individual,Petrol,Automatic,11.9,1995,154.0,5,1000000,validation
+Land Rover Rover,Land Rover,Rover (variant not recorded),5,114000,Dealer,Diesel,Automatic,12.51,2179,187.7,7,2900000,train
+Audi A4,Audi,A4,9,40000,Individual,Diesel,Automatic,15.2,1968,140.8,5,1195000,train
+Audi A4,Audi,A4,7,80000,Dealer,Diesel,Automatic,16.55,1968,147.51,5,1350000,train
+BMW 5,BMW,5 Series,4,30000,Dealer,Diesel,Automatic,22.48,1995,187.74,5,3975000,test
+Audi A4,Audi,A4,9,79000,Dealer,Diesel,Automatic,15.2,1968,140.8,5,1250000,train
+Mercedes-Benz E-Class,Mercedes-Benz,E-Class,3,25000,Dealer,Diesel,Automatic,10.0,2148,170.0,5,4450000,validation
