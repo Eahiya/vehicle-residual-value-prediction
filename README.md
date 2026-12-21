@@ -131,7 +131,8 @@ prediction in the app and API. SHAP shows how the model uses inputs; **it does n
 ## App (Streamlit)
 
 Ten pages in four sections. It loads the saved model directly (no API needed), formats prices in lakh and crore,
-and only offers the 15 models with at least 20 listings.
+and only offers the 15 models with at least 20 listings. Fonts: Barlow and
+Mukta (₹ only), both SIL Open Font License, served from `static/fonts`.
 
 | Section | Page | What it does |
 |---|---|---|

@@ -19,36 +19,55 @@ from vrv.predict import load_artifact, load_metrics  # noqa: E402,F401
 
 CSS = f"""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
-html, body, [class*="css"], .stApp, .stMarkdown, button, input, select, textarea {{
-  font-family: 'Manrope', -apple-system, 'Segoe UI', Roboto, sans-serif;
-  font-feature-settings: 'tnum' 1;
-}}
-.block-container {{ max-width: 1080px; padding-top: 2.2rem; }}
-h1 {{ font-weight: 800; letter-spacing: -0.02em; font-size: 2.1rem; }}
-h2, h3 {{ font-weight: 700; letter-spacing: -0.01em; }}
-p, li {{ max-width: 72ch; }}
+:root {{ --vr-accent: {T.ACCENT}; --vr-muted: {T.MUTED}; --vr-line: #2C3038; --vr-panel: {T.PANEL}; }}
+html, body, .stApp {{ font-feature-settings: 'tnum' 1, 'lnum' 1; }}
+.block-container {{ max-width: 1120px; padding-top: 2.6rem; padding-bottom: 4rem; }}
+h1, h2, h3 {{ font-family: 'Barlow Semi Condensed', Rupee, sans-serif !important; }}
+h1 {{ font-weight: 700 !important; font-size: clamp(2.1rem, 4.4vw, 2.9rem) !important; line-height: 1.02 !important;
+  letter-spacing: -0.01em; padding-bottom: 0.35rem !important; }}
+h2 {{ font-weight: 600 !important; font-size: 1.6rem !important; letter-spacing: 0; }}
+h3 {{ font-weight: 600 !important; font-size: 1.25rem !important; }}
+p, li {{ max-width: 74ch; }}
+/* page header: purpose line, then a slim data note */
+.vr-lede {{ font-size: 1.12rem; line-height: 1.5; color: {T.TEXT}; max-width: 80ch; margin: 0 0 0.9rem; }}
+.vr-data {{ display: flex; gap: 0.6rem; align-items: baseline; color: {T.MUTED}; font-size: 0.88rem;
+  line-height: 1.45; max-width: 92ch; margin: 0 0 1.9rem; padding: 0.15rem 0 0.15rem 0.75rem;
+  border-left: 2px solid {T.ACCENT}; }}
 .vr-note {{ color: {T.MUTED}; font-size: 0.92rem; line-height: 1.5; }}
-.vr-banner {{ border-left: 3px solid {T.ACCENT}; background: {T.PANEL}; padding: 0.75rem 1rem;
-  border-radius: 0 6px 6px 0; color: {T.TEXT}; font-size: 0.93rem; margin: 0.4rem 0 1.2rem; }}
-.vr-price {{ font-size: clamp(2.6rem, 8vw, 4.4rem); font-weight: 800; letter-spacing: -0.035em;
-  line-height: 1; color: {T.TEXT}; margin: 0.2rem 0 0.4rem; }}
+.vr-banner {{ border-left: 2px solid {T.ACCENT}; padding: 0.15rem 0 0.15rem 0.75rem; color: {T.MUTED};
+  font-size: 0.92rem; line-height: 1.5; margin: 0.4rem 0 1.4rem; }}
+/* price readout: the one loud element, set like an instrument display */
+.vr-kicker {{ color: {T.MUTED}; font-size: 0.98rem; margin-bottom: 0.1rem; }}
+.vr-price {{ font-family: 'Barlow Semi Condensed', Rupee, sans-serif; font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 700; letter-spacing: -0.015em; line-height: 0.95; color: {T.TEXT}; margin: 0.15rem 0 0.5rem; }}
 .vr-sub {{ color: {T.MUTED}; font-size: 1rem; }}
 .vr-range {{ position: relative; height: 54px; margin: 1.4rem 0 0.6rem; }}
-.vr-track {{ position: absolute; top: 20px; left: 0; right: 0; height: 2px; background: {T.GRID}; }}
-.vr-band {{ position: absolute; top: 14px; height: 14px; background: {T.ACCENT}; opacity: 0.28; border-radius: 4px; }}
-.vr-mark {{ position: absolute; top: 8px; width: 3px; height: 26px; background: {T.ACCENT}; border-radius: 2px; }}
-.vr-lab {{ position: absolute; top: 36px; font-size: 0.85rem; color: {T.MUTED}; transform: translateX(-50%);
+.vr-track {{ position: absolute; top: 20px; left: 0; right: 0; height: 2px; background: var(--vr-line); }}
+.vr-band {{ position: absolute; top: 13px; height: 16px; background: {T.ACCENT}; opacity: 0.3; border-radius: 3px; }}
+.vr-mark {{ position: absolute; top: 6px; width: 3px; height: 30px; background: {T.ACCENT}; border-radius: 2px; }}
+.vr-lab {{ position: absolute; top: 38px; font-size: 0.85rem; color: {T.MUTED}; transform: translateX(-50%);
   white-space: nowrap; }}
-.vr-stat b {{ display: block; font-size: 1.35rem; font-weight: 700; color: {T.TEXT}; }}
-.vr-stat span {{ color: {T.MUTED}; font-size: 0.88rem; }}
-[data-testid="stSidebarNav"] a span {{ font-weight: 600; }}
-[data-testid="stPageLink"] p {{ font-weight: 700; font-size: 1.05rem; color: {T.ACCENT}; }}
-.vr-verdict {{ font-size: clamp(1.7rem, 4.5vw, 2.6rem); font-weight: 800; letter-spacing: -0.02em;
-  line-height: 1.1; color: {T.TEXT}; margin: 0.2rem 0 0.8rem; }}
-.vr-ask {{ position: absolute; top: 2px; width: 3px; height: 38px; background: {T.TEXT}; border-radius: 2px; }}
-.vr-asklab {{ position: absolute; top: -20px; font-size: 0.85rem; color: {T.TEXT}; font-weight: 700;
+.vr-stat b {{ display: block; font-family: 'Barlow Semi Condensed', Rupee, sans-serif; font-size: 1.6rem;
+  font-weight: 600; line-height: 1.1; color: {T.TEXT}; }}
+.vr-stat span {{ color: {T.MUTED}; font-size: 0.88rem; line-height: 1.35; display: block; margin-top: 0.15rem; }}
+.vr-verdict {{ font-family: 'Barlow Semi Condensed', Rupee, sans-serif; font-size: clamp(1.9rem, 4.5vw, 2.8rem);
+  font-weight: 700; line-height: 1.02; color: {T.TEXT}; margin: 0.2rem 0 0.9rem; }}
+.vr-ask {{ position: absolute; top: 0; width: 3px; height: 42px; background: {T.TEXT}; border-radius: 2px; }}
+.vr-asklab {{ position: absolute; top: -22px; font-size: 0.85rem; color: {T.TEXT}; font-weight: 600;
   transform: translateX(-50%); white-space: nowrap; }}
+/* tool rows on Home: whole row is the link */
+.vr-group {{ color: {T.MUTED}; font-size: 0.95rem; margin: 2.2rem 0 0.4rem; }}
+[data-testid="stPageLink"] a {{ padding: 0.7rem 0.9rem; border: 1px solid var(--vr-line);
+  border-radius: 6px; background: transparent; transition: border-color .15s, background .15s; }}
+[data-testid="stPageLink"] a:hover {{ border-color: {T.ACCENT}; background: var(--vr-panel); }}
+[data-testid="stPageLink"] a:focus-visible {{ outline: 2px solid {T.ACCENT}; outline-offset: 2px; }}
+[data-testid="stPageLink"] p {{ font-weight: 600; font-size: 1.05rem; color: {T.TEXT}; }}
+.vr-tooldesc {{ color: {T.MUTED}; font-size: 0.9rem; line-height: 1.45; margin: -0.6rem 0 1.1rem 0.95rem; }}
+[data-testid="stSidebarNav"] a span {{ font-weight: 500; }}
+[data-testid="stSidebarNavSeparator"] {{ display: none; }}
+/* multiselect chips stay neutral: brass is kept for the estimate itself */
+[data-testid="stMultiSelectTagsContainer"] > span > span {{ background-color: #2C3038 !important; color: {T.TEXT} !important; }}
+@media (prefers-reduced-motion: reduce) {{ * {{ transition: none !important; }} }}
 </style>
 """
 
@@ -59,9 +78,18 @@ DATA_CAVEAT = ("These are historical online asking prices from CarDekho listings
                "The data file has no collection date, so prices may be out of date.")
 
 
-def setup(title: str) -> None:
+def setup(title: str, lede: str | None = None, caveat: bool | str = True) -> None:
+    """Page header: title, one-line purpose, then a slim data note (the data caveat by default)."""
     st.markdown(CSS, unsafe_allow_html=True)
-    st.title(title)
+    st.title(title, anchor=False)
+    if lede:
+        st.markdown(f'<p class="vr-lede">{lede}</p>', unsafe_allow_html=True)
+    if caveat:
+        st.markdown(f'<div class="vr-data">{DATA_CAVEAT if caveat is True else caveat}</div>', unsafe_allow_html=True)
+
+
+def lede(text: str) -> None:
+    st.markdown(f'<p class="vr-lede">{text}</p>', unsafe_allow_html=True)
 
 
 def banner(text: str) -> None:
@@ -189,7 +217,7 @@ def shap_chart(sv, height: int = 330):
     fig.add_vline(x=0, line=dict(color=T.MUTED, width=1))
     lo, hi = float(min(pct[order].min(), 0)), float(max(pct[order].max(), 0))
     pad = 0.22 * (hi - lo or 1)
-    fig.update_xaxes(ticksuffix="%", title="Effect on this estimate", range=[lo - pad, hi + pad])
+    fig.update_xaxes(ticksuffix="%", title="Effect compared with an average luxury listing", range=[lo - pad, hi + pad])
     T.style(fig, height=height)
     fig.update_layout(margin=dict(l=10, r=40, t=10, b=40))
     return fig

@@ -4,9 +4,68 @@ primaryColor = "#C0953F"
 backgroundColor = "#16181C"
 secondaryBackgroundColor = "#1E2126"
 textColor = "#E6E8EB"
+borderColor = "#2C3038"
+baseRadius = "small"
+# Barlow (road-sign / number-plate grotesk) for text; its semi-condensed cut for headings and price readouts.
+# Barlow has no rupee sign, so a one-glyph cut of Mukta (Ek Type, Mumbai) supplies "₹" by font fallback.
+font = "Barlow, Rupee, sans-serif"
+headingFont = "'Barlow Semi Condensed', Rupee, sans-serif"
+baseFontSize = 16
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow-latin-500-normal.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow-latin-700-normal.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Barlow Semi Condensed"
+url = "app/static/fonts/barlow-semi-condensed-latin-500-normal.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Barlow Semi Condensed"
+url = "app/static/fonts/barlow-semi-condensed-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Barlow Semi Condensed"
+url = "app/static/fonts/barlow-semi-condensed-latin-700-normal.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Rupee"
+url = "app/static/fonts/rupee-mukta-500.woff2"
+weight = "100 599"
+
+[[theme.fontFaces]]
+family = "Rupee"
+url = "app/static/fonts/rupee-mukta-700.woff2"
+weight = "600 900"
+
+[theme.sidebar]
+backgroundColor = "#1B1E23"
 
 [server]
 headless = true
+enableStaticServing = true
+
+[client]
+toolbarMode = "viewer"
 
 [browser]
 gatherUsageStats = false

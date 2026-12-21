@@ -3,9 +3,9 @@ import streamlit as st
 from app import ui
 from vrv.predict import coverage_caveat, explain, price_check, to_frame
 
-ui.setup("Check a listing")
-ui.banner("Seen a used luxury car for sale? Enter its details and asking price to see how it compares with "
-          "the model's estimate. " + ui.DATA_CAVEAT)
+ui.setup("Check a listing",
+         "Seen a used luxury car for sale? Enter its details and asking price to see how it compares "
+         "with the model's estimate.")
 
 left, right = st.columns([1, 1.25], gap="large")
 with left:

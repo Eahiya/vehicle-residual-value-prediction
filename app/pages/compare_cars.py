@@ -7,9 +7,8 @@ from app import ui
 from vrv import theme as T
 from vrv.predict import explain, keep_projection, predict_with_range, to_frame
 
-ui.setup("Compare cars")
-ui.banner("Value two or three specific cars side by side, for example when choosing between listings. "
-          + ui.DATA_CAVEAT)
+ui.setup("Compare cars",
+         "Value two or three specific cars side by side, for example when choosing between listings.")
 
 n = st.radio("Number of cars", [2, 3], horizontal=True, key="cmp_n")
 defaults = [("BMW 5 Series", 5), ("Mercedes-Benz E-Class", 5), ("Audi A6", 5)]

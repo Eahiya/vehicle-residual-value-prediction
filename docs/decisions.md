@@ -67,3 +67,15 @@ they are in `reports/metrics.json`, `reports/analysis.json` and `reports/cleanin
 | Model Performance page reads `reports/test_predictions.csv`, written by `scripts/export_eval.py`, which asserts it matches `metrics.json` | Shows the test results in detail without re-scoring the test set or creating new numbers. |
 | Market Explorer charts run on the cleaned data and the saved SQL outputs; the brand retention tab uses the saved hedonic results | No new statistics are computed in the app beyond filters and medians. |
 | New API endpoints `/predict/batch`, `/price-check`, `/value-curve` share the app's prediction functions | One implementation, tested once, used by both. |
+
+## UI and UX pass
+
+| Decision | Reason |
+|---|---|
+| Barlow for text and Barlow Semi Condensed for headings and price readouts, served from `static/fonts` | Barlow is drawn from road signs and number plates, which suits a car-price tool; the condensed cut makes prices read like an instrument display. Serving the fonts locally avoids a third-party request and works offline. |
+| The rupee sign comes from a one-glyph cut of Mukta (Ek Type, Mumbai) | Barlow has no ₹. A deliberate fallback keeps prices consistent instead of mixing in a random system font. |
+| Home opens with a working quick valuation (model and age) | The product itself is the best introduction; the full form is one click away. |
+| Each page starts with a one-line purpose, then a slim data note | The data caveat stays on every page, but no longer pushes the tools below the fold. |
+| Brass is reserved for the estimate, the range and the selected series; multiselect chips are neutral | One accent with one meaning: chips in brass suggested every selected model was the highlighted one. |
+| Text wordmark (gauge icon + "Luxury car values") in the sidebar, Streamlit's Deploy toolbar hidden | Gives the app an identity without any car brand logo; removes developer controls from the public view. |
+| Tool links on Home are full-width rows with a visible hover and keyboard focus ring | Larger tap targets on phones and clearer affordance than bare links. |

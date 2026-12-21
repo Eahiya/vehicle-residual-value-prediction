@@ -6,16 +6,16 @@ from app import ui
 from vrv import config as C
 from vrv import theme as T
 
-ui.setup("Model performance")
+ui.setup("Model performance", caveat=False)
 m = ui.metrics()
 t = pd.read_csv(C.REPORTS / "test_predictions.csv")
 o, conf, sel = m["test"]["overall"], m["conformal"], m["selection"]
 NICE = {"median_baseline": "Median baseline", "ridge": "Ridge", "random_forest": "Random forest",
         "xgboost": "XGBoost (tuned)", "luxury_only": "luxury only", "all_cars": "all cars"}
 TRAINED = {"luxury_only": "luxury cars only", "all_cars": "all cars"}
-ui.banner(f"Results for the model in use ({NICE[sel['chosen_model']]}, trained on "
-          f"{TRAINED[sel['chosen_training_set']]}) on {o['n']} held-out test listings. The test set was scored "
-          "once, after every modelling choice was fixed.")
+ui.lede(f"Results for the model in use ({NICE[sel['chosen_model']]}, trained on "
+        f"{TRAINED[sel['chosen_training_set']]}) on {o['n']} held-out test listings. The test set was scored "
+        "once, after every modelling choice was fixed.")
 
 k = st.columns(4)
 ui.stat(k[0], ui.inr(o["mae_inr"]["value"]), f"average error (95% CI {ui.inr(o['mae_inr']['ci95'][0])}–"

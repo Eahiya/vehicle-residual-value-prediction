@@ -3,10 +3,9 @@ import streamlit as st
 from app import ui
 from vrv import config as C
 
-ui.setup("Deal finder")
-ui.banner("Historical listings from the dataset, not live offers. Each listing is compared with an "
-          "out-of-fold estimate: a model that never saw that listing during training. "
-          + ui.DATA_CAVEAT)
+ui.setup("Deal finder",
+         "Historical listings from the dataset, not live offers. Each listing is compared with an out-"
+         "of-fold estimate: a model that never saw that listing during training.")
 
 df = ui.oof()
 df = df[df.model_listings >= C.MIN_LISTINGS].copy()

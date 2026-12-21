@@ -6,8 +6,8 @@ from app import ui
 from vrv import config as C
 from vrv import theme as T
 
-ui.setup("Market explorer")
-ui.banner(f"All {len(ui.oof()):,} cleaned luxury listings in the dataset. " + ui.DATA_CAVEAT)
+ui.setup("Market explorer",
+         f"All {len(ui.oof()):,} cleaned luxury listings in the dataset.")
 
 df = ui.oof().copy()
 df["car"] = df.brand + " " + df.model

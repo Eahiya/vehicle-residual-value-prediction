@@ -6,10 +6,10 @@ from app import ui
 from vrv import theme as T
 from vrv.predict import value_curve
 
-ui.setup("Value over time")
-ui.banner("Estimated value by age, not a forecast. The curves compare different cars of different ages "
-          "listed at one time, so they show how asking prices differ by age, not how one car will lose value. "
-          + ui.DATA_CAVEAT)
+ui.setup("Value over time",
+         "Estimated value by age, not a forecast. The curves compare different cars of different ages "
+         "listed at one time, so they show how asking prices differ by age, not how one car will lose "
+         "value.")
 
 cat = ui.catalogue()
 labels = {ui.model_label(r): r for r in cat.to_dict("records")}
@@ -59,7 +59,8 @@ for name, sty in zip(chosen, styles, strict=False):
                  "Youngest shown": ui.inr(first.predicted_price),
                  "Oldest shown": ui.inr(last.predicted_price),
                  "Average change per year": f"{annual:.1f}%"})
-fig.update_xaxes(title="Age (years)", dtick=1)
+ages = [a for tr in fig.data for a in tr.x]
+fig.update_xaxes(title="Age (years)", dtick=1, range=[min(ages) - 0.6, max(ages) + 0.6] if ages else None)
 fig.update_yaxes(title="Estimated asking price (₹ lakh)", rangemode="tozero")
 T.style(fig, height=480)
 fig.update_layout(showlegend=len(chosen) > 1 or show_actual)

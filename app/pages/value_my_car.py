@@ -8,8 +8,7 @@ from app import ui
 from vrv import theme as T
 from vrv.predict import coverage_caveat, explain, keep_projection, predict_with_range, similar_listings, to_frame
 
-ui.setup("Value my car")
-ui.banner(ui.DATA_CAVEAT)
+ui.setup("Value my car", "Get an estimated asking price with a likely range, and see which details move it most.")
 
 left, right = st.columns([1, 1.25], gap="large")
 with left:

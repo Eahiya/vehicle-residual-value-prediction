@@ -10,7 +10,8 @@ TEXT = "#E6E8EB"
 MUTED = "#9AA0A8"
 CONTEXT = "#7D8590"   # neutral gray for context marks only
 ACCENT = "#C0953F"    # the single accent (passes lightness/chroma/contrast checks on SURFACE)
-FONT = "Inter, -apple-system, Segoe UI, Roboto, sans-serif"
+FONT = "Barlow, Rupee, -apple-system, Segoe UI, Roboto, sans-serif"
+HEAD_FONT = "Barlow Semi Condensed, Rupee, -apple-system, Segoe UI, Roboto, sans-serif"
 
 
 def style(fig: go.Figure, title: str | None = None, height: int = 460) -> go.Figure:
@@ -18,7 +19,7 @@ def style(fig: go.Figure, title: str | None = None, height: int = 460) -> go.Fig
         template="plotly_dark",
         paper_bgcolor=SURFACE, plot_bgcolor=SURFACE,
         font=dict(family=FONT, color=TEXT, size=13),
-        title=dict(text=title, x=0.01, xanchor="left", font=dict(size=16)) if title else None,
+        title=dict(text=title, x=0.01, xanchor="left", font=dict(size=17, family=HEAD_FONT)) if title else None,
         margin=dict(l=10, r=20, t=80 if title else 30, b=40),
         height=height,
         hoverlabel=dict(bgcolor=PANEL, bordercolor=GRID, font=dict(color=TEXT)),

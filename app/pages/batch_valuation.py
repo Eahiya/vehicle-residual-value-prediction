@@ -7,8 +7,8 @@ from app import ui
 from vrv import config as C
 from vrv.predict import predict_with_range, to_frame
 
-ui.setup("Batch valuation")
-ui.banner("Value many cars at once from a CSV file, for example a dealer's stock list. " + ui.DATA_CAVEAT)
+ui.setup("Batch valuation",
+         "Value many cars at once from a CSV file, for example a dealer's stock list.")
 
 cat = ui.catalogue()
 template = pd.DataFrame([

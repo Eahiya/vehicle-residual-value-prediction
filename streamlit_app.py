@@ -5,8 +5,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import streamlit as st  # noqa: E402
 
-st.set_page_config(page_title="Luxury Car Residual Value", page_icon="◆", layout="wide",
+ROOT = Path(__file__).resolve().parent
+st.set_page_config(page_title="Luxury car values", page_icon=str(ROOT / "app/assets/icon.svg"), layout="wide",
                    initial_sidebar_state="auto")
+st.logo(str(ROOT / "app/assets/wordmark.svg"), size="large", icon_image=str(ROOT / "app/assets/icon.svg"))
 
 P = "app/pages/"
 pages = {

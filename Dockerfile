@@ -11,6 +11,7 @@ RUN pip install -r requirements.txt
 COPY vrv/ vrv/
 COPY api/ api/
 COPY app/ app/
+COPY static/ static/
 COPY streamlit_app.py .
 COPY .streamlit/ .streamlit/
 COPY models/ models/
