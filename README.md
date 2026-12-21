@@ -130,18 +130,33 @@ prediction in the app and API. SHAP shows how the model uses inputs; **it does n
 
 ## App (Streamlit)
 
-Four pages: **Value My Car** (price, 80% range, SHAP explanation), **Value Over Time** (up to 3 models,
-adjustable km per year), **Deal Finder**, and **Method and Limits**. It loads the saved model directly (no API
-needed), formats prices in lakh and crore, and only offers the 15 models with at least 20 listings.
+Ten pages in four sections. It loads the saved model directly (no API needed), formats prices in lakh and crore,
+and only offers the 15 models with at least 20 listings.
 
-| Value My Car | Value Over Time (with actual listings) |
+| Section | Page | What it does |
+|---|---|---|
+| | **Home** | Headline numbers and links to every tool |
+| Value a car | **Value My Car** | Estimate, 80% range, SHAP explanation, similar real listings, "if you keep it" view for 1–3 more years, downloadable report |
+| | **Check a Listing** | Enter an asking price: above, within or below the 80% range, and how unusual the gap is among held-out listings |
+| | **Compare Cars** | 2–3 cars side by side: estimates, ranges, 3-year view and what drives each estimate |
+| | **Batch Valuation** | Upload a CSV of up to 1,000 cars (template provided) and download estimates and verdicts |
+| Market | **Value Over Time** | Estimated value by age for up to 3 models, with the actual listings behind each curve |
+| | **Deal Finder** | Listings whose asking price falls outside their out-of-fold 80% range (CSV download) |
+| | **Market Explorer** | Filter by brand, age, fuel and seller; price-by-age, model mix, brand value retention and the SQL business questions |
+| Trust and limits | **Model Performance** | Test-set predicted vs actual, errors by brand, range coverage by price band, model comparison, global SHAP |
+| | **Method and Limits** | Data, method and every caveat |
+
+| Home | Value My Car |
 |---|---|
-| ![Value My Car](docs/screenshots/value_my_car.png) | ![Value Over Time](docs/screenshots/value_over_time.png) |
-| **Deal Finder** | **On a phone** |
-| ![Deal Finder](docs/screenshots/deal_finder.png) | <img src="docs/screenshots/mobile_value_my_car.png" width="260" alt="Value My Car on a phone"> |
-
-Value My Car also lists similar real listings from the data (same model, within a year of age). Value Over Time
-can overlay every actual listing behind each curve, and Deal Finder results can be downloaded as CSV.
+| ![Home](docs/screenshots/home.png) | ![Value My Car](docs/screenshots/value_my_car.png) |
+| **Check a Listing** | **Compare Cars** |
+| ![Check a Listing](docs/screenshots/check_listing.png) | ![Compare Cars](docs/screenshots/compare_cars.png) |
+| **Batch Valuation** | **Value Over Time (with actual listings)** |
+| ![Batch Valuation](docs/screenshots/batch_valuation.png) | ![Value Over Time](docs/screenshots/value_over_time.png) |
+| **Deal Finder** | **Market Explorer** |
+| ![Deal Finder](docs/screenshots/deal_finder.png) | ![Market Explorer](docs/screenshots/market_explorer.png) |
+| **Model Performance** | **On a phone** |
+| ![Model Performance](docs/screenshots/model_performance.png) | <img src="docs/screenshots/mobile_value_my_car.png" width="260" alt="Value My Car on a phone"> |
 
 ```bash
 pip install -r requirements.txt
@@ -154,8 +169,16 @@ streamlit run streamlit_app.py
 uvicorn api.main:app --port 8000
 ```
 
-`GET /health`, `GET /models` (supported models and their typical specification), and `POST /predict` with
-validated input, for example:
+| Endpoint | Purpose |
+|---|---|
+| `GET /health` | Liveness check |
+| `GET /models` | Supported models and their typical specification |
+| `POST /predict` | One car: estimate, 80% range and SHAP contributions |
+| `POST /predict/batch` | Up to 1,000 cars in one request |
+| `POST /price-check` | One car plus `asking_price_inr`: verdict against the 80% range |
+| `GET /value-curve?brand=&model=&km_per_year=` | Estimated value by age for one model |
+
+All inputs are validated; unsupported models (fewer than 20 listings) return 422. Interactive docs at `/docs`. Example:
 
 ```bash
 curl -X POST localhost:8000/predict -H 'Content-Type: application/json' -d '{"brand":"BMW","model":"5 Series","vehicle_age":5,"km_driven":45000,"seller_type":"Dealer","fuel_type":"Diesel","transmission_type":"Automatic","mileage":18,"engine":1995,"max_power":190,"seats":5}'

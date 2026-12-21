@@ -77,3 +77,32 @@ def test_oof_file(art):
                                              (50_000, "₹50 thousand")])
 def test_inr_formatting(amount, expected):
     assert inr(amount) == expected
+
+
+def test_price_check_verdicts(art):
+    from vrv.predict import predict_with_range, price_check, to_frame
+    est = predict_with_range(to_frame(CAR), art).iloc[0].predicted_price
+    assert price_check(CAR, est, art)["verdict"] == "within range"
+    assert price_check(CAR, est * 3, art)["verdict"] == "above range"
+    low = price_check(CAR, est / 3, art)
+    assert low["verdict"] == "below range" and low["share_of_listings_at_least_as_far"] < 0.05
+    assert abs(price_check(CAR, est, art)["difference_pct"]) < 1e-6
+    with pytest.raises(ValueError):
+        price_check(CAR, 0, art)
+
+
+def test_keep_projection_declines(art):
+    from vrv.predict import keep_projection
+    p = keep_projection(CAR, years=3, km_per_year=10000, art=art)
+    assert list(p.years_from_now) == [0, 1, 2, 3]
+    assert (np.diff(p.predicted_price) < 0).all()
+    assert p.km_driven.iloc[-1] == CAR["km_driven"] + 30000
+
+
+def test_exported_eval_matches_metrics():
+    import json
+    m = json.loads(C.METRICS_PATH.read_text())
+    t = pd.read_csv(C.REPORTS / "test_predictions.csv")
+    assert len(t) == m["test"]["overall"]["n"]
+    assert abs(t.abs_error.mean() - m["test"]["overall"]["mae_inr"]["value"]) < 1
+    assert abs(t.covered.mean() - m["conformal"]["test_coverage"]) < 1e-9

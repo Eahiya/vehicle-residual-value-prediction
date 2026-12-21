@@ -6,12 +6,20 @@ from __future__ import annotations
 
 from typing import Literal
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from vrv import __version__
 from vrv import config as C
-from vrv.predict import coverage_caveat, explain, load_artifact, predict_with_range, to_frame
+from vrv.predict import (
+    coverage_caveat,
+    explain,
+    load_artifact,
+    predict_with_range,
+    price_check,
+    to_frame,
+    value_curve,
+)
 
 app = FastAPI(
     title="Luxury Vehicle Residual Value API",
@@ -102,3 +110,61 @@ def predict(car: CarIn) -> PredictionOut:
         shap_log_contributions={k: round(float(v), 4) for k, v in contrib.items()},
         caveats=CAVEATS + [coverage_caveat()],
     )
+
+
+def _require_supported(brand: str, model: str) -> dict:
+    supported = {(r["brand"], r["model"]): r for r in load_artifact()["catalogue"]}
+    if (brand, model) not in supported:
+        raise HTTPException(status_code=422, detail={
+            "error": f"Unsupported model '{brand} {model}'. Only models with at least {C.MIN_LISTINGS} "
+                     "listings are supported. See GET /models."})
+    return supported[(brand, model)]
+
+
+class BatchIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    cars: list[CarIn] = Field(min_length=1, max_length=1000)
+
+
+class BatchItem(BaseModel):
+    index: int
+    predicted_price_inr: float
+    range_low_inr: float
+    range_high_inr: float
+
+
+@app.post("/predict/batch", response_model=list[BatchItem])
+def predict_batch(body: BatchIn) -> list[BatchItem]:
+    """Value up to 1,000 cars in one call (no SHAP, for speed)."""
+    for c in body.cars:
+        _require_supported(c.brand, c.model)
+    pr = predict_with_range(to_frame([c.model_dump() for c in body.cars]))
+    return [BatchItem(index=i, predicted_price_inr=round(float(r.predicted_price), 0),
+                      range_low_inr=round(float(r.range_low), 0), range_high_inr=round(float(r.range_high), 0))
+            for i, r in enumerate(pr.itertuples())]
+
+
+class PriceCheckIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    car: CarIn
+    asking_price_inr: float = Field(gt=0, le=1e9)
+
+
+@app.post("/price-check")
+def price_check_endpoint(body: PriceCheckIn) -> dict:
+    """Compare a listing's asking price with the estimate and its 80% range."""
+    _require_supported(body.car.brand, body.car.model)
+    res = price_check(body.car.model_dump(), body.asking_price_inr)
+    return {**{k: (round(v, 4) if isinstance(v, float) else v) for k, v in res.items()},
+            "caveats": CAVEATS + [coverage_caveat()]}
+
+
+@app.get("/value-curve")
+def value_curve_endpoint(brand: str, model: str,
+                         km_per_year: float = Query(7500, ge=0, le=100_000)) -> dict:
+    """Estimated asking price by age for a model's typical specification (not a forecast)."""
+    _require_supported(brand, model)
+    curve = value_curve(brand, model, km_per_year)
+    return {"brand": brand, "model": model, "km_per_year": km_per_year,
+            "note": "Estimated value by age from listings at one point in time; not a forecast.",
+            "points": curve.round(0).to_dict(orient="records")}

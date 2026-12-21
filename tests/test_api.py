@@ -49,3 +49,34 @@ def test_models_endpoint(client):
     rows = r.json()
     assert rows and all(x["listings"] >= C.MIN_LISTINGS for x in rows)
     assert {"brand", "model", "min_age", "max_age"} <= set(rows[0])
+
+
+def test_predict_batch(client):
+    r = client.post("/predict/batch", json={"cars": [CAR, {**CAR, "model": "3 Series", "vehicle_age": 8}]})
+    assert r.status_code == 200
+    out = r.json()
+    assert len(out) == 2 and out[0]["predicted_price_inr"] > out[1]["predicted_price_inr"]
+
+
+def test_predict_batch_rejects_unsupported_and_empty(client):
+    assert client.post("/predict/batch", json={"cars": []}).status_code == 422
+    bad = {**CAR, "brand": "Ferrari", "model": "GTC4Lusso"}
+    assert client.post("/predict/batch", json={"cars": [CAR, bad]}).status_code == 422
+
+
+@pytest.mark.parametrize("ask,verdict", [(1e5, "below range"), (5e7, "above range")])
+def test_price_check(client, ask, verdict):
+    r = client.post("/price-check", json={"car": CAR, "asking_price_inr": ask})
+    assert r.status_code == 200 and r.json()["verdict"] == verdict
+
+
+def test_price_check_validation(client):
+    assert client.post("/price-check", json={"car": CAR, "asking_price_inr": -5}).status_code == 422
+
+
+def test_value_curve_endpoint(client):
+    r = client.get("/value-curve", params={"brand": "Audi", "model": "A4", "km_per_year": 9000})
+    assert r.status_code == 200
+    prices = [p["predicted_price"] for p in r.json()["points"]]
+    assert len(prices) > 2 and prices == sorted(prices, reverse=True)
+    assert client.get("/value-curve", params={"brand": "Audi", "model": "R8"}).status_code == 422

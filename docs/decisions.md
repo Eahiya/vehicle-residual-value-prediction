@@ -54,3 +54,16 @@ they are in `reports/metrics.json`, `reports/analysis.json` and `reports/cleanin
 | Value My Car shows similar real listings | A reality check beside the model estimate; marked as historical. |
 | `GET /models` endpoint; SHAP explainer cached per model | Lets API clients discover valid inputs; avoids rebuilding the explainer on every request. |
 | Streamlit pages tested with `streamlit.testing` AppTest; ruff lint in CI | Catches broken pages and code issues before they reach users. |
+
+## Feature round 2
+
+| Decision | Reason |
+|---|---|
+| App reorganised into 10 pages in four sections with a Home page | More tools without one crowded page; each page answers one question. |
+| Check a Listing judges an asking price against the 80% range and reports how often held-out calibration listings were at least as far from their estimate | Gives a verdict plus a sense of how unusual the gap is, using only saved held-out residuals (`reports/calibration_residuals.json`). |
+| "If you keep it" / "In 3 years" views reuse the same model with age +1 to +3 and km at the current yearly rate | Answers a common owner question. Labelled as cross-sectional, not a forecast. |
+| Compare Cars limited to 3 cars | Keeps charts and the side-by-side table readable on a phone. |
+| Batch valuation capped at 1,000 rows (app and API) and every row validated with the API's own schema | Same rules everywhere; bad rows are reported instead of silently guessed. |
+| Model Performance page reads `reports/test_predictions.csv`, written by `scripts/export_eval.py`, which asserts it matches `metrics.json` | Shows the test results in detail without re-scoring the test set or creating new numbers. |
+| Market Explorer charts run on the cleaned data and the saved SQL outputs; the brand retention tab uses the saved hedonic results | No new statistics are computed in the app beyond filters and medians. |
+| New API endpoints `/predict/batch`, `/price-check`, `/value-curve` share the app's prediction functions | One implementation, tested once, used by both. |

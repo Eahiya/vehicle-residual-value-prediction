@@ -8,4 +8,5 @@ python scripts/make_splits.py
 python scripts/run_sql.py > /dev/null
 python scripts/analysis.py
 python scripts/train.py
+python scripts/export_eval.py
 python -m pytest -q

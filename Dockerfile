@@ -15,6 +15,7 @@ COPY streamlit_app.py .
 COPY .streamlit/ .streamlit/
 COPY models/ models/
 COPY reports/ reports/
+COPY sql/ sql/
 COPY data/processed/ data/processed/
 
 RUN useradd --create-home appuser && chown -R appuser /app

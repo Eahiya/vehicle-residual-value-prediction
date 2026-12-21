@@ -141,3 +141,55 @@ def similar_listings(brand: str, model: str, age: int, max_rows: int = 8) -> pd.
     oof = pd.read_csv(C.OOF_CSV)
     s = oof[(oof.brand == brand) & (oof.model == model) & ((oof.vehicle_age - age).abs() <= 1)]
     return s.assign(_d=(s.vehicle_age - age).abs()).sort_values(["_d", "km_driven"]).head(max_rows).drop(columns="_d")
+
+
+@lru_cache(maxsize=1)
+def calibration_residuals() -> np.ndarray:
+    """Absolute log residuals of the final model on the calibration split (saved by
+    scripts/export_eval.py). Used to say how unusual a gap between price and estimate is."""
+    import json
+
+    return np.asarray(json.loads((C.REPORTS / "calibration_residuals.json").read_text())["abs_log_residuals"])
+
+
+def price_check(car: dict, asking_price: float, art: dict | None = None) -> dict:
+    """Compare an asking price with the model's estimate and 80% range."""
+    if asking_price <= 0:
+        raise ValueError("asking_price must be positive")
+    art = art or load_artifact()
+    pr = predict_with_range(to_frame(car), art).iloc[0]
+    gap = float(np.log(asking_price) - np.log(pr.predicted_price))
+    res = calibration_residuals()
+    share_as_far = float((res >= abs(gap)).mean())
+    if asking_price > pr.range_high:
+        verdict = "above range"
+    elif asking_price < pr.range_low:
+        verdict = "below range"
+    else:
+        verdict = "within range"
+    return {
+        "asking_price": float(asking_price), "predicted_price": float(pr.predicted_price),
+        "range_low": float(pr.range_low), "range_high": float(pr.range_high),
+        "difference_pct": 100 * (asking_price / pr.predicted_price - 1), "verdict": verdict,
+        "share_of_listings_at_least_as_far": share_as_far,
+    }
+
+
+def keep_projection(car: dict, years: int = 3, km_per_year: float | None = None,
+                    art: dict | None = None) -> pd.DataFrame:
+    """Estimated asking price of the same car if it were 1..years years older with more km.
+
+    Cross-sectional estimate: it shows what similar older listings ask today, not a forecast.
+    """
+    art = art or load_artifact()
+    if km_per_year is None:
+        km_per_year = car["km_driven"] / max(car["vehicle_age"], 1)
+    rows = [dict(car, vehicle_age=car["vehicle_age"] + k, km_driven=int(car["km_driven"] + k * km_per_year))
+            for k in range(years + 1)]
+    X = to_frame(rows)
+    out = predict_with_range(X, art)
+    out.insert(0, "years_from_now", range(years + 1))
+    out.insert(1, "vehicle_age", X["vehicle_age"].values)
+    out.insert(2, "km_driven", X["km_driven"].values)
+    out["change_vs_now_pct"] = 100 * (out.predicted_price / out.predicted_price.iloc[0] - 1)
+    return out

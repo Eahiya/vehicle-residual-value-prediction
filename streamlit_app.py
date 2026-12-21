@@ -8,10 +8,23 @@ import streamlit as st  # noqa: E402
 st.set_page_config(page_title="Luxury Car Residual Value", page_icon="◆", layout="wide",
                    initial_sidebar_state="auto")
 
-pages = [
-    st.Page("app/pages/value_my_car.py", title="Value My Car", default=True),
-    st.Page("app/pages/value_over_time.py", title="Value Over Time"),
-    st.Page("app/pages/deal_finder.py", title="Deal Finder"),
-    st.Page("app/pages/method_and_limits.py", title="Method and Limits"),
-]
+P = "app/pages/"
+pages = {
+    "": [st.Page(P + "home.py", title="Home", default=True)],
+    "Value a car": [
+        st.Page(P + "value_my_car.py", title="Value My Car"),
+        st.Page(P + "check_listing.py", title="Check a Listing"),
+        st.Page(P + "compare_cars.py", title="Compare Cars"),
+        st.Page(P + "batch_valuation.py", title="Batch Valuation"),
+    ],
+    "Market": [
+        st.Page(P + "value_over_time.py", title="Value Over Time"),
+        st.Page(P + "deal_finder.py", title="Deal Finder"),
+        st.Page(P + "market_explorer.py", title="Market Explorer"),
+    ],
+    "Trust and limits": [
+        st.Page(P + "model_performance.py", title="Model Performance"),
+        st.Page(P + "method_and_limits.py", title="Method and Limits"),
+    ],
+}
 st.navigation(pages).run()
