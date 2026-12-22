@@ -27,7 +27,7 @@ if not chosen:
     st.stop()
 
 # One accent; other lines are neutral and distinguished by dash pattern + direct labels.
-styles = [dict(color=T.ACCENT, width=3, dash="solid"), dict(color="#C8CCD2", width=2, dash="solid"),
+styles = [dict(color=T.ACCENT, width=3, dash="solid"), dict(color=T.SERIES2, width=2, dash="solid"),
           dict(color=T.CONTEXT, width=2, dash="dash")]
 fig = go.Figure()
 rows = []

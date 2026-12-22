@@ -79,3 +79,12 @@ they are in `reports/metrics.json`, `reports/analysis.json` and `reports/cleanin
 | Brass is reserved for the estimate, the range and the selected series; multiselect chips are neutral | One accent with one meaning: chips in brass suggested every selected model was the highlighted one. |
 | Text wordmark (gauge icon + "Luxury car values") in the sidebar, Streamlit's Deploy toolbar hidden | Gives the app an identity without any car brand logo; removes developer controls from the public view. |
 | Tool links on Home are full-width rows with a visible hover and keyboard focus ring | Larger tap targets on phones and clearer affordance than bare links. |
+
+## White background (later request)
+
+| Decision | Reason |
+|---|---|
+| Switched from dark graphite to a white surface (`#FFFFFF`, sidebar `#F7F8FA`) | Owner's request. Replaces the earlier dark-graphite decision. |
+| Accent darkened from `#C0953F` to `#8F6A1E` | The original brass is only about 2.6:1 on white. `#8F6A1E` is 4.9:1 and passes the palette validator's lightness, chroma and contrast checks, so the brass still means "the estimate" and stays readable as text and thin lines. |
+| Second compared series is now dark grey `#3A4049` (10.5:1); context grey `#8A919C` (3.2:1); muted text `#5B6370` (6.1:1) | The old light grey for the second series would vanish on white. Greys stay neutral on purpose (one highlighted series, others as context, also told apart by dash pattern and legend). |
+| Analysis charts in `reports/figures` regenerated with the same theme | Same numbers (`analysis.json` unchanged); only colours changed. |

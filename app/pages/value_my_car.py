@@ -53,7 +53,7 @@ with k2:
     fig = go.Figure()
     fig.add_trace(go.Scatter(x=list(proj.years_from_now) + list(proj.years_from_now[::-1]),
                              y=list(proj.range_high / 1e5) + list(proj.range_low[::-1] / 1e5), fill="toself",
-                             fillcolor="rgba(192,149,63,0.15)", line=dict(width=0), hoverinfo="skip",
+                             fillcolor=T.ACCENT_FILL, line=dict(width=0), hoverinfo="skip",
                              name="80% range"))
     fig.add_trace(go.Scatter(x=proj.years_from_now, y=proj.predicted_price / 1e5, mode="lines+markers",
                              line=dict(color=T.ACCENT, width=3), marker=dict(size=8), name="Estimate",

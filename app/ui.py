@@ -19,7 +19,7 @@ from vrv.predict import load_artifact, load_metrics  # noqa: E402,F401
 
 CSS = f"""
 <style>
-:root {{ --vr-accent: {T.ACCENT}; --vr-muted: {T.MUTED}; --vr-line: #2C3038; --vr-panel: {T.PANEL}; }}
+:root {{ --vr-accent: {T.ACCENT}; --vr-muted: {T.MUTED}; --vr-line: {T.LINE}; --vr-panel: {T.PANEL}; }}
 html, body, .stApp {{ font-feature-settings: 'tnum' 1, 'lnum' 1; }}
 .block-container {{ max-width: 1120px; padding-top: 2.6rem; padding-bottom: 4rem; }}
 h1, h2, h3 {{ font-family: 'Barlow Semi Condensed', Rupee, sans-serif !important; }}
@@ -66,7 +66,7 @@ p, li {{ max-width: 74ch; }}
 [data-testid="stSidebarNav"] a span {{ font-weight: 500; }}
 [data-testid="stSidebarNavSeparator"] {{ display: none; }}
 /* multiselect chips stay neutral: brass is kept for the estimate itself */
-[data-testid="stMultiSelectTagsContainer"] > span > span {{ background-color: #2C3038 !important; color: {T.TEXT} !important; }}
+[data-testid="stMultiSelectTagsContainer"] > span > span {{ background-color: #ECEEF1 !important; color: {T.TEXT} !important; }}
 @media (prefers-reduced-motion: reduce) {{ * {{ transition: none !important; }} }}
 </style>
 """

@@ -70,7 +70,7 @@ contrib.index = [ui.NAMES[k] for k in contrib.index]
 contrib.columns = [f"Car {i + 1}" for i in range(n)]
 order = contrib.abs().max(axis=1).sort_values(ascending=False).index[:8]
 dash = ["solid", "solid", "dash"]
-colors = [T.ACCENT, "#C8CCD2", T.CONTEXT]
+colors = [T.ACCENT, T.SERIES2, T.CONTEXT]
 fig2 = go.Figure()
 for i, c in enumerate(contrib.columns):
     fig2.add_trace(go.Bar(y=list(order), x=contrib.loc[order, c], orientation="h", name=c,

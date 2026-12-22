@@ -1,10 +1,10 @@
 [theme]
-base = "dark"
-primaryColor = "#C0953F"
-backgroundColor = "#16181C"
-secondaryBackgroundColor = "#1E2126"
-textColor = "#E6E8EB"
-borderColor = "#2C3038"
+base = "light"
+primaryColor = "#8F6A1E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F7"
+textColor = "#1A1D21"
+borderColor = "#D9DDE3"
 baseRadius = "small"
 # Barlow (road-sign / number-plate grotesk) for text; its semi-condensed cut for headings and price readouts.
 # Barlow has no rupee sign, so a one-glyph cut of Mukta (Ek Type, Mumbai) supplies "₹" by font fallback.
@@ -58,7 +58,7 @@ url = "app/static/fonts/rupee-mukta-700.woff2"
 weight = "600 900"
 
 [theme.sidebar]
-backgroundColor = "#1B1E23"
+backgroundColor = "#F7F8FA"
 
 [server]
 headless = true

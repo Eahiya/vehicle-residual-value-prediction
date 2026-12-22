@@ -75,7 +75,7 @@ with tab2:
         for c in order:
             s = v[v.car == c]
             fig.add_trace(go.Box(x=s.selling_price / 1e5, name=f"{c} ({len(s)})", marker_color=T.ACCENT,
-                                 line=dict(color=T.ACCENT, width=1.5), fillcolor="rgba(192,149,63,0.18)",
+                                 line=dict(color=T.ACCENT, width=1.5), fillcolor=T.ACCENT_FILL,
                                  boxpoints=False, hoverinfo="x+name"))
         fig.update_xaxes(type="log", title="Asking price (₹ lakh, log scale)", **ui.LAKH_TICKS)
         T.style(fig, "Asking price spread by model (box = middle half of listings)", 120 + 34 * len(order))
