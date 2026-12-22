@@ -106,3 +106,25 @@ def test_exported_eval_matches_metrics():
     assert len(t) == m["test"]["overall"]["n"]
     assert abs(t.abs_error.mean() - m["test"]["overall"]["mae_inr"]["value"]) < 1
     assert abs(t.covered.mean() - m["conformal"]["test_coverage"]) < 1e-9
+
+
+def test_budget_options_fit_budget_and_are_consistent(art):
+    from vrv.predict import budget_options, supported_models
+    opts = budget_options(30e5, 10_000, 3, art)
+    assert len(opts) and (opts.buy_price <= 30e5).all()
+    assert (opts.value_lost > 0).all() and (opts.price_after < opts.buy_price).all()
+    cat = supported_models(art).set_index(["brand", "model"])
+    for o in opts.itertuples():  # the youngest affordable age, within the data's span
+        assert cat.loc[(o.brand, o.model), "min_age"] <= o.buy_age <= cat.loc[(o.brand, o.model), "max_age"]
+    assert budget_options(1e5, art=art).empty
+    with pytest.raises(ValueError):
+        budget_options(0, art=art)
+
+
+def test_price_grid_monotone(art):
+    from vrv.predict import price_grid
+    g = price_grid("BMW", "5 Series", art=art)
+    z = g.pivot(index="km_driven", columns="vehicle_age", values="predicted_price")
+    assert (z.diff(axis=1).iloc[:, 1:] < 0).all().all()  # older is cheaper at the same km
+    assert (z.diff(axis=0).iloc[1:] < 0).all().all()     # more km is cheaper at the same age
+    assert (g.range_low <= g.predicted_price).all() and (g.predicted_price <= g.range_high).all()

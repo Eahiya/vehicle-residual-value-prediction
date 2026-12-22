@@ -19,8 +19,13 @@ pages = {
         st.Page(P + "compare_cars.py", title="Compare Cars"),
         st.Page(P + "batch_valuation.py", title="Batch Valuation"),
     ],
+    "Plan a purchase": [
+        st.Page(P + "budget_finder.py", title="Budget Finder"),
+        st.Page(P + "shortlist.py", title="Shortlist"),
+    ],
     "Market": [
         st.Page(P + "value_over_time.py", title="Value Over Time"),
+        st.Page(P + "price_map.py", title="Price Map"),
         st.Page(P + "deal_finder.py", title="Deal Finder"),
         st.Page(P + "market_explorer.py", title="Market Explorer"),
     ],

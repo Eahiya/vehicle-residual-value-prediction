@@ -35,8 +35,10 @@ with right:
     ui.stat(c2, ui.inr(res["predicted_price"]), "model estimate")
     ui.stat(c3, f"{res['difference_pct']:+.0f}%", "asking vs estimate")
     ui.range_bar(res["range_low"], res["predicted_price"], res["range_high"], asking=res["asking_price"])
+    ui.shortlist_button(car, res["predicted_price"], res["range_low"], res["range_high"],
+                        asking=res["asking_price"], key="chk_add")
     st.markdown(f"80% range for this car: **{ui.inr(res['range_low'])} to {ui.inr(res['range_high'])}**. "
-                "The short gold mark is the estimate; the tall white mark is the asking price.")
+                "The short gold mark is the estimate; the tall black mark is the asking price.")
     st.write(advice)
     ui.note(f"How unusual is this gap? Among {ui.calibration_size()} held-out calibration listings, "
             f"{res['share_of_listings_at_least_as_far']:.0%} were at least this far from their own estimate. "

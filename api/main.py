@@ -12,6 +12,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from vrv import __version__
 from vrv import config as C
 from vrv.predict import (
+    budget_options,
     coverage_caveat,
     explain,
     load_artifact,
@@ -168,3 +169,16 @@ def value_curve_endpoint(brand: str, model: str,
     return {"brand": brand, "model": model, "km_per_year": km_per_year,
             "note": "Estimated value by age from listings at one point in time; not a forecast.",
             "points": curve.round(0).to_dict(orient="records")}
+
+
+@app.get("/budget")
+def budget_endpoint(budget_inr: float = Query(gt=0, le=1e9),
+                    km_per_year: float = Query(10_000, ge=0, le=100_000),
+                    years_to_keep: int = Query(3, ge=1, le=5)) -> dict:
+    """Supported models whose typical specification fits a budget, youngest affordable age first per model."""
+    opts = budget_options(budget_inr, km_per_year, years_to_keep)
+    return {"budget_inr": budget_inr, "km_per_year": km_per_year, "years_to_keep": years_to_keep,
+            "note": ("Typical specification, dealer seller. Value lost is depreciation only, estimated from "
+                     "older listings at one point in time; not a forecast."),
+            "caveats": CAVEATS,
+            "options": opts.round(2).to_dict(orient="records")}

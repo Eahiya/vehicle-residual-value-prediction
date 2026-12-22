@@ -30,6 +30,7 @@ with right:
                 f'<div class="vr-sub">80% range {ui.inr(pr.range_low)} to {ui.inr(pr.range_high)}'
                 f', based on {r["listings"]} listings of this model</div>', unsafe_allow_html=True)
     ui.range_bar(pr.range_low, pr.predicted_price, pr.range_high)
+    ui.shortlist_button(car, pr.predicted_price, pr.range_low, pr.range_high, key="vmc_add")
     for w in warnings:
         st.warning(w)
     ui.note(coverage_caveat())

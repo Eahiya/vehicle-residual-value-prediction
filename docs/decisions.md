@@ -88,3 +88,15 @@ they are in `reports/metrics.json`, `reports/analysis.json` and `reports/cleanin
 | Accent darkened from `#C0953F` to `#8F6A1E` | The original brass is only about 2.6:1 on white. `#8F6A1E` is 4.9:1 and passes the palette validator's lightness, chroma and contrast checks, so the brass still means "the estimate" and stays readable as text and thin lines. |
 | Second compared series is now dark grey `#3A4049` (10.5:1); context grey `#8A919C` (3.2:1); muted text `#5B6370` (6.1:1) | The old light grey for the second series would vanish on white. Greys stay neutral on purpose (one highlighted series, others as context, also told apart by dash pattern and legend). |
 | Analysis charts in `reports/figures` regenerated with the same theme | Same numbers (`analysis.json` unchanged); only colours changed. |
+
+## Feature round 3
+
+| Decision | Reason |
+|---|---|
+| No external API keys or paid services | Everything runs from the saved model, the cleaned data and bundled fonts; deployment needs only a GitHub sign-in. |
+| Budget Finder uses each model's typical specification and checks every age the data covers | Answers "what can I get for this money" with the same model and caveats as the value curves; models with under 20 listings are never offered. |
+| Budget Finder offers three sort orders and explains why yearly losses look alike | Ridge applies one percentage change per year of age to every model, so ranking only by "value lost" would mostly rank by purchase price. Saying so avoids implying brand differences the app model does not have. |
+| Value lost covers depreciation only and is cross-sectional | No fuel, insurance, tax or servicing data exist in the source; older listings at one time are not a forecast. |
+| Price Map starts at 10,000 km and marks map corners as extrapolation | 0 km and extreme km-for-age combinations are rare in the data. |
+| Shortlist kept in the browser session only, with CSV download | No accounts, no server-side storage of what users enter. |
+| `GET /budget` endpoint shares `budget_options()` with the app | One implementation, tested once. |

@@ -193,3 +193,59 @@ def keep_projection(car: dict, years: int = 3, km_per_year: float | None = None,
     out.insert(2, "km_driven", X["km_driven"].values)
     out["change_vs_now_pct"] = 100 * (out.predicted_price / out.predicted_price.iloc[0] - 1)
     return out
+
+
+def budget_options(budget: float, km_per_year: float = 10_000, years_to_keep: int = 3,
+                   art: dict | None = None) -> pd.DataFrame:
+    """For each supported model, the youngest age whose estimated asking price fits the budget.
+
+    Uses each model's typical specification and a dealer seller, like the value curves. The value
+    lost while keeping the car is a cross-sectional estimate (what older listings ask today), not a
+    forecast, and covers depreciation only (no fuel, insurance or servicing).
+    """
+    if budget <= 0:
+        raise ValueError("budget must be positive")
+    art = art or load_artifact()
+    rows = []
+    for r in supported_models(art).itertuples():
+        ages = np.arange(int(r.min_age), int(r.max_age) + 1)
+        curve = value_curve(r.brand, r.model, km_per_year, ages=ages, art=art)
+        fits = curve[curve.predicted_price <= budget]
+        if fits.empty:
+            continue
+        buy = fits.iloc[0]
+        later = value_curve(r.brand, r.model, km_per_year, ages=[int(buy.vehicle_age) + years_to_keep], art=art).iloc[0]
+        loss = float(buy.predicted_price - later.predicted_price)
+        km = years_to_keep * km_per_year
+        rows.append({
+            "brand": r.brand, "model": r.model, "listings": int(r.listings),
+            "buy_age": int(buy.vehicle_age), "buy_km": int(buy.km_driven),
+            "buy_price": float(buy.predicted_price), "buy_low": float(buy.range_low), "buy_high": float(buy.range_high),
+            "price_after": float(later.predicted_price), "value_lost": loss,
+            "value_lost_per_year": loss / years_to_keep, "value_lost_per_km": loss / km if km else float("nan"),
+            "budget_left": float(budget - buy.predicted_price),
+            "beyond_data": int(buy.vehicle_age) + years_to_keep > int(r.max_age),
+        })
+    out = pd.DataFrame(rows)
+    return out.sort_values("value_lost_per_year").reset_index(drop=True) if len(out) else out
+
+
+def price_grid(brand: str, model: str, ages=None, kms=None, art: dict | None = None) -> pd.DataFrame:
+    """Estimated asking price for every age x km combination of one model's typical specification."""
+    art = art or load_artifact()
+    cat = supported_models(art)
+    row = cat[(cat.brand == brand) & (cat.model == model)]
+    if row.empty:
+        raise KeyError(f"{brand} {model} is not a supported model")
+    r = row.iloc[0]
+    ages = np.arange(int(r.min_age), int(r.max_age) + 1) if ages is None else np.asarray(ages)
+    kms = np.arange(10_000, 160_001, 10_000) if kms is None else np.asarray(kms)
+    a, k = np.meshgrid(ages, kms, indexing="ij")
+    car = dict(brand=brand, model=model, seller_type="Dealer", fuel_type=r.fuel_type,
+               transmission_type=r.transmission_type, mileage=r.mileage, engine=r.engine,
+               max_power=r.max_power, seats=r.seats)
+    X = to_frame([dict(car, vehicle_age=int(x), km_driven=int(y)) for x, y in zip(a.ravel(), k.ravel(), strict=True)])
+    out = predict_with_range(X, art)
+    out.insert(0, "vehicle_age", X["vehicle_age"].values)
+    out.insert(1, "km_driven", X["km_driven"].values)
+    return out

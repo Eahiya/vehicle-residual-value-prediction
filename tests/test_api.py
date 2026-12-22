@@ -80,3 +80,13 @@ def test_value_curve_endpoint(client):
     prices = [p["predicted_price"] for p in r.json()["points"]]
     assert len(prices) > 2 and prices == sorted(prices, reverse=True)
     assert client.get("/value-curve", params={"brand": "Audi", "model": "R8"}).status_code == 422
+
+
+def test_budget_endpoint(client):
+    r = client.get("/budget", params={"budget_inr": 3_000_000, "km_per_year": 10_000, "years_to_keep": 3})
+    assert r.status_code == 200
+    opts = r.json()["options"]
+    assert opts and all(o["buy_price"] <= 3_000_000 for o in opts)
+    assert client.get("/budget", params={"budget_inr": 200_000}).json()["options"] == []
+    assert client.get("/budget", params={"budget_inr": 0}).status_code == 422
+    assert client.get("/budget", params={"budget_inr": 3e6, "years_to_keep": 9}).status_code == 422

@@ -6,7 +6,8 @@ from vrv import config as C
 
 pytestmark = pytest.mark.skipif(not C.MODEL_PATH.exists(), reason="model not trained")
 PAGES = ["value_my_car", "check_listing", "compare_cars", "batch_valuation", "value_over_time",
-         "deal_finder", "market_explorer", "model_performance", "method_and_limits"]
+         "deal_finder", "market_explorer", "model_performance", "method_and_limits", "budget_finder",
+         "shortlist", "price_map"]
 
 
 def run(page: str) -> AppTest:
@@ -68,3 +69,38 @@ def test_full_app_navigation_runs():
     at = AppTest.from_file(str(C.ROOT / "streamlit_app.py"), default_timeout=60).run()
     assert not at.exception
     assert any("luxury" in t.value.lower() for t in at.title)
+
+
+def test_shortlist_add_from_value_my_car_then_view():
+    at = run("value_my_car")
+    at.button(key="vmc_add").click().run()
+    assert not at.exception
+    saved = at.session_state["shortlist"]
+    assert len(saved) == 1 and saved[0]["low"] <= saved[0]["estimate"] <= saved[0]["high"]
+    assert at.button(key="vmc_add").disabled  # same car cannot be added twice
+    sl = AppTest.from_file(str(C.ROOT / "app" / "pages" / "shortlist.py"), default_timeout=60)
+    sl.session_state["shortlist"] = saved
+    sl.run()
+    assert not sl.exception and sl.dataframe
+    sl.button(key="sl_clear").click().run()
+    assert sl.session_state["shortlist"] == []
+
+
+def test_shortlist_empty_state():
+    at = run("shortlist")
+    assert not at.exception
+    assert any("empty" in i.value for i in at.info)
+
+
+def test_budget_finder_low_budget_warns_and_sort_works():
+    at = run("budget_finder")
+    at.radio(key="bf_sort").set_value("Least value lost per year").run()
+    assert not at.exception and at.dataframe
+    at.number_input(key="bf_budget").set_value(3.0).run()
+    assert not at.exception and at.warning
+
+
+def test_price_map_without_mark():
+    at = run("price_map")
+    at.toggle(key="pm_mark").set_value(False).run()
+    assert not at.exception

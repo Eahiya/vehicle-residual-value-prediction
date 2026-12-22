@@ -46,9 +46,16 @@ TOOLS = {
         ("app/pages/compare_cars.py", "Compare cars", "Two or three cars side by side, with ranges and drivers."),
         ("app/pages/batch_valuation.py", "Batch valuation", "Upload a CSV of up to 1,000 cars and download estimates."),
     ],
+    "Plan a purchase": [
+        ("app/pages/budget_finder.py", "Budget finder",
+         "Which models fit your budget, the youngest age you can afford, and the value lost while you keep it."),
+        ("app/pages/shortlist.py", "Shortlist", "Cars you saved, side by side, with their ranges and asking prices."),
+    ],
     "Understand the market": [
         ("app/pages/value_over_time.py", "Value over time",
          "Estimated value by age for up to three models, with the real listings behind them."),
+        ("app/pages/price_map.py", "Price map",
+         "One model's estimated price across every age and kilometre combination."),
         ("app/pages/deal_finder.py", "Deal finder",
          "Historical listings ranked against estimates from a model that never saw them."),
         ("app/pages/market_explorer.py", "Market explorer",

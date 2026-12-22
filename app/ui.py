@@ -235,3 +235,22 @@ def calibration_size() -> int:
     from vrv.predict import calibration_residuals
 
     return int(len(calibration_residuals()))
+
+
+def shortlist() -> list[dict]:
+    """Cars saved in this browser session (cleared when the session ends)."""
+    return st.session_state.setdefault("shortlist", [])
+
+
+def shortlist_button(car: dict, estimate: float, low: float, high: float, asking: float | None = None,
+                     key: str = "add") -> None:
+    """Button that saves the car, its estimate and range (and an asking price, if given) to the shortlist."""
+    entry = {"car": dict(car), "estimate": float(estimate), "low": float(low), "high": float(high),
+             "asking": None if asking is None else float(asking)}
+    saved = shortlist()
+    already = any(e["car"] == entry["car"] and e["asking"] == entry["asking"] for e in saved)
+    label = f"Saved to shortlist ({len(saved)})" if already else "Add to shortlist"
+    if st.button(label, key=key, disabled=already, help="Kept for this browser session only."):
+        saved.append(entry)
+        st.toast(f"Added the {car['vehicle_age']}-year-old {car['brand']} {car['model']} to your shortlist")
+        st.rerun()
