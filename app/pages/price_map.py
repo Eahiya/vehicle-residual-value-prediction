@@ -78,7 +78,7 @@ ui.stat(k[2], ui.inr(here - more_km) if more_km else "Beyond map",
 row = g[g.vehicle_age == base_age].sort_values("km_driven")
 fig2 = go.Figure()
 fig2.add_trace(go.Scatter(x=list(row.km_driven / 1000) + list(row.km_driven[::-1] / 1000),
-                          y=list(row.range_high / 1e5) + list(row.range_low[::-1] / 1e5), fill="toself",
+                          y=list(row.range_high / 1e5) + list(row.range_low[::-1] / 1e5), mode="lines", fill="toself",
                           fillcolor=T.ACCENT_FILL, line=dict(width=0), hoverinfo="skip", name="80% range"))
 fig2.add_trace(go.Scatter(x=row.km_driven / 1000, y=row.predicted_price / 1e5, mode="lines", name="Estimate",
                           line=dict(color=T.ACCENT, width=3),

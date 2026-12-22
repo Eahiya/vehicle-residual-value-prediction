@@ -100,3 +100,13 @@ they are in `reports/metrics.json`, `reports/analysis.json` and `reports/cleanin
 | Price Map starts at 10,000 km and marks map corners as extrapolation | 0 km and extreme km-for-age combinations are rare in the data. |
 | Shortlist kept in the browser session only, with CSV download | No accounts, no server-side storage of what users enter. |
 | `GET /budget` endpoint shares `budget_options()` with the app | One implementation, tested once. |
+
+## Feature round 4
+
+| Decision | Reason |
+|---|---|
+| Ownership Cost takes the loan rate, tenure, down payment and running costs from the user | The data has no finance or running-cost information, so nothing is assumed; only the car's value is modelled. Standard reducing-balance EMI formula, checked against a reference value in tests. |
+| Ownership Cost warns when the loan still owed exceeds the estimated value | The most useful finance fact a value model can add: whether selling would clear the loan. |
+| Upgrade Planner keeps the target car's price flat over time | In a cross-sectional model a car of a given age costs the same whenever you buy it; the page says so instead of inventing price trends. The combined range of the gap is shown as a rough span, not a calibrated interval. |
+| Guess the Price uses real listings and the saved out-of-fold estimates | Every estimate shown was made by a model that never saw that listing, so the comparison is fair; only models with 20+ listings are used. |
+| Range bands drawn with `mode="lines"` | Plotly added point markers to filled band shapes with few points; fixed on all band charts. |

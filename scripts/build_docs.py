@@ -155,7 +155,7 @@ prediction in the app and API. SHAP shows how the model uses inputs; **it does n
 
 ## App (Streamlit)
 
-Thirteen pages in five sections. It loads the saved model directly (no API needed), formats prices in lakh and crore,
+Sixteen pages in five sections. It loads the saved model directly (no API needed), formats prices in lakh and crore,
 and only offers the {a['model_mix']['models_at_or_above_min']} models with at least 20 listings. Fonts: Barlow and
 Mukta (₹ only), both SIL Open Font License, served from `static/fonts`.
 
@@ -167,11 +167,14 @@ Mukta (₹ only), both SIL Open Font License, served from `static/fonts`.
 | | **Compare Cars** | 2–3 cars side by side: estimates, ranges, 3-year view and what drives each estimate |
 | | **Batch Valuation** | Upload a CSV of up to 1,000 cars (template provided) and download estimates and verdicts |
 | Plan a purchase | **Budget Finder** | Enter a budget, km per year and years to keep: which models fit, the youngest affordable age, and the estimated value lost per year and per km |
+| | **Ownership Cost** | Your loan terms and running costs plus the car's estimated value: EMI, interest, whether the loan exceeds the value, and net cost per year and month |
+| | **Upgrade Planner** | Money needed to switch from your car to another model at a chosen age, today and for each year you wait |
 | | **Shortlist** | Save cars from Value My Car and Check a Listing, see them on one chart and table, download as CSV (kept for the browser session only) |
 | Market | **Value Over Time** | Estimated value by age for up to 3 models, with the actual listings behind each curve |
 | | **Price Map** | Heat map of one model's estimated price over age and kilometres, with your car marked and what one more year or 10,000 km is worth |
 | | **Deal Finder** | Listings whose asking price falls outside their out-of-fold 80% range (CSV download) |
 | | **Market Explorer** | Filter by brand, age, fuel and seller; price-by-age, model mix, brand value retention and the SQL business questions |
+| | **Guess the Price** | A real listing without its price: guess it, then compare your miss with the model's out-of-fold estimate |
 | Trust and limits | **Model Performance** | Test-set predicted vs actual, errors by brand, range coverage by price band, model comparison, global SHAP |
 | | **Method and Limits** | Data, method and every caveat |
 
@@ -186,6 +189,8 @@ Mukta (₹ only), both SIL Open Font License, served from `static/fonts`.
 | ![Deal Finder](docs/screenshots/deal_finder.png) | ![Market Explorer](docs/screenshots/market_explorer.png) |
 | **Budget Finder** | **Price Map** |
 | ![Budget Finder](docs/screenshots/budget_finder.png) | ![Price Map](docs/screenshots/price_map.png) |
+| **Ownership Cost** | **Guess the Price** |
+| ![Ownership Cost](docs/screenshots/ownership_cost.png) | ![Guess the Price](docs/screenshots/guess_the_price.png) |
 | **Model Performance** | **On a phone** |
 | ![Model Performance](docs/screenshots/model_performance.png) | <img src="docs/screenshots/mobile_value_my_car.png" width="260" alt="Value My Car on a phone"> |
 
@@ -257,8 +262,9 @@ resume = f"""# Resume lines (every figure from reports/metrics.json, reports/ana
 
 - Built an end-to-end residual value system for used luxury cars in India on {log['luxury_rows']:,} cleaned CarDekho
   listings (from {log['raw_rows']:,} raw rows; {dedup} duplicates removed before splitting), with a DuckDB SQL layer,
-  scikit-learn pipelines, a 7-endpoint FastAPI service and a 13-page Streamlit app
-  (single, compare, batch and listing-check valuation, budget finder, price map, shortlist, model performance).
+  scikit-learn pipelines, a 7-endpoint FastAPI service and a 16-page Streamlit app
+  (valuation, listing checks, budget finder, ownership cost with loan EMI, upgrade planner, price map,
+  a price-guessing game against the model, and model performance).
 - Compared a median baseline, Ridge, Random Forest and Optuna-tuned XGBoost with a pre-set rule; XGBoost's
   {d['relative_improvement_pct']:.1f}% validation gain was not statistically clear, so shipped the simpler Ridge model:
   test MAE {inr(o['mae_inr']['value'])}, median absolute error {o['mdape_pct']['value']:.1f}%, R² {o['r2']['value']:.2f} on {o['n']} held-out listings.

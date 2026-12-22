@@ -21,6 +21,8 @@ pages = {
     ],
     "Plan a purchase": [
         st.Page(P + "budget_finder.py", title="Budget Finder"),
+        st.Page(P + "ownership_cost.py", title="Ownership Cost"),
+        st.Page(P + "upgrade_planner.py", title="Upgrade Planner"),
         st.Page(P + "shortlist.py", title="Shortlist"),
     ],
     "Market": [
@@ -28,6 +30,7 @@ pages = {
         st.Page(P + "price_map.py", title="Price Map"),
         st.Page(P + "deal_finder.py", title="Deal Finder"),
         st.Page(P + "market_explorer.py", title="Market Explorer"),
+        st.Page(P + "guess_the_price.py", title="Guess the Price"),
     ],
     "Trust and limits": [
         st.Page(P + "model_performance.py", title="Model Performance"),

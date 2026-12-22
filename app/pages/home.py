@@ -49,6 +49,10 @@ TOOLS = {
     "Plan a purchase": [
         ("app/pages/budget_finder.py", "Budget finder",
          "Which models fit your budget, the youngest age you can afford, and the value lost while you keep it."),
+        ("app/pages/ownership_cost.py", "Ownership cost",
+         "Loan instalments, interest, your running costs and the value when you sell, year by year."),
+        ("app/pages/upgrade_planner.py", "Upgrade planner",
+         "The money to add to switch to another model today, and how the gap grows if you wait."),
         ("app/pages/shortlist.py", "Shortlist", "Cars you saved, side by side, with their ranges and asking prices."),
     ],
     "Understand the market": [
@@ -60,6 +64,8 @@ TOOLS = {
          "Historical listings ranked against estimates from a model that never saw them."),
         ("app/pages/market_explorer.py", "Market explorer",
          "Filter every listing: prices by age and model, brand value retention, SQL answers."),
+        ("app/pages/guess_the_price.py", "Guess the price",
+         "A real listing without its price: guess it, then see whether you or the model came closer."),
     ],
     "Trust and limits": [
         ("app/pages/model_performance.py", "Model performance",

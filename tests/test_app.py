@@ -7,7 +7,7 @@ from vrv import config as C
 pytestmark = pytest.mark.skipif(not C.MODEL_PATH.exists(), reason="model not trained")
 PAGES = ["value_my_car", "check_listing", "compare_cars", "batch_valuation", "value_over_time",
          "deal_finder", "market_explorer", "model_performance", "method_and_limits", "budget_finder",
-         "shortlist", "price_map"]
+         "shortlist", "price_map", "ownership_cost", "upgrade_planner", "guess_the_price"]
 
 
 def run(page: str) -> AppTest:
@@ -104,3 +104,31 @@ def test_price_map_without_mark():
     at = run("price_map")
     at.toggle(key="pm_mark").set_value(False).run()
     assert not at.exception
+
+
+def test_ownership_cost_no_loan_and_underwater():
+    at = run("ownership_cost")
+    at.slider(key="oc_down").set_value(100).run()
+    assert not at.exception and any("No loan" in i.value for i in at.info)
+    at.slider(key="oc_down").set_value(0).run()
+    at.select_slider(key="oc_months").set_value(84).run()
+    assert not at.exception and at.warning  # zero down, long loan: owed exceeds value early on
+
+
+def test_upgrade_planner_same_car_stops():
+    at = run("upgrade_planner")
+    assert not at.exception and at.metric is not None
+    at.selectbox(key="up_target").set_value("Mercedes-Benz C-Class").run()
+    at.slider(key="up_tage_Mercedes-Benz C-Class").set_value(8).run()
+    assert not at.exception and any("nothing to upgrade" in i.value for i in at.info)
+
+
+def test_guess_the_price_round_and_next():
+    at = run("guess_the_price")
+    at.number_input(key="gp_input").set_value(25.0)
+    at.button[0].click().run()
+    assert not at.exception
+    h = at.session_state["gp_history"]
+    assert len(h) == 1 and h[0]["you"] == 25e5 and h[0]["actual"] > 0
+    at.button(key="gp_next").click().run()
+    assert not at.exception and at.session_state["gp_pos"] == 1 and at.session_state["gp_guess"] is None
