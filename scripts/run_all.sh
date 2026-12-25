@@ -11,4 +11,6 @@ python scripts/train.py
 python scripts/export_eval.py
 python scripts/coverage_study.py > /dev/null
 python scripts/recalibrate.py > /dev/null
+python scripts/build_api_docs.py > /dev/null
+python scripts/build_docs.py > /dev/null
 python -m pytest -q
