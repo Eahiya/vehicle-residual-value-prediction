@@ -48,7 +48,7 @@ st.dataframe(out, hide_index=True, use_container_width=True, height=520,
              column_config={"Km": st.column_config.NumberColumn(format="%d")})
 st.download_button("Download these listings (CSV)", v.drop(columns=["car"]).to_csv(index=False),
                    file_name="deal_finder_listings.csv", mime="text/csv")
-ui.note(f"A listing is flagged when its asking price falls outside the 80% range around its estimate. "
-        f"Across all {m['n']:,} luxury listings, {m['oof_range_coverage']:.0%} fall inside their range, so some "
-        "flags are expected by chance alone. A flag is a prompt to look closer (condition, trim, history), "
+ui.note("A listing is flagged when its asking price falls outside the 80% range around its estimate. "
+        "The range is built to contain about 80% of asking prices, so roughly 1 listing in 5 is flagged by "
+        "chance alone. A flag is a prompt to look closer (condition, trim, history), "
         "not proof of a bargain.")

@@ -27,10 +27,22 @@ def to_frame(records: list[dict] | dict) -> pd.DataFrame:
     return df[C.FEATURES]
 
 
-def predict_with_range(X: pd.DataFrame, art: dict | None = None) -> pd.DataFrame:
+def range_q(log_pred: np.ndarray, art: dict, original: bool = False) -> np.ndarray:
+    """Half-width of the 80% range in log space for each prediction.
+
+    Default: the price-banded range chosen by scripts/coverage_study.py. `original=True` gives the
+    first split-conformal range, kept only to reproduce the one-off test-set evaluation.
+    """
+    if original or "range_q_log_by_band" not in art:
+        return np.full(len(log_pred), art["conformal_q_log"])
+    band = np.searchsorted(np.asarray(art["range_band_edges_log"]), log_pred)
+    return np.asarray(art["range_q_log_by_band"])[band]
+
+
+def predict_with_range(X: pd.DataFrame, art: dict | None = None, original_range: bool = False) -> pd.DataFrame:
     art = art or load_artifact()
     log_pred = art["pipeline"].predict(X[C.FEATURES])
-    q = art["conformal_q_log"]
+    q = range_q(log_pred, art, original_range)
     return pd.DataFrame({
         "predicted_price": np.exp(log_pred),
         "range_low": np.exp(log_pred - q),
@@ -130,10 +142,11 @@ def load_metrics() -> dict:
 
 
 def coverage_caveat() -> str:
-    m = load_metrics()["conformal"]
-    return (f"The range is an {m['nominal_coverage']:.0%} conformal interval; on the held-out test set it "
-            f"contained {m['test_coverage']:.1%} of asking prices (95% CI {m['test_coverage_ci95'][0]:.0%}–"
-            f"{m['test_coverage_ci95'][1]:.0%}).")
+    m = load_metrics()
+    r, c = m["range"], m["conformal"]
+    return (f"The 80% range is set separately for cheaper, mid-priced and pricier cars. In cross-validation on "
+            f"{r['rows_used']} non-test listings it contained {r['cv_coverage']:.1%} of asking prices. The first, "
+            f"simpler range contained {c['test_coverage']:.1%} on the held-out test set, which prompted the change.")
 
 
 def similar_listings(brand: str, model: str, age: int, max_rows: int = 8) -> pd.DataFrame:

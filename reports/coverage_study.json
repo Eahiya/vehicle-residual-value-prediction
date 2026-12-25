@@ -1,0 +1,54 @@
+{
+ "note": "Non-test listings only (train + validation + calibration); the test split is not used.",
+ "rows": 968,
+ "repeats": 5,
+ "folds": 5,
+ "level": 0.8,
+ "decision_rule": "1. A method qualifies if its pooled coverage is within 2 points of 80% (78-82%).\n  2. Among qualifying methods, prefer the one whose worst price-band coverage is closest to 80%;\n     if that difference is under 2 points, prefer the simpler method (cv over cv_band).\n  3. If no method qualifies, keep the original and report that.",
+ "methods": {
+  "cv": {
+   "coverage": 0.8059917355371901,
+   "coverage_range_across_repeats": [
+    0.7995867768595041,
+    0.8130165289256198
+   ],
+   "coverage_by_price_band": {
+    "lower third": 0.7714638665843113,
+    "middle third": 0.8541278708876474,
+    "upper third": 0.7925465838509317
+   },
+   "worst_band_coverage": 0.7714638665843113,
+   "median_width_inr": 1119168.3904678435
+  },
+  "cv_band": {
+   "coverage": 0.8074380165289257,
+   "coverage_range_across_repeats": [
+    0.7975206611570248,
+    0.8130165289256198
+   ],
+   "coverage_by_price_band": {
+    "lower third": 0.8023471278567017,
+    "middle third": 0.8168839230291745,
+    "upper third": 0.8031055900621118
+   },
+   "worst_band_coverage": 0.8023471278567017,
+   "median_width_inr": 1021997.4424744155
+  },
+  "split": {
+   "coverage": 0.8059917355371901,
+   "coverage_range_across_repeats": [
+    0.7944214876033058,
+    0.8264462809917356
+   ],
+   "coverage_by_price_band": {
+    "lower third": 0.7664188351920694,
+    "middle third": 0.8527418361059765,
+    "upper third": 0.7985028072364317
+   },
+   "worst_band_coverage": 0.7664188351920694,
+   "median_width_inr": 1144665.2180380973
+  }
+ },
+ "chosen": "cv_band",
+ "reason": "closest to 80% overall and across price bands under the pre-set rule"
+}

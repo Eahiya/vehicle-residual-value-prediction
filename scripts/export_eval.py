@@ -27,7 +27,7 @@ if __name__ == "__main__":
          "n": int(len(res)), "abs_log_residuals": sorted(float(x) for x in res)}, indent=1))
 
     test = df[df.split == "test"].reset_index(drop=True)
-    pr = predict_with_range(test, art)
+    pr = predict_with_range(test, art, original_range=True)  # the range that was scored once
     out = pd.concat([test.drop(columns="split"), pr], axis=1)
     out["abs_error"] = (out.predicted_price - out[C.TARGET]).abs()
     out["abs_pct_error"] = 100 * out.abs_error / out[C.TARGET]

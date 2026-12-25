@@ -84,7 +84,8 @@ for group, tools in TOOLS.items():
 st.markdown('<div class="vr-group">How far to trust it</div>', unsafe_allow_html=True)
 k = st.columns(4)
 ui.stat(k[0], f"{o['mdape_pct']['value']:.0f}%", "median error on held-out test listings")
-ui.stat(k[1], f"{conf['test_coverage']:.0%}", "of test prices inside the 80% range (it misses more than it should)")
+ui.stat(k[1], f"{m['range']['cv_coverage']:.0%}", "of prices inside the 80% range in cross-validation, "
+        "for cheap and pricey cars alike")
 ui.stat(k[2], f"{len(cat)}", "models with 20+ listings; rarer models are not offered")
 ui.stat(k[3], f"{m['data']['luxury_rows']:,}", "luxury listings after cleaning")
 st.markdown("")

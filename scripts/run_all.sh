@@ -9,4 +9,6 @@ python scripts/run_sql.py > /dev/null
 python scripts/analysis.py
 python scripts/train.py
 python scripts/export_eval.py
+python scripts/coverage_study.py > /dev/null
+python scripts/recalibrate.py > /dev/null
 python -m pytest -q

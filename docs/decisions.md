@@ -110,3 +110,15 @@ they are in `reports/metrics.json`, `reports/analysis.json` and `reports/cleanin
 | Upgrade Planner keeps the target car's price flat over time | In a cross-sectional model a car of a given age costs the same whenever you buy it; the page says so instead of inventing price trends. The combined range of the gap is shown as a rough span, not a calibrated interval. |
 | Guess the Price uses real listings and the saved out-of-fold estimates | Every estimate shown was made by a model that never saw that listing, so the comparison is fair; only models with 20+ listings are used. |
 | Range bands drawn with `mode="lines"` | Plotly added point markers to filled band shapes with few points; fixed on all band charts. |
+
+## 80% range: diagnosis and fix (later request)
+
+| Decision | Reason |
+|---|---|
+| Study the range shortfall on non-test listings only (`scripts/coverage_study.py`) | The test split was scored once; using it again to pick a fix would make it a tuning set. |
+| Decision rule written into the script before it was run | Within 2 points of 80% overall, then best worst-band coverage; prefer the simpler method on near-ties. |
+| Finding: the first method was not biased overall (80.6% in CV) but was too narrow for cheaper cars (77%) and too wide for mid-priced ones (85%) | Points to an unlucky 172-row calibration draw plus price-dependent errors, not a broken method. |
+| Switch to a price-banded conformal range from 968 out-of-fold residuals (`scripts/recalibrate.py`) | 80.7% in CV and 80–82% in every price third, with a narrower typical range. |
+| Point-estimate model left unchanged | All reported test errors stay valid; only the range changes. |
+| Do not re-measure the new range on the test set; label the 72.7% as the first range's result everywhere | The test result prompted the change, so a second look would not be an independent check. |
+| `predict_with_range(..., original_range=True)` kept | So the one-off test evaluation can still be reproduced exactly (`scripts/export_eval.py`). |

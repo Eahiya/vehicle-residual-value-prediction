@@ -1,776 +1,833 @@
 {
-  "generated_utc": "2026-12-19T05:50:53+00:00",
-  "target": "log(selling_price); errors reported in rupees after exp()",
-  "data": {
-    "luxury_rows": 1140,
-    "non_luxury_rows_available": 14089,
-    "split_sizes": {
-      "train": 625,
-      "validation": 171,
-      "calibration": 172,
-      "test": 172
-    }
+ "generated_utc": "2026-12-19T05:50:53+00:00",
+ "target": "log(selling_price); errors reported in rupees after exp()",
+ "data": {
+  "luxury_rows": 1140,
+  "non_luxury_rows_available": 14089,
+  "split_sizes": {
+   "train": 625,
+   "validation": 171,
+   "calibration": 172,
+   "test": 172
+  }
+ },
+ "tuning": {
+  "method": "grouped 5-fold CV on the luxury TRAIN split, objective = MAE in rupees",
+  "ridge_alpha_cv_mae_inr": {
+   "0.1": 493128.2102081187,
+   "0.3": 489697.711356539,
+   "1": 483505.61911234434,
+   "3": 483848.46401920984,
+   "10": 488837.81351809396,
+   "30": 502128.6168487904
   },
-  "tuning": {
-    "method": "grouped 5-fold CV on the luxury TRAIN split, objective = MAE in rupees",
-    "ridge_alpha_cv_mae_inr": {
-      "0.1": 493128.2102081187,
-      "0.3": 489697.711356539,
-      "1": 483505.61911234434,
-      "3": 483848.46401920984,
-      "10": 488837.81351809396,
-      "30": 502128.6168487904
-    },
-    "ridge_alpha": 1,
-    "xgboost_optuna_trials": 50,
-    "xgboost_best_cv_mae_inr": 429927.6041999999,
-    "xgboost_params": {
-      "n_estimators": 300,
-      "learning_rate": 0.036102197178426346,
-      "max_depth": 7,
-      "min_child_weight": 1.965196313995401,
-      "subsample": 0.946490319293058,
-      "colsample_bytree": 0.549144573161801,
-      "reg_lambda": 0.001372488247223328,
-      "reg_alpha": 0.17641408548365456
-    },
-    "xgboost_monotone_constraints": {
-      "num__vehicle_age": -1,
-      "num__km_driven": -1
-    },
-    "random_forest_params": "fixed: 500 trees, min_samples_leaf=2, max_features=0.5"
+  "ridge_alpha": 1,
+  "xgboost_optuna_trials": 50,
+  "xgboost_best_cv_mae_inr": 429927.6041999999,
+  "xgboost_params": {
+   "n_estimators": 300,
+   "learning_rate": 0.036102197178426346,
+   "max_depth": 7,
+   "min_child_weight": 1.965196313995401,
+   "subsample": 0.946490319293058,
+   "colsample_bytree": 0.549144573161801,
+   "reg_lambda": 0.001372488247223328,
+   "reg_alpha": 0.17641408548365456
   },
-  "validation_comparison": {
-    "median_baseline|luxury_only": {
-      "n": 171,
-      "mae_inr": {
-        "value": 1022764.4177321891,
-        "ci95": [
-          786353.9797767934,
-          1360796.650021615
-        ]
-      },
-      "mdape_pct": {
-        "value": 32.558139534883665,
-        "ci95": [
-          28.28947368421051,
-          37.500000000000064
-        ]
-      },
-      "r2": {
-        "value": 0.061795597868413266,
-        "ci95": [
-          -0.03711124281976077,
-          0.38496716207939546
-        ]
-      },
-      "r2_log": {
-        "value": 0.2407883384284808,
-        "ci95": [
-          0.07193027990912298,
-          0.3850557040300023
-        ]
-      }
-    },
-    "ridge|luxury_only": {
-      "n": 171,
-      "mae_inr": {
-        "value": 441949.7492841184,
-        "ci95": [
-          339242.69099238317,
-          563948.8663671359
-        ]
-      },
-      "mdape_pct": {
-        "value": 11.03789163904442,
-        "ci95": [
-          8.888634429450954,
-          14.024824257595487
-        ]
-      },
-      "r2": {
-        "value": 0.8541072196277992,
-        "ci95": [
-          0.7098523947480799,
-          0.8910918404945167
-        ]
-      },
-      "r2_log": {
-        "value": 0.7864708920648429,
-        "ci95": [
-          0.4984351462384076,
-          0.9119535027133377
-        ]
-      }
-    },
-    "random_forest|luxury_only": {
-      "n": 171,
-      "mae_inr": {
-        "value": 486440.16537947825,
-        "ci95": [
-          363001.766211626,
-          678557.6149388416
-        ]
-      },
-      "mdape_pct": {
-        "value": 14.338211497392454,
-        "ci95": [
-          12.959205692808531,
-          16.63925368238523
-        ]
-      },
-      "r2": {
-        "value": 0.7060493684586637,
-        "ci95": [
-          0.6381761928380949,
-          0.8711296066040765
-        ]
-      },
-      "r2_log": {
-        "value": 0.8727276163996904,
-        "ci95": [
-          0.841725093416438,
-          0.8967804007529484
-        ]
-      }
-    },
-    "xgboost|luxury_only": {
-      "n": 171,
-      "mae_inr": {
-        "value": 408093.90095029224,
-        "ci95": [
-          315050.82069627166,
-          528294.825986842
-        ]
-      },
-      "mdape_pct": {
-        "value": 12.84075,
-        "ci95": [
-          10.279300896712073,
-          15.742784552845496
-        ]
-      },
-      "r2": {
-        "value": 0.8626879195347286,
-        "ci95": [
-          0.6841356917838979,
-          0.9131498510238013
-        ]
-      },
-      "r2_log": {
-        "value": 0.8825825248030005,
-        "ci95": [
-          0.8291847182051784,
-          0.9168826294148287
-        ]
-      }
-    },
-    "median_baseline|all_cars": {
-      "n": 171,
-      "mae_inr": {
-        "value": 1031770.2656854055,
-        "ci95": [
-          786353.9797767934,
-          1387854.5923819756
-        ]
-      },
-      "mdape_pct": {
-        "value": 32.558139534883665,
-        "ci95": [
-          28.28947368421051,
-          37.500000000000064
-        ]
-      },
-      "r2": {
-        "value": -0.0234271569052118,
-        "ci95": [
-          -0.15457882625466945,
-          0.38496716207939546
-        ]
-      },
-      "r2_log": {
-        "value": 0.11403766170564589,
-        "ci95": [
-          -0.2236923792422287,
-          0.378036610349454
-        ]
-      }
-    },
-    "ridge|all_cars": {
-      "n": 171,
-      "mae_inr": {
-        "value": 608430.3080199307,
-        "ci95": [
-          443675.65782077465,
-          866939.986343498
-        ]
-      },
-      "mdape_pct": {
-        "value": 16.561415573590672,
-        "ci95": [
-          13.932310115867386,
-          20.10782319963545
-        ]
-      },
-      "r2": {
-        "value": 0.5302311577226302,
-        "ci95": [
-          0.4429078273101906,
-          0.7550245342091529
-        ]
-      },
-      "r2_log": {
-        "value": 0.7547404282603369,
-        "ci95": [
-          0.6217389137250313,
-          0.8311041364108053
-        ]
-      }
-    },
-    "random_forest|all_cars": {
-      "n": 171,
-      "mae_inr": {
-        "value": 530002.2162138304,
-        "ci95": [
-          397190.4176927773,
-          730572.501626586
-        ]
-      },
-      "mdape_pct": {
-        "value": 15.722031690397731,
-        "ci95": [
-          12.915012010590077,
-          17.86406252345431
-        ]
-      },
-      "r2": {
-        "value": 0.6769215575085725,
-        "ci95": [
-          0.6169609533872821,
-          0.82719247340741
-        ]
-      },
-      "r2_log": {
-        "value": 0.8399294114452225,
-        "ci95": [
-          0.7954936227962536,
-          0.8736918653708966
-        ]
-      }
-    },
-    "xgboost|all_cars": {
-      "n": 171,
-      "mae_inr": {
-        "value": 407680.33991228044,
-        "ci95": [
-          340340.6702074198,
-          488962.51016538724
-        ]
-      },
-      "mdape_pct": {
-        "value": 12.315146341463365,
-        "ci95": [
-          10.463068493150674,
-          14.036067567567626
-        ]
-      },
-      "r2": {
-        "value": 0.9091335436394493,
-        "ci95": [
-          0.6605369582141497,
-          0.9708914209499279
-        ]
-      },
-      "r2_log": {
-        "value": 0.867528763060377,
-        "ci95": [
-          0.8020159096509168,
-          0.9063013467839324
-        ]
-      }
-    }
+  "xgboost_monotone_constraints": {
+   "num__vehicle_age": -1,
+   "num__km_driven": -1
   },
-  "selection": {
-    "rule": "XGBoost is used only if it lowers validation MAE by >= 5.0% versus the best simpler model AND the paired-bootstrap 95% CI of the MAE difference is entirely above zero; otherwise the best simpler model is used. For each model the training set (luxury only vs all cars) with the lower luxury-validation MAE is used.",
-    "best_training_set_per_model": {
-      "median_baseline": "luxury_only",
-      "ridge": "luxury_only",
-      "random_forest": "luxury_only",
-      "xgboost": "all_cars"
-    },
-    "best_simpler_model": "ridge",
-    "xgboost_vs_best_simpler": {
-      "mae_diff_inr": 34269.409371837886,
-      "ci95": [
-        -55197.181015035276,
-        149610.26066608622
-      ],
-      "relative_improvement_pct": 7.754141602602659
-    },
-    "xgboost_clearly_better": false,
-    "chosen_model": "ridge",
-    "chosen_training_set": "luxury_only",
-    "chosen_model_all_cars_minus_luxury_only_mae": {
-      "mae_diff_inr": 166480.55873581237,
-      "ci95": [
-        49358.64972189823,
-        324563.10998670856
-      ],
-      "relative_improvement_pct": 27.362305352211152,
-      "note": "positive = training on luxury only is better for the chosen model"
-    }
+  "random_forest_params": "fixed: 500 trees, min_samples_leaf=2, max_features=0.5"
+ },
+ "validation_comparison": {
+  "median_baseline|luxury_only": {
+   "n": 171,
+   "mae_inr": {
+    "value": 1022764.4177321891,
+    "ci95": [
+     786353.9797767934,
+     1360796.650021615
+    ]
+   },
+   "mdape_pct": {
+    "value": 32.558139534883665,
+    "ci95": [
+     28.28947368421051,
+     37.500000000000064
+    ]
+   },
+   "r2": {
+    "value": 0.061795597868413266,
+    "ci95": [
+     -0.03711124281976077,
+     0.38496716207939546
+    ]
+   },
+   "r2_log": {
+    "value": 0.2407883384284808,
+    "ci95": [
+     0.07193027990912298,
+     0.3850557040300023
+    ]
+   }
   },
-  "test": {
-    "note": "Test split scored once, after all choices were fixed.",
-    "overall": {
-      "n": 172,
-      "mae_inr": {
-        "value": 447418.1909754306,
-        "ci95": [
-          385594.23607941554,
-          511903.98733967566
-        ]
-      },
-      "mdape_pct": {
-        "value": 15.061225340356538,
-        "ci95": [
-          13.715342191386897,
-          16.796601266752653
-        ]
-      },
-      "r2": {
-        "value": 0.8685599034571051,
-        "ci95": [
-          0.8127646085184981,
-          0.9078846899380444
-        ]
-      },
-      "r2_log": {
-        "value": 0.8552516825227472,
-        "ci95": [
-          0.8083270468834821,
-          0.8898744946399989
-        ]
-      }
-    },
-    "by_brand": {
-      "Audi": {
-        "n": 28,
-        "mae_inr": {
-          "value": 428372.84179992805,
-          "ci95": [
-            277969.2907368401,
-            625366.9848090941
-          ]
-        },
-        "mdape_pct": {
-          "value": 17.676849430796576,
-          "ci95": [
-            12.66524899798848,
-            22.09784196598704
-          ]
-        },
-        "r2": {
-          "value": 0.751514884270637,
-          "ci95": [
-            0.5487412748354714,
-            0.8473769805373705
-          ]
-        },
-        "r2_log": {
-          "value": 0.8341498255945861,
-          "ci95": [
-            0.701883473393996,
-            0.888211286818151
-          ]
-        },
-        "suppressed": false
-      },
-      "BMW": {
-        "n": 67,
-        "mae_inr": {
-          "value": 442700.94305886765,
-          "ci95": [
-            367186.0359757852,
-            527819.4109551958
-          ]
-        },
-        "mdape_pct": {
-          "value": 15.078730308320909,
-          "ci95": [
-            10.725209825402018,
-            19.246959832963036
-          ]
-        },
-        "r2": {
-          "value": 0.891741641964666,
-          "ci95": [
-            0.8120141707385631,
-            0.9316007725316638
-          ]
-        },
-        "r2_log": {
-          "value": 0.8105915906748553,
-          "ci95": [
-            0.6779961595262378,
-            0.8882506462487582
-          ]
-        },
-        "suppressed": false
-      },
-      "Jaguar": {
-        "n": 8,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Land Rover": {
-        "n": 7,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Mercedes-Benz": {
-        "n": 51,
-        "mae_inr": {
-          "value": 393291.60979706456,
-          "ci95": [
-            309133.15239735966,
-            491598.6052350832
-          ]
-        },
-        "mdape_pct": {
-          "value": 15.043720372392164,
-          "ci95": [
-            12.907791204600583,
-            18.636921229475778
-          ]
-        },
-        "r2": {
-          "value": 0.9066307747347468,
-          "ci95": [
-            0.8372637329177965,
-            0.9416196605192906
-          ]
-        },
-        "r2_log": {
-          "value": 0.8737022609821397,
-          "ci95": [
-            0.7885409634448253,
-            0.9193521659599775
-          ]
-        },
-        "suppressed": false
-      },
-      "Mini": {
-        "n": 5,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Porsche": {
-        "n": 3,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Volvo": {
-        "n": 3,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      }
-    },
-    "by_model": {
-      "Audi A4": {
-        "n": 11,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Audi A6": {
-        "n": 11,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Audi A8": {
-        "n": 2,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Audi Q7": {
-        "n": 4,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "BMW 3 Series": {
-        "n": 23,
-        "mae_inr": {
-          "value": 386961.18356313003,
-          "ci95": [
-            287633.86667878774,
-            497021.6899058372
-          ]
-        },
-        "mdape_pct": {
-          "value": 16.162111962074093,
-          "ci95": [
-            11.096778732149641,
-            25.083401510973857
-          ]
-        },
-        "r2": {
-          "value": 0.7158939904691037,
-          "ci95": [
-            0.322004858644641,
-            0.8590555289651989
-          ]
-        },
-        "r2_log": {
-          "value": 0.5462835593840059,
-          "ci95": [
-            -0.1828658186478478,
-            0.8095349322392696
-          ]
-        },
-        "suppressed": false
-      },
-      "BMW 5 Series": {
-        "n": 18,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "BMW 6 Series": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "BMW 7 Series": {
-        "n": 8,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "BMW X1": {
-        "n": 8,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "BMW X3": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "BMW X5": {
-        "n": 6,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "BMW Z4": {
-        "n": 2,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Jaguar XE": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Jaguar XF": {
-        "n": 7,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Land Rover Rover (variant not recorded)": {
-        "n": 7,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Mercedes-Benz C-Class": {
-        "n": 16,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Mercedes-Benz CLS": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Mercedes-Benz E-Class": {
-        "n": 21,
-        "mae_inr": {
-          "value": 381010.51929460815,
-          "ci95": [
-            245431.01363315998,
-            547644.0602381506
-          ]
-        },
-        "mdape_pct": {
-          "value": 15.961958679702809,
-          "ci95": [
-            9.53067468498228,
-            23.56884940396331
-          ]
-        },
-        "r2": {
-          "value": 0.8754001638475327,
-          "ci95": [
-            0.45944960927717327,
-            0.9301416931147869
-          ]
-        },
-        "r2_log": {
-          "value": 0.7839026704569592,
-          "ci95": [
-            0.39560782511334924,
-            0.8983582070018735
-          ]
-        },
-        "suppressed": false
-      },
-      "Mercedes-Benz GL-Class": {
-        "n": 5,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Mercedes-Benz GLS": {
-        "n": 2,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Mercedes-Benz S-Class": {
-        "n": 6,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Mini Cooper": {
-        "n": 5,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Porsche Cayenne": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Porsche Macan": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Porsche Panamera": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Volvo S90": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Volvo XC (number not recorded)": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      },
-      "Volvo XC60": {
-        "n": 1,
-        "suppressed": true,
-        "reason": "fewer than 20 rows; results hidden"
-      }
-    }
+  "ridge|luxury_only": {
+   "n": 171,
+   "mae_inr": {
+    "value": 441949.7492841184,
+    "ci95": [
+     339242.69099238317,
+     563948.8663671359
+    ]
+   },
+   "mdape_pct": {
+    "value": 11.03789163904442,
+    "ci95": [
+     8.888634429450954,
+     14.024824257595487
+    ]
+   },
+   "r2": {
+    "value": 0.8541072196277992,
+    "ci95": [
+     0.7098523947480799,
+     0.8910918404945167
+    ]
+   },
+   "r2_log": {
+    "value": 0.7864708920648429,
+    "ci95": [
+     0.4984351462384076,
+     0.9119535027133377
+    ]
+   }
   },
-  "conformal": {
-    "method": "split conformal on absolute log-price residuals (calibration split)",
-    "nominal_coverage": 0.8,
-    "calibration_rows": 172,
-    "q_log": 0.24431666561510745,
-    "range_multiplier_low": 0.7832395699480219,
-    "range_multiplier_high": 1.276748568852775,
-    "test_coverage": 0.7267441860465116,
-    "test_coverage_ci95": [
-      0.6627906976744186,
-      0.7906976744186046
-    ],
-    "test_median_range_width_inr": 1082377.777603586,
-    "test_coverage_by_brand": {
-      "Audi": {
-        "n": 28,
-        "coverage": 0.7857142857142857
-      },
-      "BMW": {
-        "n": 67,
-        "coverage": 0.7164179104477612
-      },
-      "Jaguar": {
-        "n": 8,
-        "suppressed": true
-      },
-      "Land Rover": {
-        "n": 7,
-        "suppressed": true
-      },
-      "Mercedes-Benz": {
-        "n": 51,
-        "coverage": 0.7058823529411765
-      },
-      "Mini": {
-        "n": 5,
-        "suppressed": true
-      },
-      "Porsche": {
-        "n": 3,
-        "suppressed": true
-      },
-      "Volvo": {
-        "n": 3,
-        "suppressed": true
-      }
-    }
+  "random_forest|luxury_only": {
+   "n": 171,
+   "mae_inr": {
+    "value": 486440.16537947825,
+    "ci95": [
+     363001.766211626,
+     678557.6149388416
+    ]
+   },
+   "mdape_pct": {
+    "value": 14.338211497392454,
+    "ci95": [
+     12.959205692808531,
+     16.63925368238523
+    ]
+   },
+   "r2": {
+    "value": 0.7060493684586637,
+    "ci95": [
+     0.6381761928380949,
+     0.8711296066040765
+    ]
+   },
+   "r2_log": {
+    "value": 0.8727276163996904,
+    "ci95": [
+     0.841725093416438,
+     0.8967804007529484
+    ]
+   }
   },
-  "out_of_fold": {
-    "method": "grouped 5-fold CV over all luxury listings with the chosen model configuration",
-    "n": 1140,
+  "xgboost|luxury_only": {
+   "n": 171,
+   "mae_inr": {
+    "value": 408093.90095029224,
+    "ci95": [
+     315050.82069627166,
+     528294.825986842
+    ]
+   },
+   "mdape_pct": {
+    "value": 12.84075,
+    "ci95": [
+     10.279300896712073,
+     15.742784552845496
+    ]
+   },
+   "r2": {
+    "value": 0.8626879195347286,
+    "ci95": [
+     0.6841356917838979,
+     0.9131498510238013
+    ]
+   },
+   "r2_log": {
+    "value": 0.8825825248030005,
+    "ci95": [
+     0.8291847182051784,
+     0.9168826294148287
+    ]
+   }
+  },
+  "median_baseline|all_cars": {
+   "n": 171,
+   "mae_inr": {
+    "value": 1031770.2656854055,
+    "ci95": [
+     786353.9797767934,
+     1387854.5923819756
+    ]
+   },
+   "mdape_pct": {
+    "value": 32.558139534883665,
+    "ci95": [
+     28.28947368421051,
+     37.500000000000064
+    ]
+   },
+   "r2": {
+    "value": -0.0234271569052118,
+    "ci95": [
+     -0.15457882625466945,
+     0.38496716207939546
+    ]
+   },
+   "r2_log": {
+    "value": 0.11403766170564589,
+    "ci95": [
+     -0.2236923792422287,
+     0.378036610349454
+    ]
+   }
+  },
+  "ridge|all_cars": {
+   "n": 171,
+   "mae_inr": {
+    "value": 608430.3080199307,
+    "ci95": [
+     443675.65782077465,
+     866939.986343498
+    ]
+   },
+   "mdape_pct": {
+    "value": 16.561415573590672,
+    "ci95": [
+     13.932310115867386,
+     20.10782319963545
+    ]
+   },
+   "r2": {
+    "value": 0.5302311577226302,
+    "ci95": [
+     0.4429078273101906,
+     0.7550245342091529
+    ]
+   },
+   "r2_log": {
+    "value": 0.7547404282603369,
+    "ci95": [
+     0.6217389137250313,
+     0.8311041364108053
+    ]
+   }
+  },
+  "random_forest|all_cars": {
+   "n": 171,
+   "mae_inr": {
+    "value": 530002.2162138304,
+    "ci95": [
+     397190.4176927773,
+     730572.501626586
+    ]
+   },
+   "mdape_pct": {
+    "value": 15.722031690397731,
+    "ci95": [
+     12.915012010590077,
+     17.86406252345431
+    ]
+   },
+   "r2": {
+    "value": 0.6769215575085725,
+    "ci95": [
+     0.6169609533872821,
+     0.82719247340741
+    ]
+   },
+   "r2_log": {
+    "value": 0.8399294114452225,
+    "ci95": [
+     0.7954936227962536,
+     0.8736918653708966
+    ]
+   }
+  },
+  "xgboost|all_cars": {
+   "n": 171,
+   "mae_inr": {
+    "value": 407680.33991228044,
+    "ci95": [
+     340340.6702074198,
+     488962.51016538724
+    ]
+   },
+   "mdape_pct": {
+    "value": 12.315146341463365,
+    "ci95": [
+     10.463068493150674,
+     14.036067567567626
+    ]
+   },
+   "r2": {
+    "value": 0.9091335436394493,
+    "ci95": [
+     0.6605369582141497,
+     0.9708914209499279
+    ]
+   },
+   "r2_log": {
+    "value": 0.867528763060377,
+    "ci95": [
+     0.8020159096509168,
+     0.9063013467839324
+    ]
+   }
+  }
+ },
+ "selection": {
+  "rule": "XGBoost is used only if it lowers validation MAE by >= 5.0% versus the best simpler model AND the paired-bootstrap 95% CI of the MAE difference is entirely above zero; otherwise the best simpler model is used. For each model the training set (luxury only vs all cars) with the lower luxury-validation MAE is used.",
+  "best_training_set_per_model": {
+   "median_baseline": "luxury_only",
+   "ridge": "luxury_only",
+   "random_forest": "luxury_only",
+   "xgboost": "all_cars"
+  },
+  "best_simpler_model": "ridge",
+  "xgboost_vs_best_simpler": {
+   "mae_diff_inr": 34269.409371837886,
+   "ci95": [
+    -55197.181015035276,
+    149610.26066608622
+   ],
+   "relative_improvement_pct": 7.754141602602659
+  },
+  "xgboost_clearly_better": false,
+  "chosen_model": "ridge",
+  "chosen_training_set": "luxury_only",
+  "chosen_model_all_cars_minus_luxury_only_mae": {
+   "mae_diff_inr": 166480.55873581237,
+   "ci95": [
+    49358.64972189823,
+    324563.10998670856
+   ],
+   "relative_improvement_pct": 27.362305352211152,
+   "note": "positive = training on luxury only is better for the chosen model"
+  }
+ },
+ "test": {
+  "note": "Test split scored once, after all choices were fixed.",
+  "overall": {
+   "n": 172,
+   "mae_inr": {
+    "value": 447418.1909754306,
+    "ci95": [
+     385594.23607941554,
+     511903.98733967566
+    ]
+   },
+   "mdape_pct": {
+    "value": 15.061225340356538,
+    "ci95": [
+     13.715342191386897,
+     16.796601266752653
+    ]
+   },
+   "r2": {
+    "value": 0.8685599034571051,
+    "ci95": [
+     0.8127646085184981,
+     0.9078846899380444
+    ]
+   },
+   "r2_log": {
+    "value": 0.8552516825227472,
+    "ci95": [
+     0.8083270468834821,
+     0.8898744946399989
+    ]
+   }
+  },
+  "by_brand": {
+   "Audi": {
+    "n": 28,
     "mae_inr": {
-      "value": 461609.29125487834,
-      "ci95": [
-        409215.2163870478,
-        522901.85823875386
-      ]
+     "value": 428372.84179992805,
+     "ci95": [
+      277969.2907368401,
+      625366.9848090941
+     ]
     },
     "mdape_pct": {
-      "value": 13.52006198558021,
-      "ci95": [
-        12.530585022320802,
-        14.51392531994239
-      ]
+     "value": 17.676849430796576,
+     "ci95": [
+      12.66524899798848,
+      22.09784196598704
+     ]
     },
     "r2": {
-      "value": 0.7443016436210815,
-      "ci95": [
-        0.6456815021820594,
-        0.8629384454679234
-      ]
+     "value": 0.751514884270637,
+     "ci95": [
+      0.5487412748354714,
+      0.8473769805373705
+     ]
     },
     "r2_log": {
-      "value": 0.8699947436613069,
-      "ci95": [
-        0.8387988708079238,
-        0.892072422701336
-      ]
+     "value": 0.8341498255945861,
+     "ci95": [
+      0.701883473393996,
+      0.888211286818151
+     ]
     },
-    "oof_range_coverage": 0.769298245614035,
-    "flag_counts": {
-      "within range": 877,
-      "looks underpriced": 134,
-      "looks overpriced": 129
-    }
+    "suppressed": false
+   },
+   "BMW": {
+    "n": 67,
+    "mae_inr": {
+     "value": 442700.94305886765,
+     "ci95": [
+      367186.0359757852,
+      527819.4109551958
+     ]
+    },
+    "mdape_pct": {
+     "value": 15.078730308320909,
+     "ci95": [
+      10.725209825402018,
+      19.246959832963036
+     ]
+    },
+    "r2": {
+     "value": 0.891741641964666,
+     "ci95": [
+      0.8120141707385631,
+      0.9316007725316638
+     ]
+    },
+    "r2_log": {
+     "value": 0.8105915906748553,
+     "ci95": [
+      0.6779961595262378,
+      0.8882506462487582
+     ]
+    },
+    "suppressed": false
+   },
+   "Jaguar": {
+    "n": 8,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Land Rover": {
+    "n": 7,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Mercedes-Benz": {
+    "n": 51,
+    "mae_inr": {
+     "value": 393291.60979706456,
+     "ci95": [
+      309133.15239735966,
+      491598.6052350832
+     ]
+    },
+    "mdape_pct": {
+     "value": 15.043720372392164,
+     "ci95": [
+      12.907791204600583,
+      18.636921229475778
+     ]
+    },
+    "r2": {
+     "value": 0.9066307747347468,
+     "ci95": [
+      0.8372637329177965,
+      0.9416196605192906
+     ]
+    },
+    "r2_log": {
+     "value": 0.8737022609821397,
+     "ci95": [
+      0.7885409634448253,
+      0.9193521659599775
+     ]
+    },
+    "suppressed": false
+   },
+   "Mini": {
+    "n": 5,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Porsche": {
+    "n": 3,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Volvo": {
+    "n": 3,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   }
   },
-  "shap_global_mean_abs_log": {
-    "vehicle_age": 0.3563746809462997,
-    "model": 0.12854490616833092,
-    "engine": 0.07293432702999017,
-    "km_driven": 0.05926058512726471,
-    "brand": 0.03908309300442672,
-    "max_power": 0.03780683016566903,
-    "fuel_type": 0.013752889617158532,
-    "seller_type": 0.007477531748748272,
-    "mileage": 0.006993986665284337,
-    "seats": 0.00591055595797838,
-    "transmission_type": 0.00354093194227985
+  "by_model": {
+   "Audi A4": {
+    "n": 11,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Audi A6": {
+    "n": 11,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Audi A8": {
+    "n": 2,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Audi Q7": {
+    "n": 4,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "BMW 3 Series": {
+    "n": 23,
+    "mae_inr": {
+     "value": 386961.18356313003,
+     "ci95": [
+      287633.86667878774,
+      497021.6899058372
+     ]
+    },
+    "mdape_pct": {
+     "value": 16.162111962074093,
+     "ci95": [
+      11.096778732149641,
+      25.083401510973857
+     ]
+    },
+    "r2": {
+     "value": 0.7158939904691037,
+     "ci95": [
+      0.322004858644641,
+      0.8590555289651989
+     ]
+    },
+    "r2_log": {
+     "value": 0.5462835593840059,
+     "ci95": [
+      -0.1828658186478478,
+      0.8095349322392696
+     ]
+    },
+    "suppressed": false
+   },
+   "BMW 5 Series": {
+    "n": 18,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "BMW 6 Series": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "BMW 7 Series": {
+    "n": 8,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "BMW X1": {
+    "n": 8,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "BMW X3": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "BMW X5": {
+    "n": 6,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "BMW Z4": {
+    "n": 2,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Jaguar XE": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Jaguar XF": {
+    "n": 7,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Land Rover Rover (variant not recorded)": {
+    "n": 7,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Mercedes-Benz C-Class": {
+    "n": 16,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Mercedes-Benz CLS": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Mercedes-Benz E-Class": {
+    "n": 21,
+    "mae_inr": {
+     "value": 381010.51929460815,
+     "ci95": [
+      245431.01363315998,
+      547644.0602381506
+     ]
+    },
+    "mdape_pct": {
+     "value": 15.961958679702809,
+     "ci95": [
+      9.53067468498228,
+      23.56884940396331
+     ]
+    },
+    "r2": {
+     "value": 0.8754001638475327,
+     "ci95": [
+      0.45944960927717327,
+      0.9301416931147869
+     ]
+    },
+    "r2_log": {
+     "value": 0.7839026704569592,
+     "ci95": [
+      0.39560782511334924,
+      0.8983582070018735
+     ]
+    },
+    "suppressed": false
+   },
+   "Mercedes-Benz GL-Class": {
+    "n": 5,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Mercedes-Benz GLS": {
+    "n": 2,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Mercedes-Benz S-Class": {
+    "n": 6,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Mini Cooper": {
+    "n": 5,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Porsche Cayenne": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Porsche Macan": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Porsche Panamera": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Volvo S90": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Volvo XC (number not recorded)": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   },
+   "Volvo XC60": {
+    "n": 1,
+    "suppressed": true,
+    "reason": "fewer than 20 rows; results hidden"
+   }
+  }
+ },
+ "conformal": {
+  "method": "split conformal on absolute log-price residuals (calibration split)",
+  "nominal_coverage": 0.8,
+  "calibration_rows": 172,
+  "q_log": 0.24431666561510745,
+  "range_multiplier_low": 0.7832395699480219,
+  "range_multiplier_high": 1.276748568852775,
+  "test_coverage": 0.7267441860465116,
+  "test_coverage_ci95": [
+   0.6627906976744186,
+   0.7906976744186046
+  ],
+  "test_median_range_width_inr": 1082377.777603586,
+  "test_coverage_by_brand": {
+   "Audi": {
+    "n": 28,
+    "coverage": 0.7857142857142857
+   },
+   "BMW": {
+    "n": 67,
+    "coverage": 0.7164179104477612
+   },
+   "Jaguar": {
+    "n": 8,
+    "suppressed": true
+   },
+   "Land Rover": {
+    "n": 7,
+    "suppressed": true
+   },
+   "Mercedes-Benz": {
+    "n": 51,
+    "coverage": 0.7058823529411765
+   },
+   "Mini": {
+    "n": 5,
+    "suppressed": true
+   },
+   "Porsche": {
+    "n": 3,
+    "suppressed": true
+   },
+   "Volvo": {
+    "n": 3,
+    "suppressed": true
+   }
+  }
+ },
+ "out_of_fold": {
+  "method": "grouped 5-fold CV over all luxury listings with the chosen model configuration",
+  "n": 1140,
+  "mae_inr": {
+   "value": 461609.29125487834,
+   "ci95": [
+    409215.2163870478,
+    522901.85823875386
+   ]
   },
-  "runtime_seconds": 51.5
+  "mdape_pct": {
+   "value": 13.52006198558021,
+   "ci95": [
+    12.530585022320802,
+    14.51392531994239
+   ]
+  },
+  "r2": {
+   "value": 0.7443016436210815,
+   "ci95": [
+    0.6456815021820594,
+    0.8629384454679234
+   ]
+  },
+  "r2_log": {
+   "value": 0.8699947436613069,
+   "ci95": [
+    0.8387988708079238,
+    0.892072422701336
+   ]
+  },
+  "oof_range_coverage": 0.769298245614035,
+  "flag_counts": {
+   "within range": 877,
+   "looks underpriced": 134,
+   "looks overpriced": 129
+  },
+  "flag_counts_with_new_range": {
+   "within range": 906,
+   "looks underpriced": 117,
+   "looks overpriced": 117
+  }
+ },
+ "shap_global_mean_abs_log": {
+  "vehicle_age": 0.3563746809462997,
+  "model": 0.12854490616833092,
+  "engine": 0.07293432702999017,
+  "km_driven": 0.05926058512726471,
+  "brand": 0.03908309300442672,
+  "max_power": 0.03780683016566903,
+  "fuel_type": 0.013752889617158532,
+  "seller_type": 0.007477531748748272,
+  "mileage": 0.006993986665284337,
+  "seats": 0.00591055595797838,
+  "transmission_type": 0.00354093194227985
+ },
+ "runtime_seconds": 51.5,
+ "range": {
+  "method": "80% conformal range from grouped 5-fold out-of-fold |log residuals| over all non-test listings, with a separate quantile for each third of predicted price",
+  "replaces": "the original split-conformal range (one quantile from 172 calibration rows)",
+  "rows_used": 968,
+  "band_edges_inr": [
+   1631952.104209645,
+   2814641.799520439
+  ],
+  "q_log_by_band": [
+   0.28478475044402707,
+   0.23439361791649382,
+   0.2652707151824547
+  ],
+  "multipliers_by_band": [
+   [
+    0.7521761424762621,
+    1.3294758282386747
+   ],
+   [
+    0.7910503830032224,
+    1.2641419832242549
+   ],
+   [
+    0.7669982837875909,
+    1.303783882099188
+   ]
+  ],
+  "rows_per_band": [
+   323,
+   322,
+   323
+  ],
+  "cv_coverage": 0.8074380165289257,
+  "cv_coverage_range_across_repeats": [
+   0.7975206611570248,
+   0.8130165289256198
+  ],
+  "cv_coverage_by_price_band": {
+   "lower third": 0.8023471278567017,
+   "middle third": 0.8168839230291745,
+   "upper third": 0.8031055900621118
+  },
+  "cv_median_width_inr": 1021997.4424744155,
+  "original_method_cv_coverage": 0.8059917355371901,
+  "original_method_cv_coverage_by_price_band": {
+   "lower third": 0.7664188351920694,
+   "middle third": 0.8527418361059765,
+   "upper third": 0.7985028072364317
+  },
+  "original_method_cv_median_width_inr": 1144665.2180380973,
+  "test_note": "Not re-measured on the test split: the original range's 72.7% test coverage prompted the change, so a second look at the same test rows would not be an independent check."
+ }
 }

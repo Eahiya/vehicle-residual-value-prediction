@@ -31,8 +31,11 @@ st.markdown(f"""
   shown. Only {len(ui.catalogue())} models qualify.
 - **Missing detail.** Trim, condition, service history, colour, city and options are not in the data. Land Rover's
   model column only says "Rover" (Range Rover vs Discovery is unknown).
-- **Range coverage.** The 80% range contained {conf['test_coverage']:.1%} of test asking prices
-  (95% CI {conf['test_coverage_ci95'][0]:.0%} to {conf['test_coverage_ci95'][1]:.0%}), below its 80% target.
+- **Range coverage.** The first 80% range contained {conf['test_coverage']:.1%} of test asking prices
+  (95% CI {conf['test_coverage_ci95'][0]:.0%} to {conf['test_coverage_ci95'][1]:.0%}), below its 80% target. A study on
+  non-test listings found it too narrow for cheaper cars and too wide for mid-priced ones, so the range is now set
+  separately for each third of price; it held for {m['range']['cv_coverage']:.1%} in cross-validation. It has not been
+  re-checked on the test set, because that result is what prompted the change.
 - **SHAP is not causation.** It explains how the model uses inputs, not what drives prices in the real world.
 """)
 
@@ -69,7 +72,9 @@ The test split ({o['n']} listings) was scored once, after every choice above was
 - Mean absolute error: **{ci(o['mae_inr'], ui.inr)}**
 - Median absolute percentage error: **{ci(o['mdape_pct'], lambda x: f'{x:.1f}%')}**
 - R² (rupees): **{ci(o['r2'], lambda x: f'{x:.2f}')}**
-- 80% range: contained **{conf['test_coverage']:.1%}** of asking prices; typical width {ui.inr(conf['test_median_range_width_inr'])}
+- First 80% range: contained **{conf['test_coverage']:.1%}** of asking prices; typical width {ui.inr(conf['test_median_range_width_inr'])}
+- Current 80% range (set by price band, see Model performance): **{m['range']['cv_coverage']:.1%}** in cross-validation on
+  {m['range']['rows_used']} non-test listings; typical width {ui.inr(m['range']['cv_median_width_inr'])}. Not re-measured on test.
 """)
 br = [{"Brand": b, "Test listings": v["n"],
        "MAE": ui.inr(v["mae_inr"]["value"]) if not v["suppressed"] else "hidden (under 20)",

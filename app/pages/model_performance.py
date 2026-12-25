@@ -23,8 +23,8 @@ ui.stat(k[0], ui.inr(o["mae_inr"]["value"]), f"average error (95% CI {ui.inr(o['
 ui.stat(k[1], f"{o['mdape_pct']['value']:.1f}%", f"median % error (CI {o['mdape_pct']['ci95'][0]:.1f}–"
                                                  f"{o['mdape_pct']['ci95'][1]:.1f}%)")
 ui.stat(k[2], f"{o['r2']['value']:.2f}", f"R² (CI {o['r2']['ci95'][0]:.2f}–{o['r2']['ci95'][1]:.2f})")
-ui.stat(k[3], f"{conf['test_coverage']:.1%}", f"inside the 80% range (CI {conf['test_coverage_ci95'][0]:.0%}–"
-                                             f"{conf['test_coverage_ci95'][1]:.0%})")
+ui.stat(k[3], f"{conf['test_coverage']:.1%}", f"inside the first 80% range (CI {conf['test_coverage_ci95'][0]:.0%}–"
+                                             f"{conf['test_coverage_ci95'][1]:.0%}); see Range coverage")
 
 tab1, tab2, tab3, tab4 = st.tabs(["Predicted vs actual", "Errors by brand", "Range coverage", "Model comparison"])
 
@@ -92,7 +92,38 @@ with tab3:
     ui.note(f"Overall {conf['test_coverage']:.1%} of test listings fell inside the range (95% CI "
             f"{conf['test_coverage_ci95'][0]:.0%}–{conf['test_coverage_ci95'][1]:.0%}), below the 80% target. "
             f"With about {int(g.n.min())} listings per band, differences between bands are within noise. "
-            "The range was set on a separate calibration split and was not adjusted after seeing these results.")
+            "This is the first range, set on a separate calibration split before the test set was scored.")
+
+    r = m["range"]
+    st.subheader("Why the range changed")
+    st.markdown(
+        f"The shortfall prompted a study on the {r['rows_used']} **non-test** listings (5 × repeated grouped 5-fold "
+        "cross-validation, decision rule fixed before running). The first method was not biased overall "
+        f"({r['original_method_cv_coverage']:.1%}), but it was too narrow for cheaper cars and too wide for mid-priced "
+        "ones. The range is now set separately for each third of estimated price, from about five times more "
+        f"residuals: {r['cv_coverage']:.1%} overall, and narrower (typical width {ui.inr(r['cv_median_width_inr'])} "
+        f"instead of {ui.inr(r['original_method_cv_median_width_inr'])}).")
+    bands = list(r["cv_coverage_by_price_band"])
+    fig = go.Figure()
+    fig.add_trace(go.Bar(name="First range", x=bands, y=[100 * r["original_method_cv_coverage_by_price_band"][b]
+                                                       for b in bands],
+                         marker=dict(color=T.CONTEXT, cornerradius=4),
+                         hovertemplate="First range, %{x}: %{y:.1f}%<extra></extra>"))
+    fig.add_trace(go.Bar(name="Current range (by price band)", x=bands,
+                         y=[100 * r["cv_coverage_by_price_band"][b] for b in bands],
+                         marker=dict(color=T.ACCENT, cornerradius=4),
+                         hovertemplate="Current range, %{x}: %{y:.1f}%<extra></extra>"))
+    fig.add_hline(y=80, line=dict(color=T.MUTED, dash="dot"), annotation_text="80% target",
+                  annotation_font_color=T.MUTED)
+    fig.update_yaxes(title="Listings inside their 80% range", ticksuffix="%", range=[60, 95])
+    fig.update_xaxes(title="Estimated price band (thirds of non-test listings)")
+    T.style(fig, "Cross-validated coverage by price band, non-test listings only", 340)
+    fig.update_layout(barmode="group", bargap=0.35, bargroupgap=0.08,
+                      legend=dict(orientation="h", y=1.12, x=0))
+    ui.plot(fig)
+    ui.note("The current range has not been re-checked on the test set: the test result prompted the change, so a "
+            "second look at those same listings would not be an independent check. The point estimates did not "
+            "change, so the test errors above still apply.")
 
 with tab4:
     rows = []

@@ -128,3 +128,28 @@ def test_price_grid_monotone(art):
     assert (z.diff(axis=1).iloc[:, 1:] < 0).all().all()  # older is cheaper at the same km
     assert (z.diff(axis=0).iloc[1:] < 0).all().all()     # more km is cheaper at the same age
     assert (g.range_low <= g.predicted_price).all() and (g.predicted_price <= g.range_high).all()
+
+
+def test_range_is_price_banded_and_original_still_reproducible():
+    import json
+
+    import numpy as np
+    import pandas as pd
+
+    from vrv import config as C
+    from vrv.predict import load_artifact, predict_with_range, range_q
+
+    art = load_artifact()
+    edges = np.asarray(art["range_band_edges_log"])
+    lp = np.array([edges[0] - 1, edges[0] + 0.01, edges[1] + 1])
+    assert list(range_q(lp, art)) == art["range_q_log_by_band"]
+    assert (range_q(lp, art, original=True) == art["conformal_q_log"]).all()
+    # every band's range is an 80% range, so it should be neither tiny nor huge
+    assert all(0.15 < q < 0.4 for q in art["range_q_log_by_band"])
+    # the saved test predictions are exactly what the original range gives (test scored once, not redone)
+    t = pd.read_csv(C.REPORTS / "test_predictions.csv")
+    pr = predict_with_range(t, art, original_range=True)
+    assert np.allclose(pr.range_low, t.range_low) and np.allclose(pr.range_high, t.range_high)
+    study = json.loads((C.REPORTS / "coverage_study.json").read_text())
+    assert study["chosen"] == "cv_band" and "test" in study["note"]
+    assert abs(study["methods"]["cv_band"]["coverage"] - 0.8) <= 0.02
