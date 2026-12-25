@@ -2,9 +2,9 @@
 
 - Built an end-to-end residual value system for used luxury cars in India on 1,140 cleaned CarDekho
   listings (from 15,411 raw rows; 167 duplicates removed before splitting), with a DuckDB SQL layer,
-  scikit-learn pipelines, a 7-endpoint FastAPI service and a 16-page Streamlit app
+  scikit-learn pipelines, a 7-endpoint FastAPI service and a 14-page Streamlit app
   (valuation, listing checks, budget finder, ownership cost with loan EMI, upgrade planner, price map,
-  a price-guessing game against the model, and model performance).
+  a price-guessing game against the model, PDF reports and shareable links).
 - Compared a median baseline, Ridge, Random Forest and Optuna-tuned XGBoost with a pre-set rule; XGBoost's
   7.8% validation gain was not statistically clear, so shipped the simpler Ridge model:
   test MAE ₹4.47 lakh, median absolute error 15.1%, R² 0.87 on 172 held-out listings.

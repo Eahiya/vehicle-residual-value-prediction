@@ -3,6 +3,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from app import ui
+from app.views import deal_finder
 from vrv import config as C
 from vrv import theme as T
 
@@ -35,7 +36,12 @@ ui.stat(k[3], f"{v.km_driven.median():,.0f}", "median km")
 if len(v) < C.MIN_LISTINGS:
     st.warning(f"Only {len(v)} listings match; summaries from fewer than {C.MIN_LISTINGS} listings are fragile.")
 
-tab1, tab2, tab3, tab4 = st.tabs(["Price and age", "Models", "Brand value retention", "Business questions (SQL)"])
+tab1, tab_deals, tab2, tab3, tab4 = st.tabs(["Price and age", "Deal finder", "Models", "Brand value retention",
+                                             "Business questions (SQL)"])
+
+with tab_deals:
+    ui.lede(deal_finder.LEDE)
+    deal_finder.render(v)
 
 with tab1:
     fig = go.Figure(go.Scatter(
@@ -105,7 +111,7 @@ with tab3:
                               "95% CI": [f"{lo:+.1f}% to {hi:+.1f}%" for lo, hi in
                                          zip(km.ci_low, km.ci_high, strict=False)]})
                  [["band", "n", "Effect", "95% CI"]].rename(columns={"band": "Km per year", "n": "Listings"}),
-                 hide_index=True, use_container_width=True)
+                 hide_index=True, width="stretch")
 
 with tab4:
     ui.note("Eight business questions answered with DuckDB SQL over the cleaned data (sql/*.sql). They use all "
@@ -116,5 +122,5 @@ with tab4:
         if not res.exists():
             continue
         with st.expander(question):
-            st.dataframe(pd.read_csv(res), hide_index=True, use_container_width=True)
+            st.dataframe(pd.read_csv(res), hide_index=True, width="stretch")
             st.code(f.read_text(), language="sql")

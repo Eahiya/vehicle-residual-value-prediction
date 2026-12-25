@@ -55,7 +55,7 @@ for k, v in m["validation_comparison"].items():
     rows.append({"Model": NICE[name], "Trained on": NICE[ts], "MAE": ui.inr(v["mae_inr"]["value"]),
                  "MAE 95% CI": f"{ui.inr(v['mae_inr']['ci95'][0])} to {ui.inr(v['mae_inr']['ci95'][1])}",
                  "Median % error": f"{v['mdape_pct']['value']:.1f}%", "R²": f"{v['r2']['value']:.2f}"})
-st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
 d = sel["xgboost_vs_best_simpler"]
 st.markdown(f"""
 Scored on {m['data']['split_sizes']['validation']} luxury validation cars. Tuned XGBoost cut MAE by
@@ -82,7 +82,7 @@ br = [{"Brand": b, "Test listings": v["n"],
                       if not v["suppressed"] else ""),
        "Median % error": f"{v['mdape_pct']['value']:.1f}%" if not v["suppressed"] else ""}
       for b, v in test["by_brand"].items()]
-st.dataframe(pd.DataFrame(br), hide_index=True, use_container_width=True)
+st.dataframe(pd.DataFrame(br), hide_index=True, width="stretch")
 
 st.header("What the model relies on")
 imp = pd.Series(m["shap_global_mean_abs_log"]).sort_values()
@@ -90,10 +90,10 @@ fig = go.Figure(go.Bar(x=imp.values, y=imp.index, orientation="h", marker=dict(c
                        hovertemplate="%{y}: %{x:.3f}<extra></extra>"))
 fig.update_xaxes(title="Mean |SHAP| on the log-price scale")
 T.style(fig, f"Age matters most to the model, followed by {imp.index[-2].replace('_', ' ')}", height=380)
-st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
 ui.note("Mean absolute SHAP value across all luxury listings. This describes the model, not cause and effect.")
 
 st.header("Market findings")
 for f in sorted((C.FIGURES).glob("*.png")):
-    st.image(str(f), use_container_width=True)
+    st.image(str(f), width="stretch")
 ui.note("Charts come from scripts/analysis.py; interactive versions are in reports/figures/*.html.")

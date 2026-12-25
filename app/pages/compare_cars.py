@@ -60,7 +60,7 @@ for i, (c, r) in enumerate(zip(cars, rows, strict=False)):
                                              f"({proj.change_vs_now_pct.iloc[-1]:+.0f}%)",
         "Listings of this model": r["listings"],
     }
-st.dataframe(pd.DataFrame(table), use_container_width=True)
+st.dataframe(pd.DataFrame(table), width="stretch")
 ui.note("'In 3 years' shows what similar listings three years older ask in the same data, at each "
         "car's current kilometres per year. It is not a forecast.")
 

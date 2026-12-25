@@ -9,9 +9,10 @@ ui.setup("Check a listing",
 
 left, right = st.columns([1, 1.25], gap="large")
 with left:
-    car, r, warnings = ui.car_form("chk")
+    car, r, warnings = ui.car_form("chk", from_link=True)
     asking_lakh = st.number_input("Asking price (₹ lakh)", min_value=1.0, max_value=500.0, step=0.5,
-                                  value=25.0, key="chk_price")
+                                  value=ui.link_value("price", float, lambda v: 1 <= v <= 500) or 25.0,
+                                  key="chk_price")
 if any(w.startswith("ERROR") for w in warnings):
     st.error("That is more than 100,000 km per year, which the cleaning rules treat as impossible.")
     st.stop()
@@ -37,6 +38,7 @@ with right:
     ui.range_bar(res["range_low"], res["predicted_price"], res["range_high"], asking=res["asking_price"])
     ui.shortlist_button(car, res["predicted_price"], res["range_low"], res["range_high"],
                         asking=res["asking_price"], key="chk_add")
+    ui.share_link(car, price=asking_lakh)
     st.markdown(f"80% range for this car: **{ui.inr(res['range_low'])} to {ui.inr(res['range_high'])}**. "
                 "The short gold mark is the estimate; the tall black mark is the asking price.")
     st.write(advice)

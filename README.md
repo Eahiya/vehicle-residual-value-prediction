@@ -138,25 +138,23 @@ prediction in the app and API. SHAP shows how the model uses inputs; **it does n
 
 ## App (Streamlit)
 
-Sixteen pages in five sections. It loads the saved model directly (no API needed), formats prices in lakh and crore,
+Fourteen pages in five sections. It loads the saved model directly (no API needed), formats prices in lakh and crore,
 and only offers the 15 models with at least 20 listings. Fonts: Barlow and
 Mukta (₹ only), both SIL Open Font License, served from `static/fonts`.
 
 | Section | Page | What it does |
 |---|---|---|
 | | **Home** | Headline numbers and links to every tool |
-| Value a car | **Value My Car** | Estimate, 80% range, SHAP explanation, similar real listings, "if you keep it" view for 1–3 more years, downloadable report |
-| | **Check a Listing** | Enter an asking price: above, within or below the 80% range, and how unusual the gap is among held-out listings |
+| Value a car | **Value My Car** | Estimate, 80% range, SHAP explanation, similar real listings, "if you keep it" view for 1–3 more years, PDF report, shareable link |
+| | **Check a Listing** | Enter an asking price: above, within or below the 80% range, and how unusual the gap is among held-out listings; shareable link |
 | | **Compare Cars** | 2–3 cars side by side: estimates, ranges, 3-year view and what drives each estimate |
 | | **Batch Valuation** | Upload a CSV of up to 1,000 cars (template provided) and download estimates and verdicts |
 | Plan a purchase | **Budget Finder** | Enter a budget, km per year and years to keep: which models fit, the youngest affordable age, and the estimated value lost per year and per km |
-| | **Ownership Cost** | Your loan terms and running costs plus the car's estimated value: EMI, interest, whether the loan exceeds the value, and net cost per year and month |
+| | **Ownership Cost** | Your loan terms and running costs plus the car's estimated value: EMI, interest, whether the loan exceeds the value, and net cost per year and month; PDF report |
 | | **Upgrade Planner** | Money needed to switch from your car to another model at a chosen age, today and for each year you wait |
 | | **Shortlist** | Save cars from Value My Car and Check a Listing, see them on one chart and table, download as CSV (kept for the browser session only) |
-| Market | **Value Over Time** | Estimated value by age for up to 3 models, with the actual listings behind each curve |
-| | **Price Map** | Heat map of one model's estimated price over age and kilometres, with your car marked and what one more year or 10,000 km is worth |
-| | **Deal Finder** | Listings whose asking price falls outside their out-of-fold 80% range (CSV download) |
-| | **Market Explorer** | Filter by brand, age, fuel and seller; price-by-age, model mix, brand value retention and the SQL business questions |
+| Market | **Value by Age** | Two tabs: estimated value by age for up to 3 models (with the actual listings behind each curve), and a heat map of one model over age and kilometres |
+| | **Market Explorer** | Filter by brand, age, fuel and seller; tabs for price by age, the deal finder (listings outside their out-of-fold 80% range, CSV download), model mix, brand value retention and the SQL business questions |
 | | **Guess the Price** | A real listing without its price: guess it, then compare your miss with the model's out-of-fold estimate |
 | Trust and limits | **Model Performance** | Test-set predicted vs actual, errors by brand, range coverage by price band, model comparison, global SHAP |
 | | **Method and Limits** | Data, method and every caveat |
@@ -166,12 +164,12 @@ Mukta (₹ only), both SIL Open Font License, served from `static/fonts`.
 | ![Home](docs/screenshots/home.png) | ![Value My Car](docs/screenshots/value_my_car.png) |
 | **Check a Listing** | **Compare Cars** |
 | ![Check a Listing](docs/screenshots/check_listing.png) | ![Compare Cars](docs/screenshots/compare_cars.png) |
-| **Batch Valuation** | **Value Over Time (with actual listings)** |
-| ![Batch Valuation](docs/screenshots/batch_valuation.png) | ![Value Over Time](docs/screenshots/value_over_time.png) |
-| **Deal Finder** | **Market Explorer** |
-| ![Deal Finder](docs/screenshots/deal_finder.png) | ![Market Explorer](docs/screenshots/market_explorer.png) |
-| **Budget Finder** | **Price Map** |
-| ![Budget Finder](docs/screenshots/budget_finder.png) | ![Price Map](docs/screenshots/price_map.png) |
+| **Batch Valuation** | **Value by Age (with actual listings)** |
+| ![Batch Valuation](docs/screenshots/batch_valuation.png) | ![Value by Age](docs/screenshots/value_by_age.png) |
+| **Market Explorer: deal finder** | **Value by Age: age and kilometres map** |
+| ![Deal finder](docs/screenshots/deal_finder.png) | ![Price map](docs/screenshots/price_map.png) |
+| **Budget Finder** | **Market Explorer** |
+| ![Budget Finder](docs/screenshots/budget_finder.png) | ![Market Explorer](docs/screenshots/market_explorer.png) |
 | **Ownership Cost** | **Guess the Price** |
 | ![Ownership Cost](docs/screenshots/ownership_cost.png) | ![Guess the Price](docs/screenshots/guess_the_price.png) |
 | **Model Performance** | **On a phone** |

@@ -122,3 +122,15 @@ they are in `reports/metrics.json`, `reports/analysis.json` and `reports/cleanin
 | Point-estimate model left unchanged | All reported test errors stay valid; only the range changes. |
 | Do not re-measure the new range on the test set; label the 72.7% as the first range's result everywhere | The test result prompted the change, so a second look would not be an independent check. |
 | `predict_with_range(..., original_range=True)` kept | So the one-off test evaluation can still be reproduced exactly (`scripts/export_eval.py`). |
+
+## Usability pass (later request)
+
+| Decision | Reason |
+|---|---|
+| Merge Value Over Time and Price Map into **Value by Age** (two tabs) | Both answer "how does price change with age and km"; one page, fewer sidebar entries (16 → 14). |
+| Move Deal Finder into **Market Explorer** as a tab sharing its brand, age, fuel and seller filters | It filters the same listings; one filter bar instead of two. Its separate max-age slider was dropped. |
+| Views in `app/views/` return early instead of calling `st.stop()` | Inside tabs, `st.stop()` would also stop the other tabs from drawing. |
+| Shareable links on Value My Car and Check a Listing (details kept in the page address) | Bookmark or send a valuation. Every value read from a link is validated; bad values fall back to defaults. |
+| PDF reports (fpdf2) for Value My Car and Ownership Cost, one page each, Markdown/CSV kept as secondary | A file people can save or send. Fonts are the app's own (Barlow, Mukta ₹), converted to TTF; same OFL licence. |
+| No caching added for speed | Measured: every page's script runs in under 0.5 s once warm (about 1 s on the very first load). Nothing slow to fix. |
+| `use_container_width` replaced by `width="stretch"` | Deprecated in Streamlit with a removal date that has passed; would break on upgrade. |

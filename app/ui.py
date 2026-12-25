@@ -158,37 +158,84 @@ NAMES = {"vehicle_age": "Age", "km_driven": "Kilometres", "model": "Model", "bra
          "fuel_type": "Fuel", "transmission_type": "Gearbox", "seller_type": "Seller"}
 
 
+LINK_FIELDS = {"model": "model", "age": "vehicle_age", "km": "km_driven", "fuel": "fuel_type",
+               "gear": "transmission_type", "seller": "seller_type", "engine": "engine", "power": "max_power",
+               "kmpl": "mileage", "seats": "seats"}
+SELLERS = ["Dealer", "Individual", "Trustmark Dealer"]
+
+
+def link_value(name: str, cast, ok=lambda v: True):
+    """A validated value from the page address (shareable links), or None if absent or invalid."""
+    raw = st.query_params.get(name)
+    if raw is None:
+        return None
+    try:
+        v = cast(raw)
+    except (TypeError, ValueError):
+        return None
+    return v if ok(v) else None
+
+
+def share_link(car: dict, **extra) -> None:
+    """Write the car's details (plus extras such as an asking price) into the page address."""
+    params = {short: (f"{car['brand']} {car['model']}" if short == "model" else car[long])
+              for short, long in LINK_FIELDS.items()}
+    params.update(extra)
+    st.query_params.from_dict({k: str(v) for k, v in params.items()})
+    st.caption("The page address now holds these details: copy it from your browser to share or bookmark "
+               "this valuation.")
+
+
 def car_form(key: str, default_model: str = "BMW 5 Series", default_age: int = 5,
-             compact: bool = False) -> tuple[dict, dict, list[str]]:
-    """Inputs for one car. Returns (car dict, catalogue row, warnings). `key` keeps widgets unique."""
+             compact: bool = False, from_link: bool = False) -> tuple[dict, dict, list[str]]:
+    """Inputs for one car. Returns (car dict, catalogue row, warnings). `key` keeps widgets unique.
+
+    With `from_link`, defaults come from the page address when it holds valid values (see share_link).
+    """
     cat = catalogue()
     labels = {model_label(r): r for r in cat.to_dict("records")}
     names = list(labels)
+
+    def link(name, cast, ok=lambda v: True):
+        return link_value(name, cast, ok) if from_link else None
+
+    default_model = link("model", str, lambda v: v in labels) or default_model
     choice = st.selectbox("Model", names, index=names.index(default_model) if default_model in names else 0,
                           key=f"{key}_model", help="Only models with at least 20 listings in the data are offered.")
     r = labels[choice]
-    age = st.slider("Age (years)", 0, 20, min(max(default_age, r["min_age"]), r["max_age"]), key=f"{key}_age")
+    age_default = link("age", int, lambda v: 0 <= v <= 20)
+    age = st.slider("Age (years)", 0, 20,
+                    age_default if age_default is not None else min(max(default_age, r["min_age"]), r["max_age"]),
+                    key=f"{key}_age")
+    km_default = link("km", int, lambda v: 0 <= v <= 500_000)
     km = st.number_input("Kilometres driven", min_value=0, max_value=500_000, step=1000, key=f"{key}_km_{choice}",
-                         value=int(round(r["median_km_per_year"] * max(age, 1), -3)))
+                         value=km_default if km_default is not None else int(round(r["median_km_per_year"] * max(age, 1), -3)))
+    fuel_default = link("fuel", str, lambda v: v in r["fuel_types"]) or r["fuel_type"]
+    gear_default = link("gear", str, lambda v: v in r["transmission_types"]) or r["transmission_type"]
+    seller_default = link("seller", str, lambda v: v in SELLERS) or "Dealer"
+    engine_default = link("engine", lambda v: int(float(v)), lambda v: 600 <= v <= 8000) or int(r["engine"])
+    power_default = link("power", float, lambda v: 30 <= v <= 1000) or float(r["max_power"])
+    kmpl_default = link("kmpl", float, lambda v: 2 <= v <= 40) or float(r["mileage"])
+    seats_default = link("seats", lambda v: int(float(v)), lambda v: 2 <= v <= 10) or int(r["seats"])
     if compact:
-        fuel = st.selectbox("Fuel", r["fuel_types"], index=r["fuel_types"].index(r["fuel_type"]),
+        fuel = st.selectbox("Fuel", r["fuel_types"], index=r["fuel_types"].index(fuel_default),
                             key=f"{key}_fuel_{choice}")
         gear = st.selectbox("Gearbox", r["transmission_types"],
-                            index=r["transmission_types"].index(r["transmission_type"]), key=f"{key}_gear_{choice}")
+                            index=r["transmission_types"].index(gear_default), key=f"{key}_gear_{choice}")
     else:
         c1, c2 = st.columns(2)
-        fuel = c1.selectbox("Fuel", r["fuel_types"], index=r["fuel_types"].index(r["fuel_type"]),
+        fuel = c1.selectbox("Fuel", r["fuel_types"], index=r["fuel_types"].index(fuel_default),
                             key=f"{key}_fuel_{choice}")
         gear = c2.selectbox("Gearbox", r["transmission_types"],
-                            index=r["transmission_types"].index(r["transmission_type"]), key=f"{key}_gear_{choice}")
-    seller = st.radio("Seller", ["Dealer", "Individual", "Trustmark Dealer"], horizontal=True, key=f"{key}_seller")
+                            index=r["transmission_types"].index(gear_default), key=f"{key}_gear_{choice}")
+    seller = st.radio("Seller", SELLERS, index=SELLERS.index(seller_default), horizontal=True, key=f"{key}_seller")
     with st.expander("Engine and specification (pre-filled with this model's typical values)"):
-        engine = st.number_input("Engine (cc)", 600, 8000, int(r["engine"]), step=50, key=f"{key}_eng_{choice}")
-        power = st.number_input("Maximum power (bhp)", 30.0, 1000.0, float(r["max_power"]), step=5.0,
+        engine = st.number_input("Engine (cc)", 600, 8000, engine_default, step=50, key=f"{key}_eng_{choice}")
+        power = st.number_input("Maximum power (bhp)", 30.0, 1000.0, power_default, step=5.0,
                                 key=f"{key}_pow_{choice}")
-        mileage = st.number_input("Fuel efficiency (km per litre)", 2.0, 40.0, float(r["mileage"]), step=0.5,
+        mileage = st.number_input("Fuel efficiency (km per litre)", 2.0, 40.0, kmpl_default, step=0.5,
                                   key=f"{key}_mil_{choice}")
-        seats = st.number_input("Seats", 2, 10, int(r["seats"]), key=f"{key}_seats_{choice}")
+        seats = st.number_input("Seats", 2, 10, seats_default, key=f"{key}_seats_{choice}")
     warnings = []
     if not (r["min_age"] <= age <= r["max_age"]):
         warnings.append(f"Most {choice} listings are {r['min_age']}–{r['max_age']} years old. "
@@ -228,7 +275,7 @@ def stat(col, value: str, label: str) -> None:
 
 
 def plot(fig) -> None:
-    st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+    st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
 
 
 def calibration_size() -> int:

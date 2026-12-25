@@ -26,9 +26,7 @@ pages = {
         st.Page(P + "shortlist.py", title="Shortlist"),
     ],
     "Market": [
-        st.Page(P + "value_over_time.py", title="Value Over Time"),
-        st.Page(P + "price_map.py", title="Price Map"),
-        st.Page(P + "deal_finder.py", title="Deal Finder"),
+        st.Page(P + "value_by_age.py", title="Value by Age"),
         st.Page(P + "market_explorer.py", title="Market Explorer"),
         st.Page(P + "guess_the_price.py", title="Guess the Price"),
     ],

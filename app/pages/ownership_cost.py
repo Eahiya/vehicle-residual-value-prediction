@@ -6,6 +6,7 @@ from app import ui
 from vrv import theme as T
 from vrv.plan import ownership_cost
 from vrv.predict import predict_with_range, to_frame
+from vrv.report_pdf import ownership_pdf
 
 ui.setup("Ownership cost",
          "What a car would cost you over the years you keep it: loan instalments, interest, your own running "
@@ -93,10 +94,32 @@ table = pd.DataFrame({
     "Equity": plan.equity.map(ui.inr), "Cash paid so far": plan.cash_paid.map(ui.inr),
     "Interest so far": plan.interest_paid.map(ui.inr), "Net cost if sold": plan.net_cost_if_sold.map(ui.inr),
 })
-st.dataframe(table, hide_index=True, use_container_width=True,
+st.dataframe(table, hide_index=True, width="stretch",
              column_config={"Km": st.column_config.NumberColumn(format="%d")})
-st.download_button("Download this plan (CSV)", plan.round(0).to_csv(index=False), file_name="ownership_cost.csv",
-                   mime="text/csv")
+verdict = ("No loan: the car is yours outright from day one." if plan.attrs["principal"] == 0 else
+           "In every year shown, the estimated value is above the loan still owed." if under.empty else
+           f"In year {', '.join(str(int(y)) for y in under.years_from_now)}, the loan still owed is above the "
+           "car's estimated value; selling then would not clear the loan on its own.")
+pdf = ownership_pdf(
+    car, ui.model_label(r),
+    [["Purchase price", ui.inr(price)], ["Down payment", f"{down_pct}% ({ui.inr(price * down_pct / 100)})"],
+     ["Loan", f"{ui.inr(plan.attrs['principal'])} at {rate:.2f}% for {months} months"],
+     ["Years kept / km per year", f"{years} / {kpy:,}"], ["Your running costs per year", ui.inr(running_lakh * 1e5)]],
+    [(ui.inr(plan.attrs["emi"]) if plan.attrs["principal"] > 0 else "No loan", "monthly instalment (EMI)"),
+     (ui.inr(total_interest), f"interest over the {months}-month loan"),
+     (ui.inr(end.net_cost_if_sold), f"net cost after {years} yr if sold"),
+     (ui.inr(end.net_cost_if_sold / (12 * years)), "net cost per month")],
+    [[str(int(p.years_from_now)), ui.inr(p.estimated_value), ui.inr(p.loan_balance), ui.inr(p.equity),
+      ui.inr(p.cash_paid), ui.inr(p.interest_paid), ui.inr(p.net_cost_if_sold)] for p in plan.itertuples()],
+    verdict,
+    [ui.DATA_CAVEAT, "Loan terms and running costs are your own inputs; fees, taxes and registration are not included.",
+     "Net cost if sold = cash paid + loan still owed - the car's estimated value.",
+     "Future values are what older listings ask in the same data, not a forecast."])
+d1, d2 = st.columns(2)
+d1.download_button("Download this plan (PDF)", pdf, file_name="ownership_cost.pdf", mime="application/pdf",
+                   type="primary", key="oc_pdf")
+d2.download_button("Download as CSV", plan.round(0).to_csv(index=False), file_name="ownership_cost.csv",
+                   mime="text/csv", key="oc_csv")
 ui.note("Net cost if sold = down payment + instalments paid + your running costs + loan still owed − the car's "
         "estimated value. Year 0 shows the gap between the price you pay and the model's estimate. The loan uses "
         "the standard reducing-balance EMI formula with your rate; processing fees, taxes and registration are "

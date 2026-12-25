@@ -7,12 +7,13 @@ import streamlit as st
 from app import ui
 from vrv import theme as T
 from vrv.predict import coverage_caveat, explain, keep_projection, predict_with_range, similar_listings, to_frame
+from vrv.report_pdf import valuation_pdf
 
 ui.setup("Value my car", "Get an estimated asking price with a likely range, and see which details move it most.")
 
 left, right = st.columns([1, 1.25], gap="large")
 with left:
-    car, r, warnings = ui.car_form("vmc")
+    car, r, warnings = ui.car_form("vmc", from_link=True)
 choice = ui.model_label(r)
 if any(w.startswith("ERROR") for w in warnings):
     st.error("That is more than 100,000 km per year, which the cleaning rules treat as impossible. "
@@ -31,6 +32,7 @@ with right:
                 f', based on {r["listings"]} listings of this model</div>', unsafe_allow_html=True)
     ui.range_bar(pr.range_low, pr.predicted_price, pr.range_high)
     ui.shortlist_button(car, pr.predicted_price, pr.range_low, pr.range_high, key="vmc_add")
+    ui.share_link(car)
     for w in warnings:
         st.warning(w)
     ui.note(coverage_caveat())
@@ -79,7 +81,7 @@ else:
     st.dataframe(sim.assign(**{"Asking price": sim.selling_price.map(ui.inr)})[
         ["vehicle_age", "km_driven", "fuel_type", "transmission_type", "seller_type", "Asking price"]].rename(
         columns={"vehicle_age": "Age", "km_driven": "Km", "fuel_type": "Fuel", "transmission_type": "Gearbox",
-                 "seller_type": "Seller"}), hide_index=True, use_container_width=True,
+                 "seller_type": "Seller"}), hide_index=True, width="stretch",
         column_config={"Km": st.column_config.NumberColumn(format="%d")})
     ui.note(f"Up to 10 historical {choice} listings aged {max(car['vehicle_age'] - 1, 0)} to "
             f"{car['vehicle_age'] + 1} years, closest age first. These are past asking prices, not live offers, "
@@ -111,5 +113,15 @@ report = "\n".join([
     "- SHAP shows how the model uses inputs, not cause and effect.",
     "- 'If kept' values compare older listings at one point in time; they are not a forecast.",
 ])
-st.download_button("Download valuation report (Markdown)", report, file_name="valuation_report.md",
-                   mime="text/markdown")
+caveats = [ui.DATA_CAVEAT, coverage_caveat(), "SHAP shows how the model uses inputs, not cause and effect.",
+           "'If you keep it' values compare older listings at one point in time; they are not a forecast."]
+pdf = valuation_pdf(
+    car, choice, pr.predicted_price, pr.range_low, pr.range_high, r["listings"],
+    [(ui.NAMES[k], v) for k, v in contrib.sort_values(key=abs, ascending=False).items()],
+    [(int(p.years_from_now), int(p.vehicle_age), p.predicted_price, p.change_vs_now_pct) for p in proj.itertuples()],
+    kpy, caveats)
+d1, d2 = st.columns(2)
+d1.download_button("Download valuation report (PDF)", pdf, file_name="valuation_report.pdf",
+                   mime="application/pdf", type="primary", key="vmc_pdf")
+d2.download_button("Download as Markdown", report, file_name="valuation_report.md", mime="text/markdown",
+                   key="vmc_md")

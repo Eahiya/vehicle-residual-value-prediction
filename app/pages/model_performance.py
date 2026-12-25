@@ -75,7 +75,7 @@ with tab2:
         "Median % error": "" if r["suppressed"] else f"{r['mdape_pct']['value']:.1f}%",
         "Inside 80% range": "" if r["suppressed"] else
         f"{conf['test_coverage_by_brand'][r['brand']]['coverage']:.0%}"} for r in rows]),
-        hide_index=True, use_container_width=True)
+        hide_index=True, width="stretch")
 
 with tab3:
     t["band"] = pd.qcut(t.predicted_price, 4, labels=["Lowest quarter", "Second", "Third", "Highest quarter"])

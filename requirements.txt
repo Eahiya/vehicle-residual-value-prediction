@@ -1,5 +1,6 @@
 duckdb==2.0.1
 fastapi==0.168.3
+fpdf2==2.9.0
 httpx==0.29.0
 joblib==1.6.0
 kaleido==1.5.2

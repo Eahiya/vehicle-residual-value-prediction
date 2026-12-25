@@ -68,7 +68,7 @@ show = opts.assign(**{
     "Note": opts.beyond_data.map(lambda b: "keeping it goes past the ages in the data" if b else ""),
 })
 st.dataframe(show[["Model", "Buy at age", "Estimate", "80% range", f"After {years} yr", "Lost per year",
-                   "Lost per km", "Budget left", "Listings", "Note"]], hide_index=True, use_container_width=True)
+                   "Lost per km", "Budget left", "Listings", "Note"]], hide_index=True, width="stretch")
 st.download_button("Download these options (CSV)", opts.round(0).to_csv(index=False), file_name="budget_options.csv",
                    mime="text/csv")
 

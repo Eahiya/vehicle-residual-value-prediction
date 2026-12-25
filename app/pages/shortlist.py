@@ -66,7 +66,7 @@ T.style(fig, height=120 + 60 * len(saved))
 ui.plot(fig)
 ui.note("Gold dot: estimate. Grey bar: 80% range. Black tick: the asking price you entered, if any.")
 
-st.dataframe(table, hide_index=True, use_container_width=True,
+st.dataframe(table, hide_index=True, width="stretch",
              column_config={"Km": st.column_config.NumberColumn(format="%d")})
 
 c1, c2, c3 = st.columns([1.4, 1, 1])

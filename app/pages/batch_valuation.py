@@ -71,7 +71,7 @@ good = df.loc[ok_idx].reset_index(drop=True)
 st.markdown(f"**3. Results.** {len(good)} of {len(df)} rows valued.")
 if errors:
     st.warning(f"{len(errors)} rows could not be valued (row numbers count the header as row 1).")
-    st.dataframe(pd.DataFrame(errors), hide_index=True, use_container_width=True)
+    st.dataframe(pd.DataFrame(errors), hide_index=True, width="stretch")
 if good.empty:
     st.stop()
 
@@ -96,5 +96,5 @@ show = ["brand", "model", "vehicle_age", "km_driven", "Estimate", "80% range"] +
 st.dataframe(view[show].rename(columns={
     "brand": "Brand", "model": "Model", "vehicle_age": "Age", "km_driven": "Km",
     "asking_vs_estimate_pct": "Asking vs estimate (%)", "verdict": "Verdict"}), hide_index=True,
-    use_container_width=True, column_config={"Km": st.column_config.NumberColumn(format="%d")})
+    width="stretch", column_config={"Km": st.column_config.NumberColumn(format="%d")})
 st.download_button("Download results (CSV)", out.to_csv(index=False), file_name="valuations.csv", mime="text/csv")

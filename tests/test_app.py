@@ -5,9 +5,9 @@ from streamlit.testing.v1 import AppTest
 from vrv import config as C
 
 pytestmark = pytest.mark.skipif(not C.MODEL_PATH.exists(), reason="model not trained")
-PAGES = ["value_my_car", "check_listing", "compare_cars", "batch_valuation", "value_over_time",
-         "deal_finder", "market_explorer", "model_performance", "method_and_limits", "budget_finder",
-         "shortlist", "price_map", "ownership_cost", "upgrade_planner", "guess_the_price"]
+PAGES = ["value_my_car", "check_listing", "compare_cars", "batch_valuation", "value_by_age",
+         "market_explorer", "model_performance", "method_and_limits", "budget_finder",
+         "shortlist", "ownership_cost", "upgrade_planner", "guess_the_price"]
 
 
 def run(page: str) -> AppTest:
@@ -32,14 +32,14 @@ def test_value_my_car_changes_with_model():
 
 
 def test_value_over_time_actual_listings_toggle():
-    at = run("value_over_time")
-    at.toggle[0].set_value(True).run()
+    at = run("value_by_age")
+    at.toggle(key="vot_actual").set_value(True).run()
     assert not at.exception
 
 
 def test_deal_finder_all_listings():
-    at = run("deal_finder")
-    at.selectbox[0].set_value("All listings").run()
+    at = run("market_explorer")
+    at.selectbox(key="df_flag").set_value("All listings").run()
     assert not at.exception
     assert at.dataframe
 
@@ -101,7 +101,7 @@ def test_budget_finder_low_budget_warns_and_sort_works():
 
 
 def test_price_map_without_mark():
-    at = run("price_map")
+    at = run("value_by_age")
     at.toggle(key="pm_mark").set_value(False).run()
     assert not at.exception
 
@@ -132,3 +132,26 @@ def test_guess_the_price_round_and_next():
     assert len(h) == 1 and h[0]["you"] == 25e5 and h[0]["actual"] > 0
     at.button(key="gp_next").click().run()
     assert not at.exception and at.session_state["gp_pos"] == 1 and at.session_state["gp_guess"] is None
+
+
+def test_shareable_link_round_trip():
+    at = AppTest.from_file(str(C.ROOT / "app" / "pages" / "value_my_car.py"), default_timeout=60)
+    at.query_params.update({"model": "Audi Q7", "age": "7", "km": "88000", "fuel": "Diesel", "seller": "Individual"})
+    at.run()
+    assert not at.exception
+    assert at.selectbox(key="vmc_model").value == "Audi Q7"
+    assert at.slider(key="vmc_age").value == 7
+    assert at.number_input(key="vmc_km_Audi Q7").value == 88000
+    assert at.radio(key="vmc_seller").value == "Individual"
+    # the page writes the current details back into the address
+    at.slider(key="vmc_age").set_value(9).run()
+    assert at.query_params["age"] == ["9"] or at.query_params["age"] == "9"
+
+
+def test_bad_link_values_fall_back_safely():
+    at = AppTest.from_file(str(C.ROOT / "app" / "pages" / "check_listing.py"), default_timeout=60)
+    at.query_params.update({"model": "Not A Car", "age": "999", "km": "lots", "fuel": "Steam", "price": "-4"})
+    at.run()
+    assert not at.exception
+    assert at.selectbox(key="chk_model").value == "BMW 5 Series"
+    assert at.number_input(key="chk_price").value == 25.0
